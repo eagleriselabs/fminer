@@ -156575,7 +156575,7 @@
     {
       "Spieldatum": "2026-06-07T22:22:00",
       "Heimmannschaft": "Inzersdorf",
-      "Gastmannschaft": "ASV 13 B",
+      "Gastmannschaft": "FC Mauerwerk Immo",
       "Typ": "Männer",
       "Liga": "C-LIGA U12 C",
       "Spielort": "Gem.Wien Inzersdorf",
@@ -156588,7 +156588,7 @@
     {
       "Spieldatum": "2026-06-07T22:22:00",
       "Heimmannschaft": "Inzersdorf",
-      "Gastmannschaft": "FC Mauerwerk Immo",
+      "Gastmannschaft": "ASV 13 B",
       "Typ": "Männer",
       "Liga": "C-LIGA U12 C",
       "Spielort": "Gem.Wien Inzersdorf",
@@ -232078,19 +232078,6 @@
     },
     {
       "Spieldatum": "2026-11-27T18:00:00",
-      "Heimmannschaft": "Cro - Vienna",
-      "Gastmannschaft": "A11 - R.Oberlaa",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
-      "Spielort Straße": "Eibesbrunnergasse 13",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.16619991249413,
-      "Longitude": 16.336755752563477
-    },
-    {
-      "Spieldatum": "2026-11-27T18:00:00",
       "Heimmannschaft": "Hirschstetten",
       "Gastmannschaft": "SC Großfeld",
       "Typ": "Männer",
@@ -232101,19 +232088,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.241394,
       "Longitude": 16.473635
-    },
-    {
-      "Spieldatum": "2026-11-27T18:00:00",
-      "Heimmannschaft": "SV Gerasdorf Stammersdorf",
-      "Gastmannschaft": "Red Star Penzing",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga",
-      "Spielort": "Donau",
-      "Spielort Straße": "Weissauweg 1",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.230013,
-      "Longitude": 16.421625
     },
     {
       "Spieldatum": "2026-11-27T20:00:00",
@@ -232153,19 +232127,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.204405,
       "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2026-11-27T20:15:00",
-      "Heimmannschaft": "Gerasdorf Stammersdorf",
-      "Gastmannschaft": "Red Star Penzing",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga U23",
-      "Spielort": "Donau",
-      "Spielort Straße": "Weissauweg 1",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.230013,
-      "Longitude": 16.421625
     },
     {
       "Spieldatum": "2026-11-28T09:00:00",
@@ -232819,19 +232780,6 @@
     },
     {
       "Spieldatum": "2026-11-28T12:30:00",
-      "Heimmannschaft": "DSV Fortuna 05",
-      "Gastmannschaft": "Sportunion Schönbrunn",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "Fortuna 05",
-      "Spielort Straße": "Krottenbachstr. 53",
-      "Spielort PLZ": 1190,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.240363,
-      "Longitude": 16.335761
-    },
-    {
-      "Spieldatum": "2026-11-28T12:30:00",
       "Heimmannschaft": "Wiener Sport - Club A",
       "Gastmannschaft": "1.Simmeringer SC A",
       "Typ": "Männer",
@@ -233245,19 +233193,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.215234,
       "Longitude": 16.303975
-    },
-    {
-      "Spieldatum": "2026-11-28T15:00:00",
-      "Heimmannschaft": "DSV Fortuna 05",
-      "Gastmannschaft": "Sportunion Schönbrunn",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga",
-      "Spielort": "Fortuna 05",
-      "Spielort Straße": "Krottenbachstr. 53",
-      "Spielort PLZ": 1190,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.240363,
-      "Longitude": 16.335761
     },
     {
       "Spieldatum": "2026-11-28T15:00:00",
@@ -233676,19 +233611,6 @@
       "Longitude": 16.407439
     },
     {
-      "Spieldatum": "2026-11-29T08:15:00",
-      "Heimmannschaft": "Slovan HAC",
-      "Gastmannschaft": "Dinamo Helfort",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga U23",
-      "Spielort": "Slovan HAC",
-      "Spielort Straße": "Steinbruchstr. 5a",
-      "Spielort PLZ": 1140,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.204405,
-      "Longitude": 16.305012
-    },
-    {
       "Spieldatum": "2026-11-29T09:00:00",
       "Heimmannschaft": "FK Austria Wien",
       "Gastmannschaft": "SK Rapid",
@@ -233950,16 +233872,16 @@
     },
     {
       "Spieldatum": "2026-11-29T10:30:00",
-      "Heimmannschaft": "SK Slovan HAC",
-      "Gastmannschaft": "SV Dinamo Helfort",
+      "Heimmannschaft": "Dinamo Helfort",
+      "Gastmannschaft": "Slovan HAC",
       "Typ": "Männer",
-      "Liga": "Wiener Stadtliga",
-      "Spielort": "Slovan HAC",
-      "Spielort Straße": "Steinbruchstr. 5a",
-      "Spielort PLZ": 1140,
+      "Liga": "Wiener Stadtliga U23",
+      "Spielort": "Helfort",
+      "Spielort Straße": "Kendlerstr. 42",
+      "Spielort PLZ": 1160,
       "Spielort Ort": "Wien",
-      "Latitude": 48.204405,
-      "Longitude": 16.305012
+      "Latitude": 48.205946,
+      "Longitude": 16.310258
     },
     {
       "Spieldatum": "2026-11-29T10:40:00",
@@ -234196,19 +234118,6 @@
       "Longitude": 16.444089
     },
     {
-      "Spieldatum": "2026-11-29T12:00:00",
-      "Heimmannschaft": "Marswiese",
-      "Gastmannschaft": "FC Altera Porta",
-      "Typ": "Frauen",
-      "Liga": "Wiener Frauen Cup powered by UNIQA",
-      "Spielort": "Marswiese",
-      "Spielort Straße": "Neuwaldegger Str. 57a",
-      "Spielort PLZ": 1170,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.240031,
-      "Longitude": 16.277565
-    },
-    {
       "Spieldatum": "2026-11-29T12:30:00",
       "Heimmannschaft": "Slovan HAC",
       "Gastmannschaft": "Wiener Viktoria",
@@ -234326,17 +234235,17 @@
       "Longitude": 16.450798
     },
     {
-      "Spieldatum": "2026-11-29T13:30:00",
-      "Heimmannschaft": "Austria XVII",
-      "Gastmannschaft": "RB Jedlesee",
+      "Spieldatum": "2026-11-29T13:00:00",
+      "Heimmannschaft": "SV Dinamo Helfort",
+      "Gastmannschaft": "SK Slovan HAC",
       "Typ": "Männer",
-      "Liga": "1.Klasse B Reserve",
-      "Spielort": "Polizei Sportanlage",
-      "Spielort Straße": "Dampfschiffhaufen",
-      "Spielort PLZ": 1220,
+      "Liga": "Wiener Stadtliga",
+      "Spielort": "Helfort",
+      "Spielort Straße": "Kendlerstr. 42",
+      "Spielort PLZ": 1160,
       "Spielort Ort": "Wien",
-      "Latitude": 48.221112,
-      "Longitude": 16.430898
+      "Latitude": 48.205946,
+      "Longitude": 16.310258
     },
     {
       "Spieldatum": "2026-11-29T13:30:00",
@@ -234664,19 +234573,6 @@
       "Longitude": 16.425843
     },
     {
-      "Spieldatum": "2026-11-29T15:30:00",
-      "Heimmannschaft": "Austria XVII",
-      "Gastmannschaft": "RB Jedlesee",
-      "Typ": "Männer",
-      "Liga": "1.Klasse B",
-      "Spielort": "Polizei Sportanlage",
-      "Spielort Straße": "Dampfschiffhaufen",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.221112,
-      "Longitude": 16.430898
-    },
-    {
       "Spieldatum": "2026-11-29T16:00:00",
       "Heimmannschaft": "Besa Wien",
       "Gastmannschaft": "ESV Ottakring",
@@ -235002,6 +234898,19 @@
       "Longitude": 16.437126
     },
     {
+      "Spieldatum": "2026-11-30T19:45:00",
+      "Heimmannschaft": "Cro - Vienna",
+      "Gastmannschaft": "A11 - R.Oberlaa",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga U23",
+      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
+      "Spielort Straße": "Eibesbrunnergasse 13",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.16619991249413,
+      "Longitude": 16.336755752563477
+    },
+    {
       "Spieldatum": "2026-11-30T20:30:00",
       "Heimmannschaft": "DSG Philadelphia AC",
       "Gastmannschaft": "DSG Inter Leopoldau",
@@ -235028,6 +234937,19 @@
       "Longitude": 16.425843
     },
     {
+      "Spieldatum": "2026-12-01T18:00:00",
+      "Heimmannschaft": "SV Gerasdorf Stammersdorf",
+      "Gastmannschaft": "Red Star Penzing",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga",
+      "Spielort": "Donau",
+      "Spielort Straße": "Weissauweg 1",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.230013,
+      "Longitude": 16.421625
+    },
+    {
       "Spieldatum": "2026-12-01T19:30:00",
       "Heimmannschaft": "Dinamo Helfort",
       "Gastmannschaft": "LAC - Inter",
@@ -235039,6 +234961,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.205946,
       "Longitude": 16.310258
+    },
+    {
+      "Spieldatum": "2026-12-01T20:00:00",
+      "Heimmannschaft": "Gerasdorf Stammersdorf",
+      "Gastmannschaft": "Red Star Penzing",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga U23",
+      "Spielort": "Donau",
+      "Spielort Straße": "Weissauweg 1",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.230013,
+      "Longitude": 16.421625
     },
     {
       "Spieldatum": "2026-12-02T18:00:00",
@@ -235130,6 +235065,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.1728,
       "Longitude": 16.407439
+    },
+    {
+      "Spieldatum": "2026-12-02T19:15:00",
+      "Heimmannschaft": "FC Altera Porta",
+      "Gastmannschaft": "Marswiese",
+      "Typ": "Frauen",
+      "Liga": "Wiener Frauen Cup powered by UNIQA",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2026-12-02T19:30:00",
@@ -235364,19 +235312,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.239916,
       "Longitude": 16.377702
-    },
-    {
-      "Spieldatum": "2026-12-04T19:30:00",
-      "Heimmannschaft": "DSV Fortuna 05",
-      "Gastmannschaft": "DSG District West AS",
-      "Typ": "Männer",
-      "Liga": "\"Sport-Riss\" Wiener Landescup",
-      "Spielort": "Fortuna 05",
-      "Spielort Straße": "Krottenbachstr. 53",
-      "Spielort PLZ": 1190,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.240363,
-      "Longitude": 16.335761
     },
     {
       "Spieldatum": "2026-12-05T09:00:00",
@@ -235848,6 +235783,19 @@
     },
     {
       "Spieldatum": "2026-12-05T12:30:00",
+      "Heimmannschaft": "DSV Fortuna 05",
+      "Gastmannschaft": "Sportunion Schönbrunn",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga U23",
+      "Spielort": "Fortuna 05",
+      "Spielort Straße": "Krottenbachstr. 53",
+      "Spielort PLZ": 1190,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.240363,
+      "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2026-12-05T12:30:00",
       "Heimmannschaft": "Wiener Akademik A",
       "Gastmannschaft": "Ankerbrot",
       "Typ": "Männer",
@@ -236082,6 +236030,32 @@
     },
     {
       "Spieldatum": "2026-12-05T15:00:00",
+      "Heimmannschaft": "Austria XVII",
+      "Gastmannschaft": "RB Jedlesee",
+      "Typ": "Männer",
+      "Liga": "1.Klasse B Reserve",
+      "Spielort": "Polizei Sportanlage",
+      "Spielort Straße": "Dampfschiffhaufen",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.221112,
+      "Longitude": 16.430898
+    },
+    {
+      "Spieldatum": "2026-12-05T15:00:00",
+      "Heimmannschaft": "DSV Fortuna 05",
+      "Gastmannschaft": "Sportunion Schönbrunn",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga",
+      "Spielort": "Fortuna 05",
+      "Spielort Straße": "Krottenbachstr. 53",
+      "Spielort PLZ": 1190,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.240363,
+      "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2026-12-05T15:00:00",
       "Heimmannschaft": "A11 - R.Oberlaa",
       "Gastmannschaft": "FavAC",
       "Typ": "Männer",
@@ -236157,6 +236131,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165064,
       "Longitude": 16.425843
+    },
+    {
+      "Spieldatum": "2026-12-05T17:00:00",
+      "Heimmannschaft": "Austria XVII",
+      "Gastmannschaft": "RB Jedlesee",
+      "Typ": "Männer",
+      "Liga": "1.Klasse B",
+      "Spielort": "Polizei Sportanlage",
+      "Spielort Straße": "Dampfschiffhaufen",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.221112,
+      "Longitude": 16.430898
     },
     {
       "Spieldatum": "2026-12-05T19:30:00",
@@ -236677,6 +236664,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.1728,
       "Longitude": 16.407439
+    },
+    {
+      "Spieldatum": "2026-12-08T17:00:00",
+      "Heimmannschaft": "DSV Fortuna 05",
+      "Gastmannschaft": "DSG District West AS",
+      "Typ": "Männer",
+      "Liga": "\"Sport-Riss\" Wiener Landescup",
+      "Spielort": "Fortuna 05",
+      "Spielort Straße": "Krottenbachstr. 53",
+      "Spielort PLZ": 1190,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.240363,
+      "Longitude": 16.335761
     },
     {
       "Spieldatum": "2026-12-09T18:30:00",
@@ -295999,19 +295999,6 @@
     },
     {
       "Spieldatum": "2027-05-16T21:59:00",
-      "Heimmannschaft": "Dinamo Helfort",
-      "Gastmannschaft": "Slovan HAC",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga U23",
-      "Spielort": "Helfort",
-      "Spielort Straße": "Kendlerstr. 42",
-      "Spielort PLZ": 1160,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.205946,
-      "Longitude": 16.310258
-    },
-    {
-      "Spieldatum": "2027-05-16T21:59:00",
       "Heimmannschaft": "LAC - Inter",
       "Gastmannschaft": "1.Simmeringer SC",
       "Typ": "Männer",
@@ -296035,6 +296022,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.223531,
       "Longitude": 16.32412
+    },
+    {
+      "Spieldatum": "2027-05-16T21:59:00",
+      "Heimmannschaft": "Slovan HAC",
+      "Gastmannschaft": "Dinamo Helfort",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga U23",
+      "Spielort": "Slovan HAC",
+      "Spielort Straße": "Steinbruchstr. 5a",
+      "Spielort PLZ": 1140,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.204405,
+      "Longitude": 16.305012
     },
     {
       "Spieldatum": "2027-05-16T21:59:00",
@@ -296259,16 +296259,16 @@
     },
     {
       "Spieldatum": "2027-05-16T23:59:00",
-      "Heimmannschaft": "SV Dinamo Helfort",
-      "Gastmannschaft": "SK Slovan HAC",
+      "Heimmannschaft": "SK Slovan HAC",
+      "Gastmannschaft": "SV Dinamo Helfort",
       "Typ": "Männer",
       "Liga": "Wiener Stadtliga",
-      "Spielort": "Helfort",
-      "Spielort Straße": "Kendlerstr. 42",
-      "Spielort PLZ": 1160,
+      "Spielort": "Slovan HAC",
+      "Spielort Straße": "Steinbruchstr. 5a",
+      "Spielort PLZ": 1140,
       "Spielort Ort": "Wien",
-      "Latitude": 48.205946,
-      "Longitude": 16.310258
+      "Latitude": 48.204405,
+      "Longitude": 16.305012
     },
     {
       "Spieldatum": "2027-05-16T23:59:00",
