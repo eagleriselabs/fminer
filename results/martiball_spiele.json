@@ -156575,7 +156575,7 @@
     {
       "Spieldatum": "2026-06-07T22:22:00",
       "Heimmannschaft": "Inzersdorf",
-      "Gastmannschaft": "FC Mauerwerk Immo",
+      "Gastmannschaft": "ASV 13 B",
       "Typ": "Männer",
       "Liga": "C-LIGA U12 C",
       "Spielort": "Gem.Wien Inzersdorf",
@@ -156588,7 +156588,7 @@
     {
       "Spieldatum": "2026-06-07T22:22:00",
       "Heimmannschaft": "Inzersdorf",
-      "Gastmannschaft": "ASV 13 B",
+      "Gastmannschaft": "FC Mauerwerk Immo",
       "Typ": "Männer",
       "Liga": "C-LIGA U12 C",
       "Spielort": "Gem.Wien Inzersdorf",
@@ -215451,6 +215451,19 @@
     },
     {
       "Spieldatum": "2026-11-07T12:00:00",
+      "Heimmannschaft": "Liesing ASK",
+      "Gastmannschaft": "Mariahilf B",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U13 B",
+      "Spielort": "Liesing",
+      "Spielort Straße": "Siebenhirtenstraße 14",
+      "Spielort PLZ": 1230,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.133841,
+      "Longitude": 16.291942
+    },
+    {
+      "Spieldatum": "2026-11-07T12:00:00",
       "Heimmannschaft": "Inzersdorf",
       "Gastmannschaft": "SK Rapid G",
       "Typ": "Männer",
@@ -216995,6 +217008,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.204405,
       "Longitude": 16.305012
+    },
+    {
+      "Spieldatum": "2026-11-07T20:00:00",
+      "Heimmannschaft": "DSG Wiener SK Lation",
+      "Gastmannschaft": "DSG Athletes In Action",
+      "Typ": "Männer",
+      "Liga": "DSG Unterliga A",
+      "Spielort": "Helfort",
+      "Spielort Straße": "Kendlerstr. 42",
+      "Spielort PLZ": 1160,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.205946,
+      "Longitude": 16.310258
     },
     {
       "Spieldatum": "2026-11-07T20:10:00",
@@ -222949,6 +222975,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.215234,
       "Longitude": 16.303975
+    },
+    {
+      "Spieldatum": "2026-11-15T09:00:00",
+      "Heimmannschaft": "ASV 13 A",
+      "Gastmannschaft": "Gerasdorf Stammersdorf A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 C",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
     },
     {
       "Spieldatum": "2026-11-15T09:00:00",
@@ -232012,19 +232051,6 @@
       "Longitude": 16.3925
     },
     {
-      "Spieldatum": "2026-11-27T18:00:00",
-      "Heimmannschaft": "Hirschstetten",
-      "Gastmannschaft": "SC Großfeld",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U13 A",
-      "Spielort": "WFV-22 Hirschstetten",
-      "Spielort Straße": "Oberfeldgasse 41",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.241394,
-      "Longitude": 16.473635
-    },
-    {
       "Spieldatum": "2026-11-27T20:00:00",
       "Heimmannschaft": "Cro - Vienna",
       "Gastmannschaft": "A11 - R.Oberlaa",
@@ -232036,19 +232062,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.16619991249413,
       "Longitude": 16.336755752563477
-    },
-    {
-      "Spieldatum": "2026-11-27T20:00:00",
-      "Heimmannschaft": "Dsg Neulandschule",
-      "Gastmannschaft": "Dsg Celtic Hernals",
-      "Typ": "Männer",
-      "Liga": "DSG Unterliga B",
-      "Spielort": "Ostbahn 11",
-      "Spielort Straße": "Hasenleitengasse 49",
-      "Spielort PLZ": 1110,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.164581,
-      "Longitude": 16.419164
     },
     {
       "Spieldatum": "2026-11-28T09:00:00",
@@ -232153,19 +232166,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.214036,
       "Longitude": 16.519334
-    },
-    {
-      "Spieldatum": "2026-11-28T09:00:00",
-      "Heimmannschaft": "Hirschstetten",
-      "Gastmannschaft": "Wiener Viktoria",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "WFV-22 Hirschstetten",
-      "Spielort Straße": "Oberfeldgasse 41",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.241394,
-      "Longitude": 16.473635
     },
     {
       "Spieldatum": "2026-11-28T09:00:00",
@@ -232481,19 +232481,6 @@
     },
     {
       "Spieldatum": "2026-11-28T12:00:00",
-      "Heimmannschaft": "Marswiese",
-      "Gastmannschaft": "Schwechat SV",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U15",
-      "Spielort": "Marswiese",
-      "Spielort Straße": "Neuwaldegger Str. 57a",
-      "Spielort PLZ": 1170,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.240031,
-      "Longitude": 16.277565
-    },
-    {
-      "Spieldatum": "2026-11-28T12:00:00",
       "Heimmannschaft": "Ankerbrot",
       "Gastmannschaft": "Hellas Kagran G",
       "Typ": "Männer",
@@ -232504,19 +232491,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.159325,
       "Longitude": 16.367574
-    },
-    {
-      "Spieldatum": "2026-11-28T12:00:00",
-      "Heimmannschaft": "DSG Football School",
-      "Gastmannschaft": "Hellas Kagran",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U15",
-      "Spielort": "Nord Wien Platz",
-      "Spielort Straße": "Jedlersdorfer Platz 25",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.28306,
-      "Longitude": 16.409595
     },
     {
       "Spieldatum": "2026-11-28T12:00:00",
@@ -232582,19 +232556,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.223531,
       "Longitude": 16.32412
-    },
-    {
-      "Spieldatum": "2026-11-28T12:00:00",
-      "Heimmannschaft": "Dynama*Dynamo Donau FC",
-      "Gastmannschaft": "Wiener Viktoria",
-      "Typ": "Frauen",
-      "Liga": "Wiener Frauen Cup powered by UNIQA",
-      "Spielort": "Nord Wien Platz",
-      "Spielort Straße": "Jedlersdorfer Platz 25",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.28306,
-      "Longitude": 16.409595
     },
     {
       "Spieldatum": "2026-11-28T12:00:00",
@@ -232764,19 +232725,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.135722,
       "Longitude": 16.344692
-    },
-    {
-      "Spieldatum": "2026-11-28T14:00:00",
-      "Heimmannschaft": "DSG Vienna Internationals",
-      "Gastmannschaft": "Dsg Spice Balls",
-      "Typ": "Männer",
-      "Liga": "DSG LIGA",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2026-11-28T14:00:00",
@@ -233000,19 +232948,6 @@
       "Longitude": 16.310258
     },
     {
-      "Spieldatum": "2026-11-28T16:30:00",
-      "Heimmannschaft": "DSG Rudell SKF",
-      "Gastmannschaft": "DSG Ukraina Wien SKV",
-      "Typ": "Männer",
-      "Liga": "DSG Oberliga A",
-      "Spielort": "LAC",
-      "Spielort Straße": "Baumg. 87",
-      "Spielort PLZ": 1030,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.19099,
-      "Longitude": 16.408953
-    },
-    {
       "Spieldatum": "2026-11-28T17:00:00",
       "Heimmannschaft": "FK Austria Wien",
       "Gastmannschaft": "RZ Pellets WAC",
@@ -233037,32 +232972,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.241394,
       "Longitude": 16.473635
-    },
-    {
-      "Spieldatum": "2026-11-28T17:15:00",
-      "Heimmannschaft": "DSG Young Boys Döbling",
-      "Gastmannschaft": "DSG Aurora Athletics",
-      "Typ": "Männer",
-      "Liga": "DSG 1. Klasse A",
-      "Spielort": "Fortuna 05",
-      "Spielort Straße": "Krottenbachstr. 53",
-      "Spielort PLZ": 1190,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.240363,
-      "Longitude": 16.335761
-    },
-    {
-      "Spieldatum": "2026-11-28T17:30:00",
-      "Heimmannschaft": "DSG Wien Wanderers FC",
-      "Gastmannschaft": "DSG Roter Stern",
-      "Typ": "Männer",
-      "Liga": "DSG 1. Klasse A",
-      "Spielort": "Polizei Sportanlage",
-      "Spielort Straße": "Dampfschiffhaufen",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.221112,
-      "Longitude": 16.430898
     },
     {
       "Spieldatum": "2026-11-28T18:00:00",
@@ -233154,19 +233063,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.183499,
       "Longitude": 16.398671
-    },
-    {
-      "Spieldatum": "2026-11-29T09:00:00",
-      "Heimmannschaft": "Aspern",
-      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U13 A",
-      "Spielort": "Aspern",
-      "Spielort Straße": "Biberhaufenweg 18",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.214871,
-      "Longitude": 16.48207
     },
     {
       "Spieldatum": "2026-11-29T09:00:00",
@@ -233416,19 +233312,6 @@
       "Longitude": 16.370454
     },
     {
-      "Spieldatum": "2026-11-29T11:00:00",
-      "Heimmannschaft": "SR Donaufeld",
-      "Gastmannschaft": "ASV 13",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U15",
-      "Spielort": "Donaufeld",
-      "Spielort Straße": "Nordmanngasse 24",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.250543,
-      "Longitude": 16.418322
-    },
-    {
       "Spieldatum": "2026-11-29T11:15:00",
       "Heimmannschaft": "Aspern",
       "Gastmannschaft": "Kapellerfeld A",
@@ -233508,19 +233391,6 @@
     },
     {
       "Spieldatum": "2026-11-29T12:00:00",
-      "Heimmannschaft": "Mariahilf A",
-      "Gastmannschaft": "Wiener Viktoria",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U13 A",
-      "Spielort": "SGP Simmering",
-      "Spielort Straße": "Leberstr. 84",
-      "Spielort PLZ": 1110,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.1728,
-      "Longitude": 16.407439
-    },
-    {
-      "Spieldatum": "2026-11-29T12:00:00",
       "Heimmannschaft": "SU Schönbrunn",
       "Gastmannschaft": "Rennweger SV",
       "Typ": "Männer",
@@ -233544,58 +233414,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.241765,
       "Longitude": 16.444089
-    },
-    {
-      "Spieldatum": "2026-11-29T12:30:00",
-      "Heimmannschaft": "Slovan HAC",
-      "Gastmannschaft": "Wiener Viktoria",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U15",
-      "Spielort": "Slovan HAC",
-      "Spielort Straße": "Steinbruchstr. 5a",
-      "Spielort PLZ": 1140,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.204405,
-      "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2026-11-29T12:30:00",
-      "Heimmannschaft": "Wiener Sport - Club",
-      "Gastmannschaft": "1.Simmeringer SC",
-      "Typ": "Männer",
-      "Liga": "WFV-LIGA U13",
-      "Spielort": "Trainingszentrum Wr. Sportklub",
-      "Spielort Straße": "Erdbrustgasse 4-18",
-      "Spielort PLZ": 1160,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.215234,
-      "Longitude": 16.303975
-    },
-    {
-      "Spieldatum": "2026-11-29T13:00:00",
-      "Heimmannschaft": "SR Donaufeld",
-      "Gastmannschaft": "ASV 13",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U17",
-      "Spielort": "Donaufeld",
-      "Spielort Straße": "Nordmanngasse 24",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.250543,
-      "Longitude": 16.418322
-    },
-    {
-      "Spieldatum": "2026-11-29T13:00:00",
-      "Heimmannschaft": "Aspern",
-      "Gastmannschaft": "Kapellerfeld",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U14 A",
-      "Spielort": "Aspern",
-      "Spielort Straße": "Biberhaufenweg 18",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.214871,
-      "Longitude": 16.48207
     },
     {
       "Spieldatum": "2026-11-29T13:00:00",
@@ -233677,19 +233495,6 @@
     },
     {
       "Spieldatum": "2026-11-29T14:00:00",
-      "Heimmannschaft": "SU Schönbrunn",
-      "Gastmannschaft": "Mannswörth",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U17",
-      "Spielort": "Sportunion Schönbrunn",
-      "Spielort Straße": "Hervicusg. 13-15",
-      "Spielort PLZ": 1120,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.166628,
-      "Longitude": 16.304792
-    },
-    {
-      "Spieldatum": "2026-11-29T14:00:00",
       "Heimmannschaft": "Elite",
       "Gastmannschaft": "Ankerbrot",
       "Typ": "Männer",
@@ -233729,45 +233534,6 @@
     },
     {
       "Spieldatum": "2026-11-29T14:00:00",
-      "Heimmannschaft": "Mariahilf A",
-      "Gastmannschaft": "Wiener Viktoria",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U14 A",
-      "Spielort": "SGP Simmering",
-      "Spielort Straße": "Leberstr. 84",
-      "Spielort PLZ": 1110,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.1728,
-      "Longitude": 16.407439
-    },
-    {
-      "Spieldatum": "2026-11-29T14:00:00",
-      "Heimmannschaft": "DSG Dynama*Dynamo Donau FC",
-      "Gastmannschaft": "Dsg Celtic Salmannsd.",
-      "Typ": "Männer",
-      "Liga": "DSG Oberliga A",
-      "Spielort": "Nord Wien Platz",
-      "Spielort Straße": "Jedlersdorfer Platz 25",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.28306,
-      "Longitude": 16.409595
-    },
-    {
-      "Spieldatum": "2026-11-29T14:00:00",
-      "Heimmannschaft": "Süssenbrunn",
-      "Gastmannschaft": "SR Donaufeld 1b",
-      "Typ": "Männer",
-      "Liga": "Oberliga B",
-      "Spielort": "FAC-Platz",
-      "Spielort Straße": "Hopfengasse 8",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.269916,
-      "Longitude": 16.3925
-    },
-    {
-      "Spieldatum": "2026-11-29T14:00:00",
       "Heimmannschaft": "USC Landhaus 1b",
       "Gastmannschaft": "SU Schönbrunn",
       "Typ": "Frauen",
@@ -233791,19 +233557,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.230244,
       "Longitude": 16.450798
-    },
-    {
-      "Spieldatum": "2026-11-29T14:30:00",
-      "Heimmannschaft": "Slovan HAC",
-      "Gastmannschaft": "Gerasdorf Stammersdorf",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U17",
-      "Spielort": "Slovan HAC",
-      "Spielort Straße": "Steinbruchstr. 5a",
-      "Spielort PLZ": 1140,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.204405,
-      "Longitude": 16.305012
     },
     {
       "Spieldatum": "2026-11-29T15:00:00",
@@ -233830,32 +233583,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.205946,
       "Longitude": 16.310258
-    },
-    {
-      "Spieldatum": "2026-11-29T16:00:00",
-      "Heimmannschaft": "Bozok Wien",
-      "Gastmannschaft": "Wollers Komet",
-      "Typ": "Männer",
-      "Liga": "1.Klasse B Reserve",
-      "Spielort": "SGP Simmering",
-      "Spielort Straße": "Leberstr. 84",
-      "Spielort PLZ": 1110,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.1728,
-      "Longitude": 16.407439
-    },
-    {
-      "Spieldatum": "2026-11-29T16:00:00",
-      "Heimmannschaft": "ASK Erlaa Torpedo 03",
-      "Gastmannschaft": "Essling",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "ASK Erlaa",
-      "Spielort Straße": "Meischlgasse 26",
-      "Spielort PLZ": 1230,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.141549296954906,
-      "Longitude": 16.3216495513916
     },
     {
       "Spieldatum": "2026-11-29T16:00:00",
@@ -233934,32 +233661,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.204405,
       "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2026-11-29T17:00:00",
-      "Heimmannschaft": "DSG Going Toulouse",
-      "Gastmannschaft": "Dsg O.St.Veit.Bierstube",
-      "Typ": "Männer",
-      "Liga": "DSG Oberliga A",
-      "Spielort": "Helfort",
-      "Spielort Straße": "Kendlerstr. 42",
-      "Spielort PLZ": 1160,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.205946,
-      "Longitude": 16.310258
-    },
-    {
-      "Spieldatum": "2026-11-29T18:00:00",
-      "Heimmannschaft": "Bozok Wien",
-      "Gastmannschaft": "Wollers Komet",
-      "Typ": "Männer",
-      "Liga": "1.Klasse B",
-      "Spielort": "SGP Simmering",
-      "Spielort Straße": "Leberstr. 84",
-      "Spielort PLZ": 1110,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.1728,
-      "Longitude": 16.407439
     },
     {
       "Spieldatum": "2026-11-29T18:00:00",
@@ -234313,19 +234014,6 @@
       "Longitude": 16.519334
     },
     {
-      "Spieldatum": "2026-12-02T19:00:00",
-      "Heimmannschaft": "Mariahilf A",
-      "Gastmannschaft": "Slovan HAC A",
-      "Typ": "Männer",
-      "Liga": "JUGENDCUP U14",
-      "Spielort": "SGP Simmering",
-      "Spielort Straße": "Leberstr. 84",
-      "Spielort PLZ": 1110,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.1728,
-      "Longitude": 16.407439
-    },
-    {
       "Spieldatum": "2026-12-02T19:15:00",
       "Heimmannschaft": "FC Altera Porta",
       "Gastmannschaft": "Marswiese",
@@ -234604,12 +234292,12 @@
       "Gastmannschaft": "Mannswörth",
       "Typ": "Männer",
       "Liga": "A-LIGA U17",
-      "Spielort": "ASVÖ 13",
-      "Spielort Straße": "Linienamtsg. 7",
-      "Spielort PLZ": 1130,
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
       "Spielort Ort": "Wien",
-      "Latitude": 48.163089,
-      "Longitude": 16.276184
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2026-12-03T19:15:00",
@@ -234626,16 +234314,16 @@
     },
     {
       "Spieldatum": "2026-12-03T19:30:00",
-      "Heimmannschaft": "DSV Fortuna 05",
-      "Gastmannschaft": "Sportunion Schönbrunn",
+      "Heimmannschaft": "Sportunion Schönbrunn",
+      "Gastmannschaft": "DSV Fortuna 05",
       "Typ": "Männer",
       "Liga": "2. Landesliga",
-      "Spielort": "Fortuna 05",
-      "Spielort Straße": "Krottenbachstr. 53",
-      "Spielort PLZ": 1190,
+      "Spielort": "Sportunion Schönbrunn",
+      "Spielort Straße": "Hervicusg. 13-15",
+      "Spielort PLZ": 1120,
       "Spielort Ort": "Wien",
-      "Latitude": 48.240363,
-      "Longitude": 16.335761
+      "Latitude": 48.166628,
+      "Longitude": 16.304792
     },
     {
       "Spieldatum": "2026-12-03T19:30:00",
@@ -234649,19 +234337,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.250398,
       "Longitude": 16.449018
-    },
-    {
-      "Spieldatum": "2026-12-03T19:45:00",
-      "Heimmannschaft": "NAC",
-      "Gastmannschaft": "ASV 13",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "Post Sportanlage",
-      "Spielort Straße": "Roggendorfg. 2",
-      "Spielort PLZ": 1170,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.223531,
-      "Longitude": 16.32412
     },
     {
       "Spieldatum": "2026-12-03T20:00:00",
@@ -234714,19 +234389,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.199991,
       "Longitude": 16.276404
-    },
-    {
-      "Spieldatum": "2026-12-03T22:22:00",
-      "Heimmannschaft": "DSG Meidling",
-      "Gastmannschaft": "DSG Argos United 09",
-      "Typ": "Männer",
-      "Liga": "DSG Unterliga B",
-      "Spielort": "KR Wiener Viktoria Platz (Wien 12. Bez.)",
-      "Spielort Straße": "Oswaldgasse 34",
-      "Spielort PLZ": 1120,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.1676533,
-      "Longitude": 16.3253127
     },
     {
       "Spieldatum": "2026-12-04T18:00:00",
@@ -234795,6 +234457,19 @@
     },
     {
       "Spieldatum": "2026-12-04T19:00:00",
+      "Heimmannschaft": "Essling",
+      "Gastmannschaft": "ASV 13",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U15",
+      "Spielort": "Essling",
+      "Spielort Straße": "Kirschenallee 2-4",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.214036,
+      "Longitude": 16.519334
+    },
+    {
+      "Spieldatum": "2026-12-04T19:00:00",
       "Heimmannschaft": "Liesing ASK",
       "Gastmannschaft": "FavAC 1b",
       "Typ": "Männer",
@@ -234808,16 +234483,16 @@
     },
     {
       "Spieldatum": "2026-12-04T19:30:00",
-      "Heimmannschaft": "DSV Fortuna 05",
-      "Gastmannschaft": "Sportunion Schönbrunn",
+      "Heimmannschaft": "Sportunion Schönbrunn",
+      "Gastmannschaft": "DSV Fortuna 05",
       "Typ": "Männer",
       "Liga": "2. Landesliga U23",
-      "Spielort": "Fortuna 05",
-      "Spielort Straße": "Krottenbachstr. 53",
-      "Spielort PLZ": 1190,
+      "Spielort": "Sportunion Schönbrunn",
+      "Spielort Straße": "Hervicusg. 13-15",
+      "Spielort PLZ": 1120,
       "Spielort Ort": "Wien",
-      "Latitude": 48.240363,
-      "Longitude": 16.335761
+      "Latitude": 48.166628,
+      "Longitude": 16.304792
     },
     {
       "Spieldatum": "2026-12-04T20:00:00",
@@ -234857,19 +234532,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
-    },
-    {
-      "Spieldatum": "2026-12-04T20:00:00",
-      "Heimmannschaft": "Slovan HAC",
-      "Gastmannschaft": "Donau",
-      "Typ": "Männer",
-      "Liga": "WFV-LIGA U18",
-      "Spielort": "Slovan HAC",
-      "Spielort Straße": "Steinbruchstr. 5a",
-      "Spielort PLZ": 1140,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.204405,
-      "Longitude": 16.305012
     },
     {
       "Spieldatum": "2026-12-05T09:00:00",
@@ -235003,19 +234665,6 @@
     },
     {
       "Spieldatum": "2026-12-05T10:00:00",
-      "Heimmannschaft": "ASV 13",
-      "Gastmannschaft": "Essling",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U15",
-      "Spielort": "ASVÖ 13",
-      "Spielort Straße": "Linienamtsg. 7",
-      "Spielort PLZ": 1130,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.163089,
-      "Longitude": 16.276184
-    },
-    {
-      "Spieldatum": "2026-12-05T10:00:00",
       "Heimmannschaft": "1.Simmeringer SC A",
       "Gastmannschaft": "TWL Elektra A",
       "Typ": "Männer",
@@ -235143,19 +234792,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.215234,
       "Longitude": 16.303975
-    },
-    {
-      "Spieldatum": "2026-12-05T11:00:00",
-      "Heimmannschaft": "SR Donaufeld",
-      "Gastmannschaft": "1980 Wien",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U15",
-      "Spielort": "Donaufeld",
-      "Spielort Straße": "Nordmanngasse 24",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.250543,
-      "Longitude": 16.418322
     },
     {
       "Spieldatum": "2026-12-05T11:00:00",
@@ -235419,19 +235055,6 @@
     },
     {
       "Spieldatum": "2026-12-05T13:00:00",
-      "Heimmannschaft": "SR Donaufeld",
-      "Gastmannschaft": "Gerasdorf Stammersdorf",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U17",
-      "Spielort": "Donaufeld",
-      "Spielort Straße": "Nordmanngasse 24",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.250543,
-      "Longitude": 16.418322
-    },
-    {
-      "Spieldatum": "2026-12-05T13:00:00",
       "Heimmannschaft": "Elite A",
       "Gastmannschaft": "Mariahilf A",
       "Typ": "Männer",
@@ -235640,6 +235263,19 @@
     },
     {
       "Spieldatum": "2026-12-05T15:00:00",
+      "Heimmannschaft": "NAC",
+      "Gastmannschaft": "ASV 13",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga U23",
+      "Spielort": "NAC",
+      "Spielort Straße": "Grinzinger Straße 111",
+      "Spielort PLZ": 1190,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.254256,
+      "Longitude": 16.360667
+    },
+    {
+      "Spieldatum": "2026-12-05T15:00:00",
       "Heimmannschaft": "A11 - R.Oberlaa",
       "Gastmannschaft": "FavAC",
       "Typ": "Männer",
@@ -235767,6 +235403,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.159325,
       "Longitude": 16.367574
+    },
+    {
+      "Spieldatum": "2026-12-05T17:00:00",
+      "Heimmannschaft": "DSG Going Toulouse",
+      "Gastmannschaft": "Dsg O.St.Veit.Bierstube",
+      "Typ": "Männer",
+      "Liga": "DSG Oberliga A",
+      "Spielort": "Helfort",
+      "Spielort Straße": "Kendlerstr. 42",
+      "Spielort PLZ": 1160,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.205946,
+      "Longitude": 16.310258
     },
     {
       "Spieldatum": "2026-12-05T17:30:00",
@@ -236017,6 +235666,19 @@
     },
     {
       "Spieldatum": "2026-12-06T11:00:00",
+      "Heimmannschaft": "DSG Los Andes FC",
+      "Gastmannschaft": "DSG Eurasya",
+      "Typ": "Männer",
+      "Liga": "DSG Unterliga A",
+      "Spielort": "LAC",
+      "Spielort Straße": "Baumg. 87",
+      "Spielort PLZ": 1030,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.19099,
+      "Longitude": 16.408953
+    },
+    {
+      "Spieldatum": "2026-12-06T11:00:00",
       "Heimmannschaft": "Gartenstadt",
       "Gastmannschaft": "Donau 1b",
       "Typ": "Männer",
@@ -236105,6 +235767,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.166628,
       "Longitude": 16.304792
+    },
+    {
+      "Spieldatum": "2026-12-06T12:00:00",
+      "Heimmannschaft": "A XIII Auhof Center",
+      "Gastmannschaft": "Schwechat SV",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga U23",
+      "Spielort": "Kinkplatz - Austria 13",
+      "Spielort Straße": "Kinkplatz",
+      "Spielort PLZ": 1140,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.199991,
+      "Longitude": 16.276404
     },
     {
       "Spieldatum": "2026-12-06T12:15:00",
@@ -236212,6 +235887,19 @@
     },
     {
       "Spieldatum": "2026-12-06T13:00:00",
+      "Heimmannschaft": "Dsg Neulandschule",
+      "Gastmannschaft": "Dsg Celtic Hernals",
+      "Typ": "Männer",
+      "Liga": "DSG Unterliga B",
+      "Spielort": "Ostbahn 11",
+      "Spielort Straße": "Hasenleitengasse 49",
+      "Spielort PLZ": 1110,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.164581,
+      "Longitude": 16.419164
+    },
+    {
+      "Spieldatum": "2026-12-06T13:00:00",
       "Heimmannschaft": "FCK Wien",
       "Gastmannschaft": "Ober St.Veit",
       "Typ": "Männer",
@@ -236222,6 +235910,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165064,
       "Longitude": 16.425843
+    },
+    {
+      "Spieldatum": "2026-12-06T13:30:00",
+      "Heimmannschaft": "DSG Wien Wanderers FC",
+      "Gastmannschaft": "DSG Roter Stern",
+      "Typ": "Männer",
+      "Liga": "DSG 1. Klasse A",
+      "Spielort": "Polizei Sportanlage",
+      "Spielort Straße": "Dampfschiffhaufen",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.221112,
+      "Longitude": 16.430898
     },
     {
       "Spieldatum": "2026-12-06T13:45:00",
@@ -236248,19 +235949,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.199991,
       "Longitude": 16.276404
-    },
-    {
-      "Spieldatum": "2026-12-06T14:00:00",
-      "Heimmannschaft": "DSG Los Andes FC",
-      "Gastmannschaft": "DSG Eurasya",
-      "Typ": "Männer",
-      "Liga": "DSG Unterliga A",
-      "Spielort": "LAC",
-      "Spielort Straße": "Baumg. 87",
-      "Spielort PLZ": 1030,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.19099,
-      "Longitude": 16.408953
     },
     {
       "Spieldatum": "2026-12-06T14:30:00",
@@ -236300,6 +235988,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.250398,
       "Longitude": 16.449018
+    },
+    {
+      "Spieldatum": "2026-12-06T15:00:00",
+      "Heimmannschaft": "Bozok Wien",
+      "Gastmannschaft": "Wollers Komet",
+      "Typ": "Männer",
+      "Liga": "1.Klasse B",
+      "Spielort": "Ostbahn 11",
+      "Spielort Straße": "Hasenleitengasse 49",
+      "Spielort PLZ": 1110,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.164581,
+      "Longitude": 16.419164
     },
     {
       "Spieldatum": "2026-12-06T15:00:00",
@@ -236381,6 +236082,19 @@
     },
     {
       "Spieldatum": "2026-12-06T17:00:00",
+      "Heimmannschaft": "Bozok Wien",
+      "Gastmannschaft": "Wollers Komet",
+      "Typ": "Männer",
+      "Liga": "1.Klasse B Reserve",
+      "Spielort": "Ostbahn 11",
+      "Spielort Straße": "Hasenleitengasse 49",
+      "Spielort PLZ": 1110,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.164581,
+      "Longitude": 16.419164
+    },
+    {
+      "Spieldatum": "2026-12-06T17:00:00",
       "Heimmannschaft": "ASK Erlaa Torpedo 03",
       "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
       "Typ": "Männer",
@@ -236417,6 +236131,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.28306,
       "Longitude": 16.409595
+    },
+    {
+      "Spieldatum": "2026-12-06T18:00:00",
+      "Heimmannschaft": "DSG Vienna Internationals",
+      "Gastmannschaft": "Dsg Spice Balls",
+      "Typ": "Männer",
+      "Liga": "DSG LIGA",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2026-12-06T22:22:00",
@@ -236484,6 +236211,19 @@
       "Longitude": 16.443979
     },
     {
+      "Spieldatum": "2026-12-08T10:00:00",
+      "Heimmannschaft": "Aspern",
+      "Gastmannschaft": "Kapellerfeld",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U14 A",
+      "Spielort": "Aspern",
+      "Spielort Straße": "Biberhaufenweg 18",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.214871,
+      "Longitude": 16.48207
+    },
+    {
       "Spieldatum": "2026-12-08T11:00:00",
       "Heimmannschaft": "Gersthofer SV",
       "Gastmannschaft": "1210 Wien",
@@ -236510,6 +236250,19 @@
       "Longitude": 16.370454
     },
     {
+      "Spieldatum": "2026-12-08T12:00:00",
+      "Heimmannschaft": "Aspern",
+      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U13 A",
+      "Spielort": "Aspern",
+      "Spielort Straße": "Biberhaufenweg 18",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.214871,
+      "Longitude": 16.48207
+    },
+    {
       "Spieldatum": "2026-12-08T13:00:00",
       "Heimmannschaft": "Gersthofer SV",
       "Gastmannschaft": "NAC",
@@ -236521,6 +236274,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.225324870552456,
       "Longitude": 16.328420452719126
+    },
+    {
+      "Spieldatum": "2026-12-08T13:00:00",
+      "Heimmannschaft": "Süssenbrunn",
+      "Gastmannschaft": "SR Donaufeld 1b",
+      "Typ": "Männer",
+      "Liga": "Oberliga B",
+      "Spielort": "FAC-Platz",
+      "Spielort Straße": "Hopfengasse 8",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.269916,
+      "Longitude": 16.3925
     },
     {
       "Spieldatum": "2026-12-08T14:30:00",
@@ -236563,6 +236329,19 @@
     },
     {
       "Spieldatum": "2026-12-08T18:00:00",
+      "Heimmannschaft": "DSG Dynama*Dynamo Donau FC",
+      "Gastmannschaft": "Dsg Celtic Salmannsd.",
+      "Typ": "Männer",
+      "Liga": "DSG Oberliga A",
+      "Spielort": "Nord Wien Platz",
+      "Spielort Straße": "Jedlersdorfer Platz 25",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.28306,
+      "Longitude": 16.409595
+    },
+    {
+      "Spieldatum": "2026-12-08T18:00:00",
       "Heimmannschaft": "DSG Play Together Now",
       "Gastmannschaft": "DSG Hotel Kalcio",
       "Typ": "Männer",
@@ -236575,17 +236354,17 @@
       "Longitude": 16.399002
     },
     {
-      "Spieldatum": "2026-12-09T18:30:00",
-      "Heimmannschaft": "Slovan HAC",
-      "Gastmannschaft": "1210 Wien",
+      "Spieldatum": "2026-12-10T19:00:00",
+      "Heimmannschaft": "Mariahilf A",
+      "Gastmannschaft": "Slovan HAC A",
       "Typ": "Männer",
-      "Liga": "B-LIGA U15",
-      "Spielort": "Slovan HAC",
-      "Spielort Straße": "Steinbruchstr. 5a",
-      "Spielort PLZ": 1140,
+      "Liga": "JUGENDCUP U14",
+      "Spielort": "SGP Simmering",
+      "Spielort Straße": "Leberstr. 84",
+      "Spielort PLZ": 1110,
       "Spielort Ort": "Wien",
-      "Latitude": 48.204405,
-      "Longitude": 16.305012
+      "Latitude": 48.1728,
+      "Longitude": 16.407439
     },
     {
       "Spieldatum": "2026-12-10T20:00:00",
@@ -236627,6 +236406,19 @@
       "Longitude": 16.276404
     },
     {
+      "Spieldatum": "2026-12-11T19:00:00",
+      "Heimmannschaft": "SU Schönbrunn",
+      "Gastmannschaft": "Mannswörth",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U17",
+      "Spielort": "Sportunion Schönbrunn",
+      "Spielort Straße": "Hervicusg. 13-15",
+      "Spielort PLZ": 1120,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.166628,
+      "Longitude": 16.304792
+    },
+    {
       "Spieldatum": "2026-12-12T10:00:00",
       "Heimmannschaft": "A XIII Auhof Center",
       "Gastmannschaft": "DSV Fortuna 05",
@@ -236640,11 +236432,37 @@
       "Longitude": 16.276404
     },
     {
+      "Spieldatum": "2026-12-12T12:00:00",
+      "Heimmannschaft": "DSG Young Boys Döbling",
+      "Gastmannschaft": "DSG Aurora Athletics",
+      "Typ": "Männer",
+      "Liga": "DSG 1. Klasse A",
+      "Spielort": "Fortuna 05",
+      "Spielort Straße": "Krottenbachstr. 53",
+      "Spielort PLZ": 1190,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.240363,
+      "Longitude": 16.335761
+    },
+    {
       "Spieldatum": "2026-12-12T13:00:00",
       "Heimmannschaft": "1210 Wien",
       "Gastmannschaft": "Rennweger SV",
       "Typ": "Männer",
       "Liga": "B-LIGA U15",
+      "Spielort": "Nord Wien Platz",
+      "Spielort Straße": "Jedlersdorfer Platz 25",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.28306,
+      "Longitude": 16.409595
+    },
+    {
+      "Spieldatum": "2026-12-12T15:00:00",
+      "Heimmannschaft": "Dynama*Dynamo Donau FC",
+      "Gastmannschaft": "Wiener Viktoria",
+      "Typ": "Frauen",
+      "Liga": "Wiener Frauen Cup powered by UNIQA",
       "Spielort": "Nord Wien Platz",
       "Spielort Straße": "Jedlersdorfer Platz 25",
       "Spielort PLZ": 1210,
@@ -236703,6 +236521,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.239916,
       "Longitude": 16.377702
+    },
+    {
+      "Spieldatum": "2026-12-13T14:00:00",
+      "Heimmannschaft": "DSG Rudell SKF",
+      "Gastmannschaft": "DSG Ukraina Wien SKV",
+      "Typ": "Männer",
+      "Liga": "DSG Oberliga A",
+      "Spielort": "LAC",
+      "Spielort Straße": "Baumg. 87",
+      "Spielort PLZ": 1030,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.19099,
+      "Longitude": 16.408953
     },
     {
       "Spieldatum": "2027-01-23T00:00:00",
@@ -236822,6 +236653,19 @@
       "Longitude": 16.419164
     },
     {
+      "Spieldatum": "2027-02-13T16:00:00",
+      "Heimmannschaft": "Marswiese",
+      "Gastmannschaft": "Schwechat SV",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U15",
+      "Spielort": "Marswiese",
+      "Spielort Straße": "Neuwaldegger Str. 57a",
+      "Spielort PLZ": 1170,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.240031,
+      "Longitude": 16.277565
+    },
+    {
       "Spieldatum": "2027-02-14T11:30:00",
       "Heimmannschaft": "ASK Erlaa Torpedo 03 A",
       "Gastmannschaft": "1.Simmeringer SC A",
@@ -236849,6 +236693,149 @@
     },
     {
       "Spieldatum": "2027-02-14T22:22:00",
+      "Heimmannschaft": "SR Donaufeld",
+      "Gastmannschaft": "1980 Wien",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U15",
+      "Spielort": "Donaufeld",
+      "Spielort Straße": "Nordmanngasse 24",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.250543,
+      "Longitude": 16.418322
+    },
+    {
+      "Spieldatum": "2027-02-14T22:22:00",
+      "Heimmannschaft": "SR Donaufeld",
+      "Gastmannschaft": "ASV 13",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U15",
+      "Spielort": "Donaufeld",
+      "Spielort Straße": "Nordmanngasse 24",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.250543,
+      "Longitude": 16.418322
+    },
+    {
+      "Spieldatum": "2027-02-14T22:22:00",
+      "Heimmannschaft": "SR Donaufeld",
+      "Gastmannschaft": "ASV 13",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U17",
+      "Spielort": "Donaufeld",
+      "Spielort Straße": "Nordmanngasse 24",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.250543,
+      "Longitude": 16.418322
+    },
+    {
+      "Spieldatum": "2027-02-14T22:22:00",
+      "Heimmannschaft": "SR Donaufeld",
+      "Gastmannschaft": "Gerasdorf Stammersdorf",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U17",
+      "Spielort": "Donaufeld",
+      "Spielort Straße": "Nordmanngasse 24",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.250543,
+      "Longitude": 16.418322
+    },
+    {
+      "Spieldatum": "2027-02-14T22:22:00",
+      "Heimmannschaft": "Slovan HAC",
+      "Gastmannschaft": "Gerasdorf Stammersdorf",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U17",
+      "Spielort": "Slovan HAC",
+      "Spielort Straße": "Steinbruchstr. 5a",
+      "Spielort PLZ": 1140,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.204405,
+      "Longitude": 16.305012
+    },
+    {
+      "Spieldatum": "2027-02-14T22:22:00",
+      "Heimmannschaft": "Slovan HAC",
+      "Gastmannschaft": "1210 Wien",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U15",
+      "Spielort": "Slovan HAC",
+      "Spielort Straße": "Steinbruchstr. 5a",
+      "Spielort PLZ": 1140,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.204405,
+      "Longitude": 16.305012
+    },
+    {
+      "Spieldatum": "2027-02-14T22:22:00",
+      "Heimmannschaft": "Slovan HAC",
+      "Gastmannschaft": "Wiener Viktoria",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U15",
+      "Spielort": "Slovan HAC",
+      "Spielort Straße": "Steinbruchstr. 5a",
+      "Spielort PLZ": 1140,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.204405,
+      "Longitude": 16.305012
+    },
+    {
+      "Spieldatum": "2027-02-14T22:22:00",
+      "Heimmannschaft": "ASK Erlaa Torpedo 03",
+      "Gastmannschaft": "Essling",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U17",
+      "Spielort": "ASK Erlaa",
+      "Spielort Straße": "Meischlgasse 26",
+      "Spielort PLZ": 1230,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.141549296954906,
+      "Longitude": 16.3216495513916
+    },
+    {
+      "Spieldatum": "2027-02-14T22:22:00",
+      "Heimmannschaft": "Hirschstetten",
+      "Gastmannschaft": "Wiener Viktoria",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U17",
+      "Spielort": "WFV-22 Hirschstetten",
+      "Spielort Straße": "Oberfeldgasse 41",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.241394,
+      "Longitude": 16.473635
+    },
+    {
+      "Spieldatum": "2027-02-14T22:22:00",
+      "Heimmannschaft": "Mariahilf A",
+      "Gastmannschaft": "Wiener Viktoria",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U14 A",
+      "Spielort": "SGP Simmering",
+      "Spielort Straße": "Leberstr. 84",
+      "Spielort PLZ": 1110,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.1728,
+      "Longitude": 16.407439
+    },
+    {
+      "Spieldatum": "2027-02-14T22:22:00",
+      "Heimmannschaft": "DSG Football School",
+      "Gastmannschaft": "Hellas Kagran",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U15",
+      "Spielort": "Nord Wien Platz",
+      "Spielort Straße": "Jedlersdorfer Platz 25",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.28306,
+      "Longitude": 16.409595
+    },
+    {
+      "Spieldatum": "2027-02-14T22:22:00",
       "Heimmannschaft": "A11 - R.Oberlaa",
       "Gastmannschaft": "Gerasdorf Stammersdorf",
       "Typ": "Männer",
@@ -236872,6 +236859,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240363,
       "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2027-02-14T22:22:00",
+      "Heimmannschaft": "Wiener Sport - Club",
+      "Gastmannschaft": "1.Simmeringer SC",
+      "Typ": "Männer",
+      "Liga": "WFV-LIGA U13",
+      "Spielort": "Trainingszentrum Wr. Sportklub",
+      "Spielort Straße": "Erdbrustgasse 4-18",
+      "Spielort PLZ": 1160,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.215234,
+      "Longitude": 16.303975
+    },
+    {
+      "Spieldatum": "2027-02-14T22:22:00",
+      "Heimmannschaft": "Slovan HAC",
+      "Gastmannschaft": "Donau",
+      "Typ": "Männer",
+      "Liga": "WFV-LIGA U18",
+      "Spielort": "Slovan HAC",
+      "Spielort Straße": "Steinbruchstr. 5a",
+      "Spielort PLZ": 1140,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.204405,
+      "Longitude": 16.305012
     },
     {
       "Spieldatum": "2027-02-20T00:00:00",
@@ -238046,6 +238059,19 @@
     {
       "Spieldatum": "2027-02-28T22:22:00",
       "Heimmannschaft": "Hirschstetten",
+      "Gastmannschaft": "SC Großfeld",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U13 A",
+      "Spielort": "WFV-22 Hirschstetten",
+      "Spielort Straße": "Oberfeldgasse 41",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.241394,
+      "Longitude": 16.473635
+    },
+    {
+      "Spieldatum": "2027-02-28T22:22:00",
+      "Heimmannschaft": "Hirschstetten",
       "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
       "Typ": "Männer",
       "Liga": "C-LIGA U13 A",
@@ -238055,6 +238081,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.241394,
       "Longitude": 16.473635
+    },
+    {
+      "Spieldatum": "2027-02-28T22:22:00",
+      "Heimmannschaft": "Mariahilf A",
+      "Gastmannschaft": "Wiener Viktoria",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U13 A",
+      "Spielort": "SGP Simmering",
+      "Spielort Straße": "Leberstr. 84",
+      "Spielort PLZ": 1110,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.1728,
+      "Longitude": 16.407439
     },
     {
       "Spieldatum": "2027-02-28T22:22:00",
@@ -249628,6 +249667,45 @@
     },
     {
       "Spieldatum": "2027-03-20T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "Marswiese",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U10 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-03-20T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "Teco7 FC",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U10 B",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-03-20T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "Marswiese",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U9 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-03-20T09:00:00",
       "Heimmannschaft": "DSV Fortuna 05",
       "Gastmannschaft": "Cro - Vienna",
       "Typ": "Männer",
@@ -249716,6 +249794,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-03-20T10:15:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "Marswiese",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U11 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-03-20T10:30:00",
@@ -249848,6 +249939,32 @@
       "Longitude": 16.335761
     },
     {
+      "Spieldatum": "2027-03-20T12:30:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "Marswiese",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U12 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-03-20T12:30:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "A XIII Auhof Center B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U12 B",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
       "Spieldatum": "2027-03-20T14:00:00",
       "Heimmannschaft": "DSV Fortuna 05 A",
       "Gastmannschaft": "Cro - Vienna",
@@ -249888,6 +250005,19 @@
     },
     {
       "Spieldatum": "2027-03-20T14:15:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "FAC Wien B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U13 B",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-03-20T14:15:00",
       "Heimmannschaft": "TWL Elektra A",
       "Gastmannschaft": "Stadlau A",
       "Typ": "Männer",
@@ -249924,6 +250054,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240363,
       "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2027-03-20T16:00:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "Marswiese",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U14 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-03-20T16:00:00",
@@ -249979,6 +250122,19 @@
     },
     {
       "Spieldatum": "2027-03-20T18:00:00",
+      "Heimmannschaft": "Wienerberg 1921",
+      "Gastmannschaft": "Elite",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U18",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-03-20T18:00:00",
       "Heimmannschaft": "Red Star Penzing",
       "Gastmannschaft": "Stadlau",
       "Typ": "Männer",
@@ -249992,6 +250148,19 @@
     },
     {
       "Spieldatum": "2027-03-21T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921",
+      "Gastmannschaft": "Marswiese",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U13 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-03-21T09:00:00",
       "Heimmannschaft": "TWL Elektra A",
       "Gastmannschaft": "Stadlau J",
       "Typ": "Männer",
@@ -250002,6 +250171,58 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165093,
       "Longitude": 16.365973
+    },
+    {
+      "Spieldatum": "2027-03-21T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "SR Donaufeld A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 C",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-03-21T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "SR Donaufeld B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 D",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-03-21T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "ASV 13 A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 C",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-03-21T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "ASV 13 B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 D",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-03-21T09:00:00",
@@ -250108,6 +250329,19 @@
       "Longitude": 16.365973
     },
     {
+      "Spieldatum": "2027-03-21T12:45:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "FAC Wien C",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U14 B",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
       "Spieldatum": "2027-03-21T13:45:00",
       "Heimmannschaft": "DSV Fortuna 05 A",
       "Gastmannschaft": "Cro - Vienna",
@@ -250132,6 +250366,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-03-21T14:30:00",
+      "Heimmannschaft": "Wienerberg 1921",
+      "Gastmannschaft": "Wiener Viktoria",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U15",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-03-21T14:30:00",
@@ -250171,6 +250418,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240363,
       "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2027-03-21T16:30:00",
+      "Heimmannschaft": "Wienerberg 1921",
+      "Gastmannschaft": "Columbia Floridsdorf A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U16",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-03-21T17:30:00",
@@ -250616,19 +250876,6 @@
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "Marswiese",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U10 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
       "Heimmannschaft": "Essling C",
       "Gastmannschaft": "DSG SUSA Vienna",
       "Typ": "Männer",
@@ -250652,19 +250899,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.170987,
       "Longitude": 16.382252
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "Teco7 FC",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U10 B",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
@@ -250717,19 +250951,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.239916,
       "Longitude": 16.377702
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "Marswiese",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U11 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
@@ -250850,19 +251071,6 @@
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "Marswiese",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U12 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
       "Heimmannschaft": "ASK Erlaa Torpedo 03 B",
       "Gastmannschaft": "Slovan HAC B",
       "Typ": "Männer",
@@ -250899,19 +251107,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.170987,
       "Longitude": 16.382252
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "A XIII Auhof Center B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U12 B",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
@@ -250967,19 +251162,6 @@
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921",
-      "Gastmannschaft": "Marswiese",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U13 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
       "Heimmannschaft": "A11 - R.Oberlaa B",
       "Gastmannschaft": "Columbia Floridsdorf B",
       "Typ": "Männer",
@@ -251016,19 +251198,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.170987,
       "Longitude": 16.382252
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "FAC Wien B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U13 B",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
@@ -251084,19 +251253,6 @@
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "Marswiese",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U14 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
       "Heimmannschaft": "FavAC B",
       "Gastmannschaft": "ASV 13 B",
       "Typ": "Männer",
@@ -251120,19 +251276,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.19099,
       "Longitude": 16.408953
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "FAC Wien C",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U14 B",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
@@ -251263,19 +251406,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.254256,
       "Longitude": 16.360667
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921",
-      "Gastmannschaft": "Columbia Floridsdorf A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U16",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
@@ -251474,19 +251604,6 @@
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "SR Donaufeld A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U7 C",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
       "Heimmannschaft": "ASK Erlaa Torpedo 03 B",
       "Gastmannschaft": "Essling D",
       "Typ": "Männer",
@@ -251510,19 +251627,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.170987,
       "Longitude": 16.382252
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "SR Donaufeld B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U7 D",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
@@ -251773,19 +251877,6 @@
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "ASV 13 A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 C",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
       "Heimmannschaft": "1980 Wien B",
       "Gastmannschaft": "Essling D",
       "Typ": "Männer",
@@ -251835,19 +251926,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.164581,
       "Longitude": 16.419164
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "ASV 13 B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 D",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
@@ -252082,19 +252160,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.239916,
       "Longitude": 16.377702
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "Marswiese",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U9 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
@@ -252644,19 +252709,6 @@
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921",
-      "Gastmannschaft": "Wiener Viktoria",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U15",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
       "Heimmannschaft": "1210 Wien",
       "Gastmannschaft": "Gersthofer SV",
       "Typ": "Männer",
@@ -252875,19 +252927,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.265404,
       "Longitude": 16.443979
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921",
-      "Gastmannschaft": "Elite",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U18",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
@@ -255865,6 +255904,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.269916,
       "Longitude": 16.3925
+    },
+    {
+      "Spieldatum": "2027-04-04T12:30:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "Inzersdorf",
+      "Typ": "Männer",
+      "Liga": "C-Liga U11 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-04T12:45:00",
@@ -259794,19 +259846,6 @@
     },
     {
       "Spieldatum": "2027-04-04T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "Inzersdorf",
-      "Typ": "Männer",
-      "Liga": "C-Liga U11 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-04-04T22:22:00",
       "Heimmannschaft": "ASK Erlaa Torpedo 03",
       "Gastmannschaft": "Hirschstetten C",
       "Typ": "Männer",
@@ -262381,6 +262420,58 @@
     },
     {
       "Spieldatum": "2027-04-10T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "Dinamo Helfort A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U10 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-04-10T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "Dinamo Helfort B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U10 B",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-04-10T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "Dinamo Helfort A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U9 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-04-10T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "Dinamo Helfort B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U9 B",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-04-10T09:00:00",
       "Heimmannschaft": "TWL Elektra A",
       "Gastmannschaft": "Schwechat SV A",
       "Typ": "Männer",
@@ -262511,6 +262602,32 @@
     },
     {
       "Spieldatum": "2027-04-10T10:45:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "Dinamo Helfort A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U11 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-04-10T10:45:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "Mariahilf A",
+      "Typ": "Männer",
+      "Liga": "C-Liga U11 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-04-10T10:45:00",
       "Heimmannschaft": "TWL Elektra A",
       "Gastmannschaft": "Schwechat SV A",
       "Typ": "Männer",
@@ -262534,6 +262651,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165093,
       "Longitude": 16.365973
+    },
+    {
+      "Spieldatum": "2027-04-10T11:15:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "Dinamo Helfort A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U12 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-10T11:45:00",
@@ -262563,6 +262693,19 @@
     },
     {
       "Spieldatum": "2027-04-10T12:30:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "Dinamo Helfort B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U13 B",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-04-10T12:30:00",
       "Heimmannschaft": "TWL Elektra B",
       "Gastmannschaft": "LAC - Inter B",
       "Typ": "Männer",
@@ -262573,6 +262716,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165093,
       "Longitude": 16.365973
+    },
+    {
+      "Spieldatum": "2027-04-10T12:45:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "Dinamo Helfort B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U12 B",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-10T13:30:00",
@@ -262666,6 +262822,19 @@
       "Longitude": 16.365973
     },
     {
+      "Spieldatum": "2027-04-10T17:15:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "Dinamo Helfort A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U14 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
       "Spieldatum": "2027-04-10T17:30:00",
       "Heimmannschaft": "Red Star Penzing",
       "Gastmannschaft": "Post SV",
@@ -262719,6 +262888,45 @@
     },
     {
       "Spieldatum": "2027-04-11T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921",
+      "Gastmannschaft": "Dinamo Helfort",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U13 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-04-11T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "Hirschstetten A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 C",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-04-11T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "Hirschstetten B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 D",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-04-11T09:00:00",
       "Heimmannschaft": "FAC Wien A",
       "Gastmannschaft": "SK Rapid",
       "Typ": "Männer",
@@ -262755,6 +262963,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-04-11T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "Dinamo Helfort A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 C",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-04-11T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "Dinamo Helfort B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 D",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-11T10:00:00",
@@ -262861,6 +263095,19 @@
       "Longitude": 16.309532
     },
     {
+      "Spieldatum": "2027-04-11T12:45:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "Dinamo Helfort B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U14 B",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
       "Spieldatum": "2027-04-11T14:00:00",
       "Heimmannschaft": "Red Star Penzing",
       "Gastmannschaft": "Post SV",
@@ -262872,6 +263119,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-04-11T14:30:00",
+      "Heimmannschaft": "Wienerberg 1921",
+      "Gastmannschaft": "NAC",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U15",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-11T14:30:00",
@@ -262911,6 +263171,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-04-11T16:30:00",
+      "Heimmannschaft": "Wienerberg 1921",
+      "Gastmannschaft": "Ostbahn XI",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U16",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-04-11T18:30:00",
+      "Heimmannschaft": "Wienerberg 1921",
+      "Gastmannschaft": "Mannswörth",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U18",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-11T21:59:00",
@@ -263317,19 +263603,6 @@
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "Dinamo Helfort A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U10 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
       "Heimmannschaft": "DSG SUSA Vienna",
       "Gastmannschaft": "Slovan HAC B",
       "Typ": "Männer",
@@ -263366,19 +263639,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.170987,
       "Longitude": 16.382252
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "Dinamo Helfort B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U10 B",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
@@ -263444,19 +263704,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.239916,
       "Longitude": 16.377702
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "Dinamo Helfort A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U11 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
@@ -263603,19 +263850,6 @@
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "Dinamo Helfort A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U12 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
       "Heimmannschaft": "ASK Erlaa Torpedo 03 B",
       "Gastmannschaft": "Columbia Floridsdorf B",
       "Typ": "Männer",
@@ -263652,19 +263886,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.170987,
       "Longitude": 16.382252
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "Dinamo Helfort B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U12 B",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
@@ -263733,19 +263954,6 @@
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921",
-      "Gastmannschaft": "Dinamo Helfort",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U13 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
       "Heimmannschaft": "Essling B",
       "Gastmannschaft": "FAC Wien B",
       "Typ": "Männer",
@@ -263782,19 +263990,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.250543,
       "Longitude": 16.418322
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "Dinamo Helfort B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U13 B",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
@@ -263863,19 +264058,6 @@
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "Dinamo Helfort A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U14 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
       "Heimmannschaft": "FavAC B",
       "Gastmannschaft": "LAC - Inter C",
       "Typ": "Männer",
@@ -263899,19 +264081,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.250543,
       "Longitude": 16.418322
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "Dinamo Helfort B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U14 B",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
@@ -264068,19 +264237,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.254256,
       "Longitude": 16.360667
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921",
-      "Gastmannschaft": "Ostbahn XI",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U16",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
@@ -264318,19 +264474,6 @@
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "Hirschstetten A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U7 C",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
       "Heimmannschaft": "FavAC I",
       "Gastmannschaft": "Gerasdorf Stammersdorf B",
       "Typ": "Männer",
@@ -264354,19 +264497,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.250543,
       "Longitude": 16.418322
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "Hirschstetten B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U7 D",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
@@ -264630,19 +264760,6 @@
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "Dinamo Helfort A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 C",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
       "Heimmannschaft": "1980 Wien B",
       "Gastmannschaft": "Slovan HAC B",
       "Typ": "Männer",
@@ -264705,19 +264822,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.250543,
       "Longitude": 16.418322
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "Dinamo Helfort B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 D",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
@@ -264968,19 +265072,6 @@
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "Dinamo Helfort A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U9 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
       "Heimmannschaft": "A11 - R.Oberlaa B",
       "Gastmannschaft": "ASV 13 B",
       "Typ": "Männer",
@@ -265017,19 +265108,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.250543,
       "Longitude": 16.418322
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "Dinamo Helfort B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U9 B",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
@@ -265618,19 +265696,6 @@
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921",
-      "Gastmannschaft": "NAC",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U15",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
       "Heimmannschaft": "1210 Wien",
       "Gastmannschaft": "SC Großfeld",
       "Typ": "Männer",
@@ -265849,19 +265914,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.164581,
       "Longitude": 16.419164
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921",
-      "Gastmannschaft": "Mannswörth",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U18",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
@@ -266954,19 +267006,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.205946,
       "Longitude": 16.310258
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "Mariahilf A",
-      "Typ": "Männer",
-      "Liga": "C-Liga U11 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
@@ -273132,6 +273171,19 @@
     },
     {
       "Spieldatum": "2027-04-18T22:22:00",
+      "Heimmannschaft": "Elite B",
+      "Gastmannschaft": "ASK Erlaa Torpedo 03",
+      "Typ": "Männer",
+      "Liga": "WFV Mädchenliga U12",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
+    },
+    {
+      "Spieldatum": "2027-04-18T22:22:00",
       "Heimmannschaft": "Marswiese B",
       "Gastmannschaft": "Mannswörth B",
       "Typ": "Männer",
@@ -275693,6 +275745,32 @@
     },
     {
       "Spieldatum": "2027-04-24T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "FavAC A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U10 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-04-24T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "FavAC B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U10 B",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-04-24T09:00:00",
       "Heimmannschaft": "Red Star Penzing A",
       "Gastmannschaft": "TWL Elektra A",
       "Typ": "Männer",
@@ -275716,6 +275794,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-04-24T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "FavAC B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U9 B",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-24T09:00:00",
@@ -275796,6 +275887,45 @@
       "Longitude": 16.309532
     },
     {
+      "Spieldatum": "2027-04-24T10:45:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "FavAC",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U11 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-04-24T10:45:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "Elite A",
+      "Typ": "Männer",
+      "Liga": "C-Liga U11 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-04-24T11:15:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "FavAC",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U12 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
       "Spieldatum": "2027-04-24T11:30:00",
       "Heimmannschaft": "Sportunion Mauer",
       "Gastmannschaft": "1.Simmeringer SC",
@@ -275833,6 +275963,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-04-24T12:30:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "FavAC B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U13 B",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-04-24T12:45:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "FavAC B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U12 B",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-24T13:30:00",
@@ -275913,6 +276069,19 @@
       "Longitude": 16.382252
     },
     {
+      "Spieldatum": "2027-04-24T17:15:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "FavAC",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U14 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
       "Spieldatum": "2027-04-24T17:30:00",
       "Heimmannschaft": "Red Star Penzing",
       "Gastmannschaft": "Donau",
@@ -275979,6 +276148,19 @@
     },
     {
       "Spieldatum": "2027-04-25T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921",
+      "Gastmannschaft": "FavAC",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U13 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-04-25T09:00:00",
       "Heimmannschaft": "TWL Elektra A",
       "Gastmannschaft": "Schwechat SV A",
       "Typ": "Männer",
@@ -275989,6 +276171,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165093,
       "Longitude": 16.365973
+    },
+    {
+      "Spieldatum": "2027-04-25T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "Gerasdorf Stammersdorf A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 C",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-04-25T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "Gerasdorf Stammersdorf B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 D",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-25T09:00:00",
@@ -276015,6 +276223,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.269916,
       "Longitude": 16.3925
+    },
+    {
+      "Spieldatum": "2027-04-25T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "FavAC",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 C",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-04-25T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "FavAC B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 D",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-25T09:00:00",
@@ -276134,6 +276368,19 @@
       "Longitude": 16.309532
     },
     {
+      "Spieldatum": "2027-04-25T12:45:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "FavAC B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U14 B",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
       "Spieldatum": "2027-04-25T13:00:00",
       "Heimmannschaft": "TWL Elektra A",
       "Gastmannschaft": "Schwechat SV A",
@@ -276173,6 +276420,19 @@
       "Longitude": 16.309532
     },
     {
+      "Spieldatum": "2027-04-25T14:30:00",
+      "Heimmannschaft": "Wienerberg 1921",
+      "Gastmannschaft": "DSV Fortuna 05",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U16",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
       "Spieldatum": "2027-04-25T15:30:00",
       "Heimmannschaft": "TWL Elektra",
       "Gastmannschaft": "Dinamo Helfort",
@@ -276210,6 +276470,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-04-25T16:30:00",
+      "Heimmannschaft": "Wienerberg 1921",
+      "Gastmannschaft": "SC Großfeld",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U18",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-25T18:00:00",
@@ -276603,19 +276876,6 @@
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "FavAC A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U10 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
       "Heimmannschaft": "Columbia Floridsdorf B",
       "Gastmannschaft": "Slovan HAC B",
       "Typ": "Männer",
@@ -276652,19 +276912,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.214036,
       "Longitude": 16.519334
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "FavAC B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U10 B",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
@@ -276730,19 +276977,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.239916,
       "Longitude": 16.377702
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "FavAC",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U11 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
@@ -276889,19 +277123,6 @@
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "FavAC",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U12 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
       "Heimmannschaft": "ASK Erlaa Torpedo 03 B",
       "Gastmannschaft": "ASV 13 B",
       "Typ": "Männer",
@@ -276938,19 +277159,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.214036,
       "Longitude": 16.519334
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "FavAC B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U12 B",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
@@ -277019,19 +277227,6 @@
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921",
-      "Gastmannschaft": "FavAC",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U13 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
       "Heimmannschaft": "A11 - R.Oberlaa B",
       "Gastmannschaft": "DSV Fortuna 05 B",
       "Typ": "Männer",
@@ -277081,19 +277276,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.250543,
       "Longitude": 16.418322
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "FavAC B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U13 B",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
@@ -277162,19 +277344,6 @@
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "FavAC",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U14 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
       "Heimmannschaft": "Columbia Floridsdorf B",
       "Gastmannschaft": "Slovan HAC B",
       "Typ": "Männer",
@@ -277198,19 +277367,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.250543,
       "Longitude": 16.418322
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "FavAC B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U14 B",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
@@ -277367,19 +277523,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.170987,
       "Longitude": 16.382252
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921",
-      "Gastmannschaft": "DSV Fortuna 05",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U16",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
@@ -277591,19 +277734,6 @@
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "Gerasdorf Stammersdorf A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U7 C",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
       "Heimmannschaft": "SR Donaufeld B",
       "Gastmannschaft": "Hirschstetten B",
       "Typ": "Männer",
@@ -277614,19 +277744,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.250543,
       "Longitude": 16.418322
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "Gerasdorf Stammersdorf B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U7 D",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
@@ -277916,19 +278033,6 @@
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "FavAC",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 C",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
       "Heimmannschaft": "1980 Wien B",
       "Gastmannschaft": "Mannswörth B",
       "Typ": "Männer",
@@ -277991,19 +278095,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.204405,
       "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "FavAC B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 D",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
@@ -278303,19 +278394,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.214036,
       "Longitude": 16.519334
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "FavAC B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U9 B",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
@@ -279122,19 +279200,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.164581,
       "Longitude": 16.419164
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921",
-      "Gastmannschaft": "SC Großfeld",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U18",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
@@ -280292,19 +280357,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.205946,
       "Longitude": 16.310258
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "Elite A",
-      "Typ": "Männer",
-      "Liga": "C-Liga U11 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
@@ -283051,6 +283103,19 @@
     },
     {
       "Spieldatum": "2027-05-02T12:30:00",
+      "Heimmannschaft": "Wienerberg 1921",
+      "Gastmannschaft": "Wiener Akademik",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U15",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-05-02T12:30:00",
       "Heimmannschaft": "TWL Elektra",
       "Gastmannschaft": "1.Simmeringer SC",
       "Typ": "Männer",
@@ -284117,16 +284182,16 @@
     },
     {
       "Spieldatum": "2027-05-02T22:22:00",
-      "Heimmannschaft": "Essling",
-      "Gastmannschaft": "ASV 13",
+      "Heimmannschaft": "ASV 13",
+      "Gastmannschaft": "Essling",
       "Typ": "Männer",
       "Liga": "A-LIGA U15",
-      "Spielort": "Essling",
-      "Spielort Straße": "Kirschenallee 2-4",
-      "Spielort PLZ": 1220,
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
       "Spielort Ort": "Wien",
-      "Latitude": 48.214036,
-      "Longitude": 16.519334
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
     },
     {
       "Spieldatum": "2027-05-02T22:22:00",
@@ -285427,19 +285492,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.167696,
       "Longitude": 16.324931
-    },
-    {
-      "Spieldatum": "2027-05-02T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921",
-      "Gastmannschaft": "Wiener Akademik",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U15",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-05-02T22:22:00",
@@ -289043,6 +289095,19 @@
       "Longitude": 16.3925
     },
     {
+      "Spieldatum": "2027-05-08T10:00:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "Kapellerfeld",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 C",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
       "Spieldatum": "2027-05-08T10:15:00",
       "Heimmannschaft": "FAC Wien A",
       "Gastmannschaft": "LAC - Inter A",
@@ -289109,6 +289174,19 @@
     },
     {
       "Spieldatum": "2027-05-08T12:00:00",
+      "Heimmannschaft": "Wienerberg 1921",
+      "Gastmannschaft": "A11 - R.Oberlaa",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U16",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-05-08T12:00:00",
       "Heimmannschaft": "Red Star Penzing B",
       "Gastmannschaft": "TWL Elektra B",
       "Typ": "Männer",
@@ -289145,6 +289223,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.155411,
       "Longitude": 16.277243
+    },
+    {
+      "Spieldatum": "2027-05-08T14:15:00",
+      "Heimmannschaft": "Wienerberg 1921",
+      "Gastmannschaft": "1980 Wien",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U18",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-05-08T15:15:00",
@@ -290487,19 +290578,6 @@
     },
     {
       "Spieldatum": "2027-05-09T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921",
-      "Gastmannschaft": "A11 - R.Oberlaa",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U16",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-05-09T22:22:00",
       "Heimmannschaft": "1210 Wien",
       "Gastmannschaft": "ASV 13",
       "Typ": "Männer",
@@ -290744,19 +290822,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.250543,
       "Longitude": 16.418322
-    },
-    {
-      "Spieldatum": "2027-05-09T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "Kapellerfeld",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U7 C",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-05-09T22:22:00",
@@ -292304,19 +292369,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.183499,
       "Longitude": 16.398671
-    },
-    {
-      "Spieldatum": "2027-05-09T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921",
-      "Gastmannschaft": "1980 Wien",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U18",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-05-09T22:22:00",
@@ -295986,6 +296038,19 @@
     },
     {
       "Spieldatum": "2027-05-16T21:59:00",
+      "Heimmannschaft": "DSV Fortuna 05",
+      "Gastmannschaft": "Sportunion Schönbrunn",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga U23",
+      "Spielort": "Fortuna 05",
+      "Spielort Straße": "Krottenbachstr. 53",
+      "Spielort PLZ": 1190,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.240363,
+      "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2027-05-16T21:59:00",
       "Heimmannschaft": "Essling",
       "Gastmannschaft": "Stadlau",
       "Typ": "Männer",
@@ -296022,32 +296087,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.164581,
       "Longitude": 16.419164
-    },
-    {
-      "Spieldatum": "2027-05-16T21:59:00",
-      "Heimmannschaft": "Sportunion Schönbrunn",
-      "Gastmannschaft": "DSV Fortuna 05",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "Sportunion Schönbrunn",
-      "Spielort Straße": "Hervicusg. 13-15",
-      "Spielort PLZ": 1120,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.166628,
-      "Longitude": 16.304792
-    },
-    {
-      "Spieldatum": "2027-05-16T21:59:00",
-      "Heimmannschaft": "A XIII Auhof Center",
-      "Gastmannschaft": "Schwechat SV",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga U23",
-      "Spielort": "Kinkplatz - Austria 13",
-      "Spielort Straße": "Kinkplatz",
-      "Spielort PLZ": 1140,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.199991,
-      "Longitude": 16.276404
     },
     {
       "Spieldatum": "2027-05-16T21:59:00",
@@ -296194,6 +296233,19 @@
     },
     {
       "Spieldatum": "2027-05-16T23:59:00",
+      "Heimmannschaft": "DSV Fortuna 05",
+      "Gastmannschaft": "Sportunion Schönbrunn",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga",
+      "Spielort": "Fortuna 05",
+      "Spielort Straße": "Krottenbachstr. 53",
+      "Spielort PLZ": 1190,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.240363,
+      "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2027-05-16T23:59:00",
       "Heimmannschaft": "Maccabi Wien",
       "Gastmannschaft": "Royal Persia",
       "Typ": "Männer",
@@ -296230,19 +296282,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.214036,
       "Longitude": 16.519334
-    },
-    {
-      "Spieldatum": "2027-05-16T23:59:00",
-      "Heimmannschaft": "Sportunion Schönbrunn",
-      "Gastmannschaft": "DSV Fortuna 05",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga",
-      "Spielort": "Sportunion Schönbrunn",
-      "Spielort Straße": "Hervicusg. 13-15",
-      "Spielort PLZ": 1120,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.166628,
-      "Longitude": 16.304792
     },
     {
       "Spieldatum": "2027-05-16T23:59:00",
@@ -296519,6 +296558,32 @@
     },
     {
       "Spieldatum": "2027-05-22T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "Essling B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U10 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-05-22T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "Essling C",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U10 B",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-05-22T09:00:00",
       "Heimmannschaft": "Red Star Penzing A",
       "Gastmannschaft": "FK Austria Wien",
       "Typ": "Männer",
@@ -296542,6 +296607,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-05-22T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "Essling B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U9 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-05-22T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "Essling C",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U9 B",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-05-22T09:00:00",
@@ -296620,6 +296711,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-05-22T10:45:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "Essling A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U11 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-05-22T10:45:00",
@@ -296711,6 +296815,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240363,
       "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2027-05-22T12:30:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "Essling B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U12 B",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-05-22T12:30:00",
@@ -296815,6 +296932,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.170987,
       "Longitude": 16.382252
+    },
+    {
+      "Spieldatum": "2027-05-22T16:15:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "Essling",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U14 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-05-22T16:30:00",
@@ -297051,6 +297181,45 @@
       "Longitude": 16.365973
     },
     {
+      "Spieldatum": "2027-05-23T13:15:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "Essling B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U13 B",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-05-23T13:15:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "Cro - Vienna A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 C",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-05-23T13:15:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "Cro - Vienna B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 D",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
       "Spieldatum": "2027-05-23T13:45:00",
       "Heimmannschaft": "DSV Fortuna 05 A",
       "Gastmannschaft": "DSG SUSA Vienna A",
@@ -297075,6 +297244,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165093,
       "Longitude": 16.365973
+    },
+    {
+      "Spieldatum": "2027-05-23T15:30:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "Essling A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U12 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-05-23T15:30:00",
+      "Heimmannschaft": "Wienerberg 1921",
+      "Gastmannschaft": "Kapellerfeld",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U15",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-05-23T15:45:00",
@@ -297533,19 +297728,6 @@
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "Essling B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U10 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
       "Heimmannschaft": "ASV 13 B",
       "Gastmannschaft": "Teco7 FC",
       "Typ": "Männer",
@@ -297569,19 +297751,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.205946,
       "Longitude": 16.310258
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "Essling C",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U10 B",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
@@ -297634,19 +297803,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.204405,
       "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "Essling A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U11 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
@@ -297767,19 +297923,6 @@
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "Essling A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U12 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
       "Heimmannschaft": "ASV 13 B",
       "Gastmannschaft": "A XIII Auhof Center B",
       "Typ": "Männer",
@@ -297816,19 +297959,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.170987,
       "Longitude": 16.382252
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "Essling B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U12 B",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
@@ -297936,19 +298066,6 @@
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "Essling B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U13 B",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
       "Heimmannschaft": "ASV 13 A",
       "Gastmannschaft": "Marswiese",
       "Typ": "Männer",
@@ -297998,19 +298115,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.204405,
       "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "Essling",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U14 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
@@ -298586,19 +298690,6 @@
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "Cro - Vienna A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 C",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
       "Heimmannschaft": "Dinamo Helfort B",
       "Gastmannschaft": "Slovan HAC B",
       "Typ": "Männer",
@@ -298635,19 +298726,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.170987,
       "Longitude": 16.382252
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "Cro - Vienna B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 D",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
@@ -298898,19 +298976,6 @@
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "Essling B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U9 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
       "Heimmannschaft": "Dinamo Helfort B",
       "Gastmannschaft": "Columbia Floridsdorf B",
       "Typ": "Männer",
@@ -298934,19 +298999,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.204405,
       "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "Essling C",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U9 B",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
@@ -299376,19 +299428,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.167696,
       "Longitude": 16.324931
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921",
-      "Gastmannschaft": "Kapellerfeld",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U15",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
@@ -308817,6 +308856,58 @@
     },
     {
       "Spieldatum": "2027-06-05T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "SR Donaufeld",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U10 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-06-05T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "DSG SUSA Vienna",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U10 B",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-06-05T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "SR Donaufeld A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U9 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-06-05T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "SR Donaufeld B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U9 B",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-06-05T09:00:00",
       "Heimmannschaft": "DSV Fortuna 05",
       "Gastmannschaft": "Liesing ASK",
       "Typ": "Männer",
@@ -308934,6 +309025,19 @@
     },
     {
       "Spieldatum": "2027-06-05T10:45:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "SR Donaufeld A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U11 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-06-05T10:45:00",
       "Heimmannschaft": "TWL Elektra A",
       "Gastmannschaft": "FAC Wien A",
       "Typ": "Männer",
@@ -309025,6 +309129,32 @@
     },
     {
       "Spieldatum": "2027-06-05T12:30:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "SR Donaufeld",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U12 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-06-05T12:30:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "FAC Wien B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U12 B",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-06-05T12:30:00",
       "Heimmannschaft": "TWL Elektra B",
       "Gastmannschaft": "First Vienna FC 1894 B",
       "Typ": "Männer",
@@ -309074,6 +309204,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240363,
       "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2027-06-05T14:15:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "SR Donaufeld B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U13 B",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-06-05T14:15:00",
@@ -309128,6 +309271,19 @@
       "Longitude": 16.423125
     },
     {
+      "Spieldatum": "2027-06-05T16:15:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "SR Donaufeld A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U14 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
       "Spieldatum": "2027-06-05T16:30:00",
       "Heimmannschaft": "Wollers Komet",
       "Gastmannschaft": "Football ProSchool Vienna",
@@ -309180,6 +309336,19 @@
       "Longitude": 16.435964
     },
     {
+      "Spieldatum": "2027-06-05T18:15:00",
+      "Heimmannschaft": "Wienerberg 1921",
+      "Gastmannschaft": "ASK Erlaa Torpedo 03",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U18",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
       "Spieldatum": "2027-06-05T18:30:00",
       "Heimmannschaft": "Wollers Komet",
       "Gastmannschaft": "Football ProSchool Vienna",
@@ -309217,6 +309386,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-06-06T10:00:00",
+      "Heimmannschaft": "Wienerberg 1921",
+      "Gastmannschaft": "SR Donaufeld A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U13 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-06-06T10:00:00",
@@ -309284,6 +309466,32 @@
       "Longitude": 16.365973
     },
     {
+      "Spieldatum": "2027-06-06T11:30:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "SR Donaufeld A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 C",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-06-06T11:30:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "SR Donaufeld B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 D",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
       "Spieldatum": "2027-06-06T11:45:00",
       "Heimmannschaft": "DSV Fortuna 05 A",
       "Gastmannschaft": "Gersthofer SV",
@@ -309295,6 +309503,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240363,
       "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2027-06-06T12:00:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "SR Donaufeld B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U14 B",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-06-06T12:00:00",
@@ -309360,6 +309581,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165093,
       "Longitude": 16.365973
+    },
+    {
+      "Spieldatum": "2027-06-06T16:00:00",
+      "Heimmannschaft": "Wienerberg 1921",
+      "Gastmannschaft": "Essling",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U16",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-06-06T16:00:00",
@@ -309831,19 +310065,6 @@
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "SR Donaufeld",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U10 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
       "Heimmannschaft": "Dinamo Helfort B",
       "Gastmannschaft": "ASV 13 B",
       "Typ": "Männer",
@@ -309880,19 +310101,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.204405,
       "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "DSG SUSA Vienna",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U10 B",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
@@ -309945,19 +310153,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.204405,
       "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "SR Donaufeld A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U11 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
@@ -310078,19 +310273,6 @@
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "SR Donaufeld",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U12 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
       "Heimmannschaft": "Dinamo Helfort B",
       "Gastmannschaft": "ASV 13 B",
       "Typ": "Männer",
@@ -310127,19 +310309,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.204405,
       "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "FAC Wien B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U12 B",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
@@ -310195,19 +310364,6 @@
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921",
-      "Gastmannschaft": "SR Donaufeld A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U13 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
       "Heimmannschaft": "Dinamo Helfort B",
       "Gastmannschaft": "ASV 13 B",
       "Typ": "Männer",
@@ -310244,19 +310400,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.223531,
       "Longitude": 16.32412
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "SR Donaufeld B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U13 B",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
@@ -310312,19 +310455,6 @@
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "SR Donaufeld A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U14 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
       "Heimmannschaft": "Dinamo Helfort B",
       "Gastmannschaft": "ASV 13 B",
       "Typ": "Männer",
@@ -310361,19 +310491,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.19099,
       "Longitude": 16.408953
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "SR Donaufeld B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U14 B",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
@@ -310478,19 +310595,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.204405,
       "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921",
-      "Gastmannschaft": "Essling",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U16",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
@@ -310728,19 +310832,6 @@
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "SR Donaufeld A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 C",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
       "Heimmannschaft": "Dinamo Helfort B",
       "Gastmannschaft": "Mannswörth B",
       "Typ": "Männer",
@@ -310790,19 +310881,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.164581,
       "Longitude": 16.419164
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "SR Donaufeld B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 D",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
@@ -310975,19 +311053,6 @@
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "SR Donaufeld A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U9 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
       "Heimmannschaft": "Dinamo Helfort B",
       "Gastmannschaft": "ASV 13 B",
       "Typ": "Männer",
@@ -311024,19 +311089,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.204405,
       "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "SR Donaufeld B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U9 B",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
@@ -311713,19 +311765,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.167696,
       "Longitude": 16.324931
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921",
-      "Gastmannschaft": "ASK Erlaa Torpedo 03",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U18",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
@@ -313195,6 +313234,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.230013,
       "Longitude": 16.421625
+    },
+    {
+      "Spieldatum": "2027-06-06T22:22:00",
+      "Heimmannschaft": "LAC - Inter",
+      "Gastmannschaft": "Post SV",
+      "Typ": "Männer",
+      "Liga": "WFV-LIGA U16",
+      "Spielort": "LAC",
+      "Spielort Straße": "Baumg. 87",
+      "Spielort PLZ": 1030,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.19099,
+      "Longitude": 16.408953
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
