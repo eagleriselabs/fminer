@@ -156575,7 +156575,7 @@
     {
       "Spieldatum": "2026-06-07T22:22:00",
       "Heimmannschaft": "Inzersdorf",
-      "Gastmannschaft": "FC Mauerwerk Immo",
+      "Gastmannschaft": "ASV 13 B",
       "Typ": "Männer",
       "Liga": "C-LIGA U12 C",
       "Spielort": "Gem.Wien Inzersdorf",
@@ -156588,7 +156588,7 @@
     {
       "Spieldatum": "2026-06-07T22:22:00",
       "Heimmannschaft": "Inzersdorf",
-      "Gastmannschaft": "ASV 13 B",
+      "Gastmannschaft": "FC Mauerwerk Immo",
       "Typ": "Männer",
       "Liga": "C-LIGA U12 C",
       "Spielort": "Gem.Wien Inzersdorf",
@@ -236824,7 +236824,7 @@
     {
       "Spieldatum": "2027-02-14T22:22:00",
       "Heimmannschaft": "Slovan HAC",
-      "Gastmannschaft": "1210 Wien",
+      "Gastmannschaft": "Wiener Viktoria",
       "Typ": "Männer",
       "Liga": "B-LIGA U15",
       "Spielort": "Slovan HAC",
@@ -236837,7 +236837,7 @@
     {
       "Spieldatum": "2027-02-14T22:22:00",
       "Heimmannschaft": "Slovan HAC",
-      "Gastmannschaft": "Wiener Viktoria",
+      "Gastmannschaft": "1210 Wien",
       "Typ": "Männer",
       "Liga": "B-LIGA U15",
       "Spielort": "Slovan HAC",
@@ -238137,7 +238137,7 @@
     {
       "Spieldatum": "2027-02-28T22:22:00",
       "Heimmannschaft": "Mariahilf A",
-      "Gastmannschaft": "Wiener Viktoria",
+      "Gastmannschaft": "SC Großfeld",
       "Typ": "Männer",
       "Liga": "C-LIGA U13 A",
       "Spielort": "SGP Simmering",
@@ -238150,7 +238150,7 @@
     {
       "Spieldatum": "2027-02-28T22:22:00",
       "Heimmannschaft": "Mariahilf A",
-      "Gastmannschaft": "SC Großfeld",
+      "Gastmannschaft": "Wiener Viktoria",
       "Typ": "Männer",
       "Liga": "C-LIGA U13 A",
       "Spielort": "SGP Simmering",
@@ -295973,6 +295973,19 @@
     },
     {
       "Spieldatum": "2027-05-14T19:30:00",
+      "Heimmannschaft": "DSV Fortuna 05",
+      "Gastmannschaft": "Sportunion Schönbrunn",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga U23",
+      "Spielort": "Fortuna 05",
+      "Spielort Straße": "Krottenbachstr. 53",
+      "Spielort PLZ": 1190,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.240363,
+      "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2027-05-14T19:30:00",
       "Heimmannschaft": "Wiener Sport - Club",
       "Gastmannschaft": "SV Horn",
       "Typ": "Männer",
@@ -296050,6 +296063,19 @@
       "Longitude": 16.324931
     },
     {
+      "Spieldatum": "2027-05-15T19:30:00",
+      "Heimmannschaft": "DSV Fortuna 05",
+      "Gastmannschaft": "Sportunion Schönbrunn",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga",
+      "Spielort": "Fortuna 05",
+      "Spielort Straße": "Krottenbachstr. 53",
+      "Spielort PLZ": 1190,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.240363,
+      "Longitude": 16.335761
+    },
+    {
       "Spieldatum": "2027-05-16T21:59:00",
       "Heimmannschaft": "A11 - R.Oberlaa",
       "Gastmannschaft": "Cro - Vienna",
@@ -296100,19 +296126,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.269294,
       "Longitude": 16.38053
-    },
-    {
-      "Spieldatum": "2027-05-16T21:59:00",
-      "Heimmannschaft": "DSV Fortuna 05",
-      "Gastmannschaft": "Sportunion Schönbrunn",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "Fortuna 05",
-      "Spielort Straße": "Krottenbachstr. 53",
-      "Spielort PLZ": 1190,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.240363,
-      "Longitude": 16.335761
     },
     {
       "Spieldatum": "2027-05-16T21:59:00",
@@ -296295,19 +296308,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.269294,
       "Longitude": 16.38053
-    },
-    {
-      "Spieldatum": "2027-05-16T23:59:00",
-      "Heimmannschaft": "DSV Fortuna 05",
-      "Gastmannschaft": "Sportunion Schönbrunn",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga",
-      "Spielort": "Fortuna 05",
-      "Spielort Straße": "Krottenbachstr. 53",
-      "Spielort PLZ": 1190,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.240363,
-      "Longitude": 16.335761
     },
     {
       "Spieldatum": "2027-05-16T23:59:00",
@@ -309388,6 +309388,19 @@
       "Longitude": 16.309532
     },
     {
+      "Spieldatum": "2027-06-05T17:45:00",
+      "Heimmannschaft": "DSV Fortuna 05",
+      "Gastmannschaft": "Marswiese",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U16",
+      "Spielort": "Fortuna 05",
+      "Spielort Straße": "Krottenbachstr. 53",
+      "Spielort PLZ": 1190,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.240363,
+      "Longitude": 16.335761
+    },
+    {
       "Spieldatum": "2027-06-05T18:00:00",
       "Heimmannschaft": "Donau Kickers",
       "Gastmannschaft": "Bozok Wien",
@@ -309611,9 +309624,9 @@
     {
       "Spieldatum": "2027-06-06T14:00:00",
       "Heimmannschaft": "DSV Fortuna 05",
-      "Gastmannschaft": "Marswiese",
+      "Gastmannschaft": "A XIII Auhof Center",
       "Typ": "Männer",
-      "Liga": "A-LIGA U16",
+      "Liga": "A-LIGA U17",
       "Spielort": "Fortuna 05",
       "Spielort Straße": "Krottenbachstr. 53",
       "Spielort PLZ": 1190,
@@ -309679,19 +309692,6 @@
       "Gastmannschaft": "Marswiese",
       "Typ": "Männer",
       "Liga": "A-LIGA U18",
-      "Spielort": "Fortuna 05",
-      "Spielort Straße": "Krottenbachstr. 53",
-      "Spielort PLZ": 1190,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.240363,
-      "Longitude": 16.335761
-    },
-    {
-      "Spieldatum": "2027-06-06T18:30:00",
-      "Heimmannschaft": "DSV Fortuna 05",
-      "Gastmannschaft": "A XIII Auhof Center",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U17",
       "Spielort": "Fortuna 05",
       "Spielort Straße": "Krottenbachstr. 53",
       "Spielort PLZ": 1190,
@@ -314224,7 +314224,7 @@
       "Longitude": 16.365973
     },
     {
-      "Spieldatum": "2027-06-11T17:45:00",
+      "Spieldatum": "2027-06-11T18:00:00",
       "Heimmannschaft": "DSV Fortuna 05",
       "Gastmannschaft": "Ostbahn XI",
       "Typ": "Männer",
@@ -314237,7 +314237,7 @@
       "Longitude": 16.335761
     },
     {
-      "Spieldatum": "2027-06-11T20:00:00",
+      "Spieldatum": "2027-06-11T20:15:00",
       "Heimmannschaft": "DSV Fortuna 05",
       "Gastmannschaft": "SC Ostbahn XI",
       "Typ": "Männer",
