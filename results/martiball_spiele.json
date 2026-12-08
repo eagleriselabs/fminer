@@ -233962,19 +233962,6 @@
       "Longitude": 16.277243
     },
     {
-      "Spieldatum": "2026-12-02T20:00:00",
-      "Heimmannschaft": "DSG Hernalser Spartans FC",
-      "Gastmannschaft": "DSG Mödling",
-      "Typ": "Männer",
-      "Liga": "DSG Oberliga B",
-      "Spielort": "Red Star Auto",
-      "Spielort Straße": "Kendlerstrasse 38",
-      "Spielort PLZ": 1160,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.20384,
-      "Longitude": 16.309532
-    },
-    {
       "Spieldatum": "2026-12-03T17:00:00",
       "Heimmannschaft": "First Vienna FC 1894 A",
       "Gastmannschaft": "LAC - Inter A",
@@ -234038,19 +234025,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165064,
       "Longitude": 16.425843
-    },
-    {
-      "Spieldatum": "2026-12-03T18:00:00",
-      "Heimmannschaft": "Polska",
-      "Gastmannschaft": "Vienna 2016",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A Reserve",
-      "Spielort": "FavAC",
-      "Spielort Straße": "Kennerg. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.170987,
-      "Longitude": 16.382252
     },
     {
       "Spieldatum": "2026-12-03T18:30:00",
@@ -234194,19 +234168,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.250398,
       "Longitude": 16.449018
-    },
-    {
-      "Spieldatum": "2026-12-03T20:00:00",
-      "Heimmannschaft": "Polska",
-      "Gastmannschaft": "Vienna 2016",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A",
-      "Spielort": "FavAC",
-      "Spielort Straße": "Kennerg. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.170987,
-      "Longitude": 16.382252
     },
     {
       "Spieldatum": "2026-12-03T20:00:00",
@@ -235678,19 +235639,6 @@
       "Longitude": 16.430898
     },
     {
-      "Spieldatum": "2026-12-06T13:45:00",
-      "Heimmannschaft": "SU Schönbrunn",
-      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U13 A",
-      "Spielort": "Sportunion Schönbrunn",
-      "Spielort Straße": "Hervicusg. 13-15",
-      "Spielort PLZ": 1120,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.166628,
-      "Longitude": 16.304792
-    },
-    {
       "Spieldatum": "2026-12-06T14:00:00",
       "Heimmannschaft": "DSG Atemnot",
       "Gastmannschaft": "DSG Lokomotive Traisen FC",
@@ -235754,19 +235702,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.164581,
       "Longitude": 16.419164
-    },
-    {
-      "Spieldatum": "2026-12-06T15:00:00",
-      "Heimmannschaft": "ASK Erlaa Torpedo 03 A",
-      "Gastmannschaft": "Sportunion Mauer",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U15",
-      "Spielort": "ASK Erlaa",
-      "Spielort Straße": "Meischlgasse 26",
-      "Spielort PLZ": 1230,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.141549296954906,
-      "Longitude": 16.3216495513916
     },
     {
       "Spieldatum": "2026-12-06T15:00:00",
@@ -235858,19 +235793,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.164581,
       "Longitude": 16.419164
-    },
-    {
-      "Spieldatum": "2026-12-06T17:00:00",
-      "Heimmannschaft": "ASK Erlaa Torpedo 03",
-      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "ASK Erlaa",
-      "Spielort Straße": "Meischlgasse 26",
-      "Spielort PLZ": 1230,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.141549296954906,
-      "Longitude": 16.3216495513916
     },
     {
       "Spieldatum": "2026-12-06T17:45:00",
@@ -236341,6 +236263,32 @@
       "Longitude": 16.276404
     },
     {
+      "Spieldatum": "2026-12-12T11:00:00",
+      "Heimmannschaft": "Polska",
+      "Gastmannschaft": "Vienna 2016",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A",
+      "Spielort": "FavAC",
+      "Spielort Straße": "Kennerg. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.170987,
+      "Longitude": 16.382252
+    },
+    {
+      "Spieldatum": "2026-12-12T11:00:00",
+      "Heimmannschaft": "DSG Hernalser Spartans FC",
+      "Gastmannschaft": "DSG Mödling",
+      "Typ": "Männer",
+      "Liga": "DSG Oberliga B",
+      "Spielort": "Red Star Auto",
+      "Spielort Straße": "Kendlerstrasse 38",
+      "Spielort PLZ": 1160,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.20384,
+      "Longitude": 16.309532
+    },
+    {
       "Spieldatum": "2026-12-12T12:00:00",
       "Heimmannschaft": "DSG Young Boys Döbling",
       "Gastmannschaft": "DSG Aurora Athletics",
@@ -236352,6 +236300,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240363,
       "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2026-12-12T13:00:00",
+      "Heimmannschaft": "Polska",
+      "Gastmannschaft": "Vienna 2016",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A Reserve",
+      "Spielort": "FavAC",
+      "Spielort Straße": "Kennerg. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.170987,
+      "Longitude": 16.382252
     },
     {
       "Spieldatum": "2026-12-12T13:00:00",
@@ -236692,7 +236653,7 @@
       "Longitude": 16.38679
     },
     {
-      "Spieldatum": "2027-02-14T11:30:00",
+      "Spieldatum": "2027-02-14T11:45:00",
       "Heimmannschaft": "ASK Erlaa Torpedo 03 A",
       "Gastmannschaft": "1.Simmeringer SC A",
       "Typ": "Männer",
@@ -236731,7 +236692,7 @@
       "Longitude": 16.38679
     },
     {
-      "Spieldatum": "2027-02-14T16:15:00",
+      "Spieldatum": "2027-02-14T18:30:00",
       "Heimmannschaft": "ASK Erlaa Torpedo 03",
       "Gastmannschaft": "Essling",
       "Typ": "Männer",
@@ -236755,6 +236716,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.139637,
       "Longitude": 16.38679
+    },
+    {
+      "Spieldatum": "2027-02-14T22:22:00",
+      "Heimmannschaft": "ASK Erlaa Torpedo 03 A",
+      "Gastmannschaft": "Sportunion Mauer",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U15",
+      "Spielort": "ASK Erlaa",
+      "Spielort Straße": "Meischlgasse 26",
+      "Spielort PLZ": 1230,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.141549296954906,
+      "Longitude": 16.3216495513916
     },
     {
       "Spieldatum": "2027-02-14T22:22:00",
@@ -236785,7 +236759,7 @@
     {
       "Spieldatum": "2027-02-14T22:22:00",
       "Heimmannschaft": "SR Donaufeld",
-      "Gastmannschaft": "Gerasdorf Stammersdorf",
+      "Gastmannschaft": "ASV 13",
       "Typ": "Männer",
       "Liga": "A-LIGA U17",
       "Spielort": "Donaufeld",
@@ -236798,7 +236772,7 @@
     {
       "Spieldatum": "2027-02-14T22:22:00",
       "Heimmannschaft": "SR Donaufeld",
-      "Gastmannschaft": "ASV 13",
+      "Gastmannschaft": "Gerasdorf Stammersdorf",
       "Typ": "Männer",
       "Liga": "A-LIGA U17",
       "Spielort": "Donaufeld",
@@ -236846,6 +236820,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.204405,
       "Longitude": 16.305012
+    },
+    {
+      "Spieldatum": "2027-02-14T22:22:00",
+      "Heimmannschaft": "ASK Erlaa Torpedo 03",
+      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U17",
+      "Spielort": "ASK Erlaa",
+      "Spielort Straße": "Meischlgasse 26",
+      "Spielort PLZ": 1230,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.141549296954906,
+      "Longitude": 16.3216495513916
     },
     {
       "Spieldatum": "2027-02-14T22:22:00",
@@ -238172,6 +238159,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.183499,
       "Longitude": 16.398671
+    },
+    {
+      "Spieldatum": "2027-02-28T22:22:00",
+      "Heimmannschaft": "SU Schönbrunn",
+      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U13 A",
+      "Spielort": "Sportunion Schönbrunn",
+      "Spielort Straße": "Hervicusg. 13-15",
+      "Spielort PLZ": 1120,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.166628,
+      "Longitude": 16.304792
     },
     {
       "Spieldatum": "2027-02-28T22:22:00",
