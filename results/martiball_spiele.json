@@ -156575,7 +156575,7 @@
     {
       "Spieldatum": "2026-06-07T22:22:00",
       "Heimmannschaft": "Inzersdorf",
-      "Gastmannschaft": "ASV 13 B",
+      "Gastmannschaft": "FC Mauerwerk Immo",
       "Typ": "Männer",
       "Liga": "C-LIGA U12 C",
       "Spielort": "Gem.Wien Inzersdorf",
@@ -156588,7 +156588,7 @@
     {
       "Spieldatum": "2026-06-07T22:22:00",
       "Heimmannschaft": "Inzersdorf",
-      "Gastmannschaft": "FC Mauerwerk Immo",
+      "Gastmannschaft": "ASV 13 B",
       "Typ": "Männer",
       "Liga": "C-LIGA U12 C",
       "Spielort": "Gem.Wien Inzersdorf",
@@ -235913,19 +235913,6 @@
     },
     {
       "Spieldatum": "2026-12-08T11:00:00",
-      "Heimmannschaft": "Gersthofer SV",
-      "Gastmannschaft": "1210 Wien",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U14",
-      "Spielort": "Post Sportanlage",
-      "Spielort Straße": "Roggendorfg. 2",
-      "Spielort PLZ": 1170,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.225324870552456,
-      "Longitude": 16.328420452719126
-    },
-    {
-      "Spieldatum": "2026-12-08T11:00:00",
       "Heimmannschaft": "Wiener Sport - Club",
       "Gastmannschaft": "1.Simmeringer SC",
       "Typ": "Männer",
@@ -236183,19 +236170,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.155411,
       "Longitude": 16.277243
-    },
-    {
-      "Spieldatum": "2026-12-10T20:00:00",
-      "Heimmannschaft": "FCJ Alt - Ottakring",
-      "Gastmannschaft": "UFK Schwemm",
-      "Typ": "Männer",
-      "Liga": "Oberliga B Reserve",
-      "Spielort": "Kinkplatz - Austria 13",
-      "Spielort Straße": "Kinkplatz",
-      "Spielort PLZ": 1140,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.199991,
-      "Longitude": 16.276404
     },
     {
       "Spieldatum": "2026-12-11T18:30:00",
@@ -236733,19 +236707,6 @@
     {
       "Spieldatum": "2027-02-14T22:22:00",
       "Heimmannschaft": "SR Donaufeld",
-      "Gastmannschaft": "ASV 13",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U15",
-      "Spielort": "Donaufeld",
-      "Spielort Straße": "Nordmanngasse 24",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.250543,
-      "Longitude": 16.418322
-    },
-    {
-      "Spieldatum": "2027-02-14T22:22:00",
-      "Heimmannschaft": "SR Donaufeld",
       "Gastmannschaft": "1980 Wien",
       "Typ": "Männer",
       "Liga": "A-LIGA U15",
@@ -236761,6 +236722,19 @@
       "Heimmannschaft": "SR Donaufeld",
       "Gastmannschaft": "ASV 13",
       "Typ": "Männer",
+      "Liga": "A-LIGA U15",
+      "Spielort": "Donaufeld",
+      "Spielort Straße": "Nordmanngasse 24",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.250543,
+      "Longitude": 16.418322
+    },
+    {
+      "Spieldatum": "2027-02-14T22:22:00",
+      "Heimmannschaft": "SR Donaufeld",
+      "Gastmannschaft": "ASV 13",
+      "Typ": "Männer",
       "Liga": "A-LIGA U17",
       "Spielort": "Donaufeld",
       "Spielort Straße": "Nordmanngasse 24",
@@ -236798,7 +236772,7 @@
     {
       "Spieldatum": "2027-02-14T22:22:00",
       "Heimmannschaft": "Slovan HAC",
-      "Gastmannschaft": "Wiener Viktoria",
+      "Gastmannschaft": "1210 Wien",
       "Typ": "Männer",
       "Liga": "B-LIGA U15",
       "Spielort": "Slovan HAC",
@@ -236811,7 +236785,7 @@
     {
       "Spieldatum": "2027-02-14T22:22:00",
       "Heimmannschaft": "Slovan HAC",
-      "Gastmannschaft": "1210 Wien",
+      "Gastmannschaft": "Wiener Viktoria",
       "Typ": "Männer",
       "Liga": "B-LIGA U15",
       "Spielort": "Slovan HAC",
@@ -237472,6 +237446,19 @@
       "Longitude": 16.409595
     },
     {
+      "Spieldatum": "2027-02-28T16:00:00",
+      "Heimmannschaft": "FCJ Alt - Ottakring",
+      "Gastmannschaft": "UFK Schwemm",
+      "Typ": "Männer",
+      "Liga": "Oberliga B Reserve",
+      "Spielort": "Kinkplatz - Austria 13",
+      "Spielort Straße": "Kinkplatz",
+      "Spielort PLZ": 1140,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.199991,
+      "Longitude": 16.276404
+    },
+    {
       "Spieldatum": "2027-02-28T21:59:00",
       "Heimmannschaft": "ASV 13",
       "Gastmannschaft": "Ankerbrot",
@@ -238098,7 +238085,7 @@
     {
       "Spieldatum": "2027-02-28T22:22:00",
       "Heimmannschaft": "Hirschstetten",
-      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
+      "Gastmannschaft": "SC Großfeld",
       "Typ": "Männer",
       "Liga": "C-LIGA U13 A",
       "Spielort": "WFV-22 Hirschstetten",
@@ -238111,7 +238098,7 @@
     {
       "Spieldatum": "2027-02-28T22:22:00",
       "Heimmannschaft": "Hirschstetten",
-      "Gastmannschaft": "SC Großfeld",
+      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
       "Typ": "Männer",
       "Liga": "C-LIGA U13 A",
       "Spielort": "WFV-22 Hirschstetten",
@@ -238124,7 +238111,7 @@
     {
       "Spieldatum": "2027-02-28T22:22:00",
       "Heimmannschaft": "Mariahilf A",
-      "Gastmannschaft": "SC Großfeld",
+      "Gastmannschaft": "Wiener Viktoria",
       "Typ": "Männer",
       "Liga": "C-LIGA U13 A",
       "Spielort": "SGP Simmering",
@@ -238137,7 +238124,7 @@
     {
       "Spieldatum": "2027-02-28T22:22:00",
       "Heimmannschaft": "Mariahilf A",
-      "Gastmannschaft": "Wiener Viktoria",
+      "Gastmannschaft": "SC Großfeld",
       "Typ": "Männer",
       "Liga": "C-LIGA U13 A",
       "Spielort": "SGP Simmering",
