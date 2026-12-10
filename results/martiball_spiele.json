@@ -156575,7 +156575,7 @@
     {
       "Spieldatum": "2026-06-07T22:22:00",
       "Heimmannschaft": "Inzersdorf",
-      "Gastmannschaft": "FC Mauerwerk Immo",
+      "Gastmannschaft": "ASV 13 B",
       "Typ": "Männer",
       "Liga": "C-LIGA U12 C",
       "Spielort": "Gem.Wien Inzersdorf",
@@ -156588,7 +156588,7 @@
     {
       "Spieldatum": "2026-06-07T22:22:00",
       "Heimmannschaft": "Inzersdorf",
-      "Gastmannschaft": "ASV 13 B",
+      "Gastmannschaft": "FC Mauerwerk Immo",
       "Typ": "Männer",
       "Liga": "C-LIGA U12 C",
       "Spielort": "Gem.Wien Inzersdorf",
@@ -234665,19 +234665,6 @@
     },
     {
       "Spieldatum": "2026-12-05T12:00:00",
-      "Heimmannschaft": "Marswiese",
-      "Gastmannschaft": "Aspern",
-      "Typ": "Männer",
-      "Liga": "Oberliga B Reserve",
-      "Spielort": "Post Sportanlage",
-      "Spielort Straße": "Roggendorfg. 2",
-      "Spielort PLZ": 1170,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.223531,
-      "Longitude": 16.32412
-    },
-    {
-      "Spieldatum": "2026-12-05T12:00:00",
       "Heimmannschaft": "1.Simmeringer SC A",
       "Gastmannschaft": "TWL Elektra A",
       "Typ": "Männer",
@@ -234977,19 +234964,6 @@
     },
     {
       "Spieldatum": "2026-12-05T15:00:00",
-      "Heimmannschaft": "Austria XVII",
-      "Gastmannschaft": "RB Jedlesee",
-      "Typ": "Männer",
-      "Liga": "1.Klasse B Reserve",
-      "Spielort": "Polizei Sportanlage",
-      "Spielort Straße": "Dampfschiffhaufen",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.221112,
-      "Longitude": 16.430898
-    },
-    {
-      "Spieldatum": "2026-12-05T15:00:00",
       "Heimmannschaft": "NAC",
       "Gastmannschaft": "ASV 13",
       "Typ": "Männer",
@@ -235133,19 +235107,6 @@
     },
     {
       "Spieldatum": "2026-12-05T19:00:00",
-      "Heimmannschaft": "Gipsy Kings Vienna",
-      "Gastmannschaft": "Mello Wien",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A",
-      "Spielort": "Helfort",
-      "Spielort Straße": "Kendlerstr. 42",
-      "Spielort PLZ": 1160,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.205946,
-      "Longitude": 16.310258
-    },
-    {
-      "Spieldatum": "2026-12-05T19:00:00",
       "Heimmannschaft": "Ankerbrot",
       "Gastmannschaft": "Kapellerfeld",
       "Typ": "Männer",
@@ -235169,19 +235130,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.197339,
       "Longitude": 16.265628
-    },
-    {
-      "Spieldatum": "2026-12-06T00:00:00",
-      "Heimmannschaft": "Mariahilf",
-      "Gastmannschaft": "Kapellerfeld",
-      "Typ": "Frauen",
-      "Liga": "Wiener Frauen Cup powered by UNIQA",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2026-12-06T09:00:00",
@@ -235364,19 +235312,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.205946,
       "Longitude": 16.310258
-    },
-    {
-      "Spieldatum": "2026-12-06T11:00:00",
-      "Heimmannschaft": "DSG Großglockner Falken",
-      "Gastmannschaft": "DSG Ebu Hanife Wien",
-      "Typ": "Männer",
-      "Liga": "DSG Oberliga B",
-      "Spielort": "LAC",
-      "Spielort Straße": "Baumg. 87",
-      "Spielort PLZ": 1030,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.19099,
-      "Longitude": 16.408953
     },
     {
       "Spieldatum": "2026-12-06T11:00:00",
@@ -235952,19 +235887,6 @@
     },
     {
       "Spieldatum": "2026-12-08T13:00:00",
-      "Heimmannschaft": "Gersthofer SV",
-      "Gastmannschaft": "NAC",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U15",
-      "Spielort": "Post Sportanlage",
-      "Spielort Straße": "Roggendorfg. 2",
-      "Spielort PLZ": 1170,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.225324870552456,
-      "Longitude": 16.328420452719126
-    },
-    {
-      "Spieldatum": "2026-12-08T13:00:00",
       "Heimmannschaft": "Süssenbrunn",
       "Gastmannschaft": "SR Donaufeld 1b",
       "Typ": "Männer",
@@ -236016,19 +235938,6 @@
       "Longitude": 16.335761
     },
     {
-      "Spieldatum": "2026-12-08T15:00:00",
-      "Heimmannschaft": "Gersthofer SV",
-      "Gastmannschaft": "NAC",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U17",
-      "Spielort": "Post Sportanlage",
-      "Spielort Straße": "Roggendorfg. 2",
-      "Spielort PLZ": 1170,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.225324870552456,
-      "Longitude": 16.328420452719126
-    },
-    {
       "Spieldatum": "2026-12-08T17:00:00",
       "Heimmannschaft": "DSV Fortuna 05",
       "Gastmannschaft": "DSG District West AS",
@@ -236040,19 +235949,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240363,
       "Longitude": 16.335761
-    },
-    {
-      "Spieldatum": "2026-12-08T17:15:00",
-      "Heimmannschaft": "Gersthofer SV",
-      "Gastmannschaft": "Columbia Floridsdorf",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "Post Sportanlage",
-      "Spielort Straße": "Roggendorfg. 2",
-      "Spielort PLZ": 1170,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.225324870552456,
-      "Longitude": 16.328420452719126
     },
     {
       "Spieldatum": "2026-12-08T18:00:00",
@@ -236237,6 +236133,19 @@
       "Longitude": 16.276404
     },
     {
+      "Spieldatum": "2026-12-12T10:00:00",
+      "Heimmannschaft": "Gersthofer SV",
+      "Gastmannschaft": "NAC",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U15",
+      "Spielort": "Post Sportanlage",
+      "Spielort Straße": "Roggendorfg. 2",
+      "Spielort PLZ": 1170,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.225324870552456,
+      "Longitude": 16.328420452719126
+    },
+    {
       "Spieldatum": "2026-12-12T11:00:00",
       "Heimmannschaft": "Polska",
       "Gastmannschaft": "Vienna 2016",
@@ -236261,6 +236170,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2026-12-12T12:00:00",
+      "Heimmannschaft": "Gersthofer SV",
+      "Gastmannschaft": "NAC",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U17",
+      "Spielort": "Post Sportanlage",
+      "Spielort Straße": "Roggendorfg. 2",
+      "Spielort PLZ": 1170,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.225324870552456,
+      "Longitude": 16.328420452719126
     },
     {
       "Spieldatum": "2026-12-12T12:00:00",
@@ -236300,6 +236222,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.28306,
       "Longitude": 16.409595
+    },
+    {
+      "Spieldatum": "2026-12-12T14:00:00",
+      "Heimmannschaft": "Gersthofer SV",
+      "Gastmannschaft": "Columbia Floridsdorf",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga U23",
+      "Spielort": "Post Sportanlage",
+      "Spielort Straße": "Roggendorfg. 2",
+      "Spielort PLZ": 1170,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.225324870552456,
+      "Longitude": 16.328420452719126
     },
     {
       "Spieldatum": "2026-12-12T14:00:00",
@@ -236411,6 +236346,19 @@
       "Gastmannschaft": "DSG Ukraina Wien SKV",
       "Typ": "Männer",
       "Liga": "DSG Oberliga A",
+      "Spielort": "LAC",
+      "Spielort Straße": "Baumg. 87",
+      "Spielort PLZ": 1030,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.19099,
+      "Longitude": 16.408953
+    },
+    {
+      "Spieldatum": "2026-12-13T16:00:00",
+      "Heimmannschaft": "DSG Großglockner Falken",
+      "Gastmannschaft": "DSG Ebu Hanife Wien",
+      "Typ": "Männer",
+      "Liga": "DSG Oberliga B",
       "Spielort": "LAC",
       "Spielort Straße": "Baumg. 87",
       "Spielort PLZ": 1030,
@@ -236550,6 +236498,19 @@
     },
     {
       "Spieldatum": "2027-02-10T19:30:00",
+      "Heimmannschaft": "A11 - R.Oberlaa",
+      "Gastmannschaft": "FavAC",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U15",
+      "Spielort": "Rapid Oberlaa",
+      "Spielort Straße": "Franzosenweg 34",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.139637,
+      "Longitude": 16.38679
+    },
+    {
+      "Spieldatum": "2027-02-10T19:30:00",
       "Heimmannschaft": "Sportunion Mauer",
       "Gastmannschaft": "A11 - R.Oberlaa",
       "Typ": "Männer",
@@ -236680,19 +236641,6 @@
     },
     {
       "Spieldatum": "2027-02-14T22:22:00",
-      "Heimmannschaft": "A11 - R.Oberlaa",
-      "Gastmannschaft": "FavAC",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U15",
-      "Spielort": "Rapid Oberlaa",
-      "Spielort Straße": "Franzosenweg 34",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.139637,
-      "Longitude": 16.38679
-    },
-    {
-      "Spieldatum": "2027-02-14T22:22:00",
       "Heimmannschaft": "ASK Erlaa Torpedo 03 A",
       "Gastmannschaft": "Sportunion Mauer",
       "Typ": "Männer",
@@ -236707,7 +236655,7 @@
     {
       "Spieldatum": "2027-02-14T22:22:00",
       "Heimmannschaft": "SR Donaufeld",
-      "Gastmannschaft": "1980 Wien",
+      "Gastmannschaft": "ASV 13",
       "Typ": "Männer",
       "Liga": "A-LIGA U15",
       "Spielort": "Donaufeld",
@@ -236720,7 +236668,7 @@
     {
       "Spieldatum": "2027-02-14T22:22:00",
       "Heimmannschaft": "SR Donaufeld",
-      "Gastmannschaft": "ASV 13",
+      "Gastmannschaft": "1980 Wien",
       "Typ": "Männer",
       "Liga": "A-LIGA U15",
       "Spielort": "Donaufeld",
@@ -237251,6 +237199,19 @@
       "Longitude": 16.276404
     },
     {
+      "Spieldatum": "2027-02-27T12:45:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Red Star Penzing",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga U23",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
       "Spieldatum": "2027-02-27T14:00:00",
       "Heimmannschaft": "Sportunion Mauer",
       "Gastmannschaft": "SV Schwechat",
@@ -237288,6 +237249,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.157919,
       "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-02-27T15:00:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Red Star Penzing",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-02-27T15:00:00",
@@ -237535,19 +237509,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165064,
       "Longitude": 16.425843
-    },
-    {
-      "Spieldatum": "2027-02-28T21:59:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Red Star Penzing",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga U23",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-02-28T21:59:00",
@@ -238085,19 +238046,6 @@
     {
       "Spieldatum": "2027-02-28T22:22:00",
       "Heimmannschaft": "Hirschstetten",
-      "Gastmannschaft": "SC Großfeld",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U13 A",
-      "Spielort": "WFV-22 Hirschstetten",
-      "Spielort Straße": "Oberfeldgasse 41",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.241394,
-      "Longitude": 16.473635
-    },
-    {
-      "Spieldatum": "2027-02-28T22:22:00",
-      "Heimmannschaft": "Hirschstetten",
       "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
       "Typ": "Männer",
       "Liga": "C-LIGA U13 A",
@@ -238110,8 +238058,21 @@
     },
     {
       "Spieldatum": "2027-02-28T22:22:00",
+      "Heimmannschaft": "Hirschstetten",
+      "Gastmannschaft": "SC Großfeld",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U13 A",
+      "Spielort": "WFV-22 Hirschstetten",
+      "Spielort Straße": "Oberfeldgasse 41",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.241394,
+      "Longitude": 16.473635
+    },
+    {
+      "Spieldatum": "2027-02-28T22:22:00",
       "Heimmannschaft": "Mariahilf A",
-      "Gastmannschaft": "Wiener Viktoria",
+      "Gastmannschaft": "SC Großfeld",
       "Typ": "Männer",
       "Liga": "C-LIGA U13 A",
       "Spielort": "SGP Simmering",
@@ -238124,7 +238085,7 @@
     {
       "Spieldatum": "2027-02-28T22:22:00",
       "Heimmannschaft": "Mariahilf A",
-      "Gastmannschaft": "SC Großfeld",
+      "Gastmannschaft": "Wiener Viktoria",
       "Typ": "Männer",
       "Liga": "C-LIGA U13 A",
       "Spielort": "SGP Simmering",
@@ -239017,19 +238978,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165064,
       "Longitude": 16.425843
-    },
-    {
-      "Spieldatum": "2027-02-28T23:59:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Red Star Penzing",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-02-28T23:59:00",
