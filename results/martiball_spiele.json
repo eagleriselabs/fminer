@@ -165622,6 +165622,32 @@
     },
     {
       "Spieldatum": "2026-09-06T22:22:00",
+      "Heimmannschaft": "ASV 13 B",
+      "Gastmannschaft": "Essling C",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 C",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
+    },
+    {
+      "Spieldatum": "2026-09-06T22:22:00",
+      "Heimmannschaft": "ASV 13 A",
+      "Gastmannschaft": "Essling D",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 D",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
+    },
+    {
+      "Spieldatum": "2026-09-06T22:22:00",
       "Heimmannschaft": "Besa Wien",
       "Gastmannschaft": "ASK Erlaa Torpedo 03 B",
       "Typ": "Männer",
@@ -172044,19 +172070,6 @@
     },
     {
       "Spieldatum": "2026-09-13T18:00:00",
-      "Heimmannschaft": "DSG Fallen Angels FC",
-      "Gastmannschaft": "DSG LGV Wien",
-      "Typ": "Männer",
-      "Liga": "DSG Unterliga B",
-      "Spielort": "Ostbahn 11",
-      "Spielort Straße": "Hasenleitengasse 49",
-      "Spielort PLZ": 1110,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.164581,
-      "Longitude": 16.419164
-    },
-    {
-      "Spieldatum": "2026-09-13T18:00:00",
       "Heimmannschaft": "Dynama*Dynamo Donau FC",
       "Gastmannschaft": "Altera Porta 1d",
       "Typ": "Frauen",
@@ -172210,6 +172223,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.269294,
       "Longitude": 16.38053
+    },
+    {
+      "Spieldatum": "2026-09-13T22:22:00",
+      "Heimmannschaft": "ASV 13 B",
+      "Gastmannschaft": "Gerasdorf Stammersdorf A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 C",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
+    },
+    {
+      "Spieldatum": "2026-09-13T22:22:00",
+      "Heimmannschaft": "ASV 13 A",
+      "Gastmannschaft": "Gerasdorf Stammersdorf B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 D",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
     },
     {
       "Spieldatum": "2026-09-13T22:22:00",
@@ -176165,19 +176204,6 @@
     },
     {
       "Spieldatum": "2026-09-19T18:00:00",
-      "Heimmannschaft": "Dsg Endstation Hernals",
-      "Gastmannschaft": "DSG Fallen Angels FC",
-      "Typ": "Männer",
-      "Liga": "DSG Unterliga B",
-      "Spielort": "Slovan HAC",
-      "Spielort Straße": "Steinbruchstr. 5a",
-      "Spielort PLZ": 1140,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.204405,
-      "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2026-09-19T18:00:00",
       "Heimmannschaft": "1.Simmeringer SC",
       "Gastmannschaft": "FAC Wien",
       "Typ": "Männer",
@@ -178736,6 +178762,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.28306,
       "Longitude": 16.409595
+    },
+    {
+      "Spieldatum": "2026-09-20T22:22:00",
+      "Heimmannschaft": "FavAC",
+      "Gastmannschaft": "ASV 13 B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 C",
+      "Spielort": "FavAC",
+      "Spielort Straße": "Kennerg. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.170987,
+      "Longitude": 16.382252
+    },
+    {
+      "Spieldatum": "2026-09-20T22:22:00",
+      "Heimmannschaft": "FavAC I",
+      "Gastmannschaft": "ASV 13 A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 D",
+      "Spielort": "FavAC",
+      "Spielort Straße": "Kennerg. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.170987,
+      "Longitude": 16.382252
     },
     {
       "Spieldatum": "2026-09-20T22:22:00",
@@ -182378,19 +182430,6 @@
       "Longitude": 16.277565
     },
     {
-      "Spieldatum": "2026-09-26T20:01:00",
-      "Heimmannschaft": "DSG Fallen Angels FC",
-      "Gastmannschaft": "DSG Sektor 17",
-      "Typ": "Männer",
-      "Liga": "DSG Unterliga B",
-      "Spielort": "Ostbahn 11",
-      "Spielort Straße": "Hasenleitengasse 49",
-      "Spielort PLZ": 1110,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.164581,
-      "Longitude": 16.419164
-    },
-    {
       "Spieldatum": "2026-09-26T20:10:00",
       "Heimmannschaft": "Dsg Dynamo Döbling",
       "Gastmannschaft": "DSG Dritter FC Bock",
@@ -185197,6 +185236,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.230013,
       "Longitude": 16.421625
+    },
+    {
+      "Spieldatum": "2026-09-27T22:22:00",
+      "Heimmannschaft": "ASV 13 B",
+      "Gastmannschaft": "Kapellerfeld",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 C",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
     },
     {
       "Spieldatum": "2026-09-27T22:22:00",
@@ -191791,6 +191843,32 @@
     },
     {
       "Spieldatum": "2026-10-04T22:22:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "ASV 13 B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 C",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2026-10-04T22:22:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "ASV 13 A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 D",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2026-10-04T22:22:00",
       "Heimmannschaft": "ASK Erlaa Torpedo 03 B",
       "Gastmannschaft": "FC Seestadt",
       "Typ": "Männer",
@@ -191918,19 +191996,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.176498,
       "Longitude": 16.437126
-    },
-    {
-      "Spieldatum": "2026-10-05T19:30:00",
-      "Heimmannschaft": "DSG Rudolfsheim I.F.",
-      "Gastmannschaft": "DSG Fallen Angels FC",
-      "Typ": "Männer",
-      "Liga": "DSG Unterliga B",
-      "Spielort": "Polizei Sportanlage",
-      "Spielort Straße": "Dampfschiffhaufen",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.221112,
-      "Longitude": 16.430898
     },
     {
       "Spieldatum": "2026-10-05T20:00:00",
@@ -195560,19 +195625,6 @@
       "Longitude": 16.277565
     },
     {
-      "Spieldatum": "2026-10-10T20:01:00",
-      "Heimmannschaft": "DSG Fallen Angels FC",
-      "Gastmannschaft": "DSG District West AS",
-      "Typ": "Männer",
-      "Liga": "DSG Unterliga B",
-      "Spielort": "Ostbahn 11",
-      "Spielort Straße": "Hasenleitengasse 49",
-      "Spielort PLZ": 1110,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.164581,
-      "Longitude": 16.419164
-    },
-    {
       "Spieldatum": "2026-10-10T20:10:00",
       "Heimmannschaft": "Dsg Dynamo Döbling",
       "Gastmannschaft": "DSG PlayTogetherNow Funs",
@@ -198314,6 +198366,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.157919,
       "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2026-10-11T22:22:00",
+      "Heimmannschaft": "ASV 13 B",
+      "Gastmannschaft": "ASK Erlaa Torpedo 03 A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 C",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
+    },
+    {
+      "Spieldatum": "2026-10-11T22:22:00",
+      "Heimmannschaft": "ASV 13 A",
+      "Gastmannschaft": "ASK Erlaa Torpedo 03 B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 D",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
     },
     {
       "Spieldatum": "2026-10-11T22:22:00",
@@ -205102,19 +205180,6 @@
       "Longitude": 16.408953
     },
     {
-      "Spieldatum": "2026-10-18T18:01:00",
-      "Heimmannschaft": "DSG Fallen Angels FC",
-      "Gastmannschaft": "DSG Argos United 09",
-      "Typ": "Männer",
-      "Liga": "DSG Unterliga B",
-      "Spielort": "Ostbahn 11",
-      "Spielort Straße": "Hasenleitengasse 49",
-      "Spielort PLZ": 1110,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.164581,
-      "Longitude": 16.419164
-    },
-    {
       "Spieldatum": "2026-10-18T18:15:00",
       "Heimmannschaft": "Mariahilf",
       "Gastmannschaft": "ASK Erlaa Torpedo 03",
@@ -205308,6 +205373,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.28306,
       "Longitude": 16.409595
+    },
+    {
+      "Spieldatum": "2026-10-18T22:22:00",
+      "Heimmannschaft": "SR Donaufeld A",
+      "Gastmannschaft": "ASV 13 B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 C",
+      "Spielort": "Donaufeld",
+      "Spielort Straße": "Nordmanngasse 24",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.250543,
+      "Longitude": 16.418322
+    },
+    {
+      "Spieldatum": "2026-10-18T22:22:00",
+      "Heimmannschaft": "SR Donaufeld B",
+      "Gastmannschaft": "ASV 13 A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 D",
+      "Spielort": "Donaufeld",
+      "Spielort Straße": "Nordmanngasse 24",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.250543,
+      "Longitude": 16.418322
     },
     {
       "Spieldatum": "2026-10-18T22:22:00",
@@ -211213,6 +211304,19 @@
     },
     {
       "Spieldatum": "2026-10-25T22:22:00",
+      "Heimmannschaft": "ASV 13 B",
+      "Gastmannschaft": "Columbia Floridsdorf A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 C",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
+    },
+    {
+      "Spieldatum": "2026-10-25T22:22:00",
       "Heimmannschaft": "Mariahilf B",
       "Gastmannschaft": "FC Seestadt",
       "Typ": "Männer",
@@ -212952,19 +213056,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.230013,
       "Longitude": 16.421625
-    },
-    {
-      "Spieldatum": "2026-11-01T16:00:00",
-      "Heimmannschaft": "Dsg Celtic Hernals",
-      "Gastmannschaft": "DSG Fallen Angels FC",
-      "Typ": "Männer",
-      "Liga": "DSG Unterliga B",
-      "Spielort": "Red Star Auto",
-      "Spielort Straße": "Kendlerstrasse 38",
-      "Spielort PLZ": 1160,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.20384,
-      "Longitude": 16.309532
     },
     {
       "Spieldatum": "2026-11-01T16:15:00",
@@ -219324,19 +219415,6 @@
       "Longitude": 16.395031
     },
     {
-      "Spieldatum": "2026-11-08T20:01:00",
-      "Heimmannschaft": "DSG Fallen Angels FC",
-      "Gastmannschaft": "DSG Vienna Vibes",
-      "Typ": "Männer",
-      "Liga": "DSG Unterliga B",
-      "Spielort": "Ostbahn 11",
-      "Spielort Straße": "Hasenleitengasse 49",
-      "Spielort PLZ": 1110,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.164581,
-      "Longitude": 16.419164
-    },
-    {
       "Spieldatum": "2026-11-08T22:22:00",
       "Heimmannschaft": "1210 Wien B",
       "Gastmannschaft": "Essling B",
@@ -219348,6 +219426,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.28306,
       "Longitude": 16.409595
+    },
+    {
+      "Spieldatum": "2026-11-08T22:22:00",
+      "Heimmannschaft": "Hirschstetten A",
+      "Gastmannschaft": "ASV 13 B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 C",
+      "Spielort": "WFV-22 Hirschstetten",
+      "Spielort Straße": "Oberfeldgasse 41",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.241394,
+      "Longitude": 16.473635
+    },
+    {
+      "Spieldatum": "2026-11-08T22:22:00",
+      "Heimmannschaft": "Hirschstetten B",
+      "Gastmannschaft": "ASV 13 A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 D",
+      "Spielort": "WFV-22 Hirschstetten",
+      "Spielort Straße": "Oberfeldgasse 41",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.241394,
+      "Longitude": 16.473635
     },
     {
       "Spieldatum": "2026-11-08T22:22:00",
@@ -228438,19 +228542,6 @@
     },
     {
       "Spieldatum": "2026-11-21T16:00:00",
-      "Heimmannschaft": "Vienna 2016",
-      "Gastmannschaft": "Gipsy Kings Vienna",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A",
-      "Spielort": "Donaustadt - Gemeinde Wien 22",
-      "Spielort Straße": "Am Langen Felde 60",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.250398,
-      "Longitude": 16.449018
-    },
-    {
-      "Spieldatum": "2026-11-21T16:00:00",
       "Heimmannschaft": "1210 Wien",
       "Gastmannschaft": "Teco7 FC",
       "Typ": "Männer",
@@ -233040,19 +233131,6 @@
     },
     {
       "Spieldatum": "2026-11-29T09:00:00",
-      "Heimmannschaft": "Rennweger SV",
-      "Gastmannschaft": "Cro - Vienna",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "Rennweg",
-      "Spielort Straße": "Grasbergerg. 18",
-      "Spielort PLZ": 1030,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.183499,
-      "Longitude": 16.398671
-    },
-    {
-      "Spieldatum": "2026-11-29T09:00:00",
       "Heimmannschaft": "Post SV A",
       "Gastmannschaft": "Donau A",
       "Typ": "Männer",
@@ -234782,19 +234860,6 @@
     },
     {
       "Spieldatum": "2026-12-05T13:00:00",
-      "Heimmannschaft": "DSG 1. FC FI",
-      "Gastmannschaft": "DSG Fallen Angels FC",
-      "Typ": "Männer",
-      "Liga": "DSG Unterliga B",
-      "Spielort": "Polizei Sportanlage",
-      "Spielort Straße": "Dampfschiffhaufen",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.221112,
-      "Longitude": 16.430898
-    },
-    {
-      "Spieldatum": "2026-12-05T13:00:00",
       "Heimmannschaft": "Torin Adler",
       "Gastmannschaft": "SC Großfeld",
       "Typ": "Männer",
@@ -236393,6 +236458,19 @@
       "Longitude": 16.399002
     },
     {
+      "Spieldatum": "2026-12-16T18:30:00",
+      "Heimmannschaft": "Rennweger SV",
+      "Gastmannschaft": "Cro - Vienna",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U17",
+      "Spielort": "Rennweg",
+      "Spielort Straße": "Grasbergerg. 18",
+      "Spielort PLZ": 1030,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.183499,
+      "Longitude": 16.398671
+    },
+    {
       "Spieldatum": "2026-12-21T20:00:00",
       "Heimmannschaft": "DSG Sektion Westside",
       "Gastmannschaft": "DSG Magic Unicorns",
@@ -236495,6 +236573,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240363,
       "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2027-02-10T18:30:00",
+      "Heimmannschaft": "ASK Erlaa Torpedo 03 A",
+      "Gastmannschaft": "Sportunion Mauer",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U15",
+      "Spielort": "ASK Erlaa",
+      "Spielort Straße": "Meischlgasse 26",
+      "Spielort PLZ": 1230,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.141549296954906,
+      "Longitude": 16.3216495513916
     },
     {
       "Spieldatum": "2027-02-10T19:30:00",
@@ -236641,21 +236732,8 @@
     },
     {
       "Spieldatum": "2027-02-14T22:22:00",
-      "Heimmannschaft": "ASK Erlaa Torpedo 03 A",
-      "Gastmannschaft": "Sportunion Mauer",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U15",
-      "Spielort": "ASK Erlaa",
-      "Spielort Straße": "Meischlgasse 26",
-      "Spielort PLZ": 1230,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.141549296954906,
-      "Longitude": 16.3216495513916
-    },
-    {
-      "Spieldatum": "2027-02-14T22:22:00",
       "Heimmannschaft": "SR Donaufeld",
-      "Gastmannschaft": "ASV 13",
+      "Gastmannschaft": "1980 Wien",
       "Typ": "Männer",
       "Liga": "A-LIGA U15",
       "Spielort": "Donaufeld",
@@ -236668,7 +236746,7 @@
     {
       "Spieldatum": "2027-02-14T22:22:00",
       "Heimmannschaft": "SR Donaufeld",
-      "Gastmannschaft": "1980 Wien",
+      "Gastmannschaft": "ASV 13",
       "Typ": "Männer",
       "Liga": "A-LIGA U15",
       "Spielort": "Donaufeld",
@@ -242815,6 +242893,19 @@
       "Longitude": 16.3925
     },
     {
+      "Spieldatum": "2027-03-13T11:30:00",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "Maccabi Wien",
+      "Typ": "Männer",
+      "Liga": "C-Liga U11 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
       "Spieldatum": "2027-03-13T11:45:00",
       "Heimmannschaft": "FAC Wien A",
       "Gastmannschaft": "FK Austria Wien",
@@ -243075,6 +243166,19 @@
       "Longitude": 16.309532
     },
     {
+      "Spieldatum": "2027-03-14T13:30:00",
+      "Heimmannschaft": "Austria XVII",
+      "Gastmannschaft": "Wollers Komet",
+      "Typ": "Männer",
+      "Liga": "1.Klasse B Reserve",
+      "Spielort": "Polizei Sportanlage",
+      "Spielort Straße": "Dampfschiffhaufen",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.221112,
+      "Longitude": 16.430898
+    },
+    {
       "Spieldatum": "2027-03-14T14:00:00",
       "Heimmannschaft": "DSG Dynama*Dynamo Donau FC",
       "Gastmannschaft": "DSG Hernalser Spartans FC",
@@ -243112,6 +243216,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-03-14T15:30:00",
+      "Heimmannschaft": "Austria XVII",
+      "Gastmannschaft": "Wollers Komet",
+      "Typ": "Männer",
+      "Liga": "1.Klasse B",
+      "Spielort": "Polizei Sportanlage",
+      "Spielort Straße": "Dampfschiffhaufen",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.221112,
+      "Longitude": 16.430898
     },
     {
       "Spieldatum": "2027-03-14T16:00:00",
@@ -243190,19 +243307,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165064,
       "Longitude": 16.425843
-    },
-    {
-      "Spieldatum": "2027-03-14T21:59:00",
-      "Heimmannschaft": "Austria XVII",
-      "Gastmannschaft": "Wollers Komet",
-      "Typ": "Männer",
-      "Liga": "1.Klasse B Reserve",
-      "Spielort": "Polizei Sportanlage",
-      "Spielort Straße": "Dampfschiffhaufen",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.221112,
-      "Longitude": 16.430898
     },
     {
       "Spieldatum": "2027-03-14T21:59:00",
@@ -244558,6 +244662,19 @@
     },
     {
       "Spieldatum": "2027-03-14T22:22:00",
+      "Heimmannschaft": "Essling C",
+      "Gastmannschaft": "ASV 13 B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 C",
+      "Spielort": "Essling",
+      "Spielort Straße": "Kirschenallee 2-4",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.214036,
+      "Longitude": 16.519334
+    },
+    {
+      "Spieldatum": "2027-03-14T22:22:00",
       "Heimmannschaft": "Hirschstetten A",
       "Gastmannschaft": "Gerasdorf Stammersdorf A",
       "Typ": "Männer",
@@ -244594,6 +244711,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.141549296954906,
       "Longitude": 16.3216495513916
+    },
+    {
+      "Spieldatum": "2027-03-14T22:22:00",
+      "Heimmannschaft": "Essling D",
+      "Gastmannschaft": "ASV 13 A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 D",
+      "Spielort": "Essling",
+      "Spielort Straße": "Kirschenallee 2-4",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.214036,
+      "Longitude": 16.519334
     },
     {
       "Spieldatum": "2027-03-14T22:22:00",
@@ -247119,19 +247249,6 @@
     },
     {
       "Spieldatum": "2027-03-14T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "Maccabi Wien",
-      "Typ": "Männer",
-      "Liga": "C-Liga U11 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-03-14T22:22:00",
       "Heimmannschaft": "ASK Erlaa Torpedo 03",
       "Gastmannschaft": "GEPS 21 FC",
       "Typ": "Männer",
@@ -248260,19 +248377,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.28306,
       "Longitude": 16.409595
-    },
-    {
-      "Spieldatum": "2027-03-14T23:59:00",
-      "Heimmannschaft": "Austria XVII",
-      "Gastmannschaft": "Wollers Komet",
-      "Typ": "Männer",
-      "Liga": "1.Klasse B",
-      "Spielort": "Polizei Sportanlage",
-      "Spielort Straße": "Dampfschiffhaufen",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.221112,
-      "Longitude": 16.430898
     },
     {
       "Spieldatum": "2027-03-14T23:59:00",
@@ -255906,6 +256010,19 @@
       "Longitude": 16.3925
     },
     {
+      "Spieldatum": "2027-04-04T13:30:00",
+      "Heimmannschaft": "Austria XVII",
+      "Gastmannschaft": "Football ProSchool Vienna",
+      "Typ": "Männer",
+      "Liga": "1.Klasse B Reserve",
+      "Spielort": "Polizei Sportanlage",
+      "Spielort Straße": "Dampfschiffhaufen",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.221112,
+      "Longitude": 16.430898
+    },
+    {
       "Spieldatum": "2027-04-04T15:00:00",
       "Heimmannschaft": "FAC Wien",
       "Gastmannschaft": "1.Simmeringer SC",
@@ -255917,6 +256034,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.269916,
       "Longitude": 16.3925
+    },
+    {
+      "Spieldatum": "2027-04-04T15:30:00",
+      "Heimmannschaft": "Austria XVII",
+      "Gastmannschaft": "Football ProSchool Vienna",
+      "Typ": "Männer",
+      "Liga": "1.Klasse B",
+      "Spielort": "Polizei Sportanlage",
+      "Spielort Straße": "Dampfschiffhaufen",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.221112,
+      "Longitude": 16.430898
     },
     {
       "Spieldatum": "2027-04-04T16:00:00",
@@ -256008,19 +256138,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.199991,
       "Longitude": 16.276404
-    },
-    {
-      "Spieldatum": "2027-04-04T21:59:00",
-      "Heimmannschaft": "Austria XVII",
-      "Gastmannschaft": "Football ProSchool Vienna",
-      "Typ": "Männer",
-      "Liga": "1.Klasse B Reserve",
-      "Spielort": "Polizei Sportanlage",
-      "Spielort Straße": "Dampfschiffhaufen",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.221112,
-      "Longitude": 16.430898
     },
     {
       "Spieldatum": "2027-04-04T21:59:00",
@@ -257311,6 +257428,19 @@
     },
     {
       "Spieldatum": "2027-04-04T22:22:00",
+      "Heimmannschaft": "ASV 13 B",
+      "Gastmannschaft": "FavAC",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 C",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
+    },
+    {
+      "Spieldatum": "2027-04-04T22:22:00",
       "Heimmannschaft": "Columbia Floridsdorf A",
       "Gastmannschaft": "Wienerberg 1921 A",
       "Typ": "Männer",
@@ -257360,6 +257490,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.250543,
       "Longitude": 16.418322
+    },
+    {
+      "Spieldatum": "2027-04-04T22:22:00",
+      "Heimmannschaft": "ASV 13 A",
+      "Gastmannschaft": "FavAC I",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 D",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
     },
     {
       "Spieldatum": "2027-04-04T22:22:00",
@@ -260987,19 +261130,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.28306,
       "Longitude": 16.409595
-    },
-    {
-      "Spieldatum": "2027-04-04T23:59:00",
-      "Heimmannschaft": "Austria XVII",
-      "Gastmannschaft": "Football ProSchool Vienna",
-      "Typ": "Männer",
-      "Liga": "1.Klasse B",
-      "Spielort": "Polizei Sportanlage",
-      "Spielort Straße": "Dampfschiffhaufen",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.221112,
-      "Longitude": 16.430898
     },
     {
       "Spieldatum": "2027-04-04T23:59:00",
@@ -269478,6 +269608,19 @@
       "Longitude": 16.309532
     },
     {
+      "Spieldatum": "2027-04-18T13:30:00",
+      "Heimmannschaft": "Austria XVII",
+      "Gastmannschaft": "Bozok Wien",
+      "Typ": "Männer",
+      "Liga": "1.Klasse B Reserve",
+      "Spielort": "Polizei Sportanlage",
+      "Spielort Straße": "Dampfschiffhaufen",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.221112,
+      "Longitude": 16.430898
+    },
+    {
       "Spieldatum": "2027-04-18T13:45:00",
       "Heimmannschaft": "DSV Fortuna 05 A",
       "Gastmannschaft": "1980 Wien",
@@ -269528,6 +269671,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-04-18T15:30:00",
+      "Heimmannschaft": "Austria XVII",
+      "Gastmannschaft": "Bozok Wien",
+      "Typ": "Männer",
+      "Liga": "1.Klasse B",
+      "Spielort": "Polizei Sportanlage",
+      "Spielort Straße": "Dampfschiffhaufen",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.221112,
+      "Longitude": 16.430898
     },
     {
       "Spieldatum": "2027-04-18T15:45:00",
@@ -269632,19 +269788,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165064,
       "Longitude": 16.425843
-    },
-    {
-      "Spieldatum": "2027-04-18T21:59:00",
-      "Heimmannschaft": "Austria XVII",
-      "Gastmannschaft": "Bozok Wien",
-      "Typ": "Männer",
-      "Liga": "1.Klasse B Reserve",
-      "Spielort": "Polizei Sportanlage",
-      "Spielort Straße": "Dampfschiffhaufen",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.221112,
-      "Longitude": 16.430898
     },
     {
       "Spieldatum": "2027-04-18T21:59:00",
@@ -270792,6 +270935,19 @@
     },
     {
       "Spieldatum": "2027-04-18T22:22:00",
+      "Heimmannschaft": "ASV 13 B",
+      "Gastmannschaft": "Wienerberg 1921 A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 C",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
+    },
+    {
+      "Spieldatum": "2027-04-18T22:22:00",
       "Heimmannschaft": "Columbia Floridsdorf A",
       "Gastmannschaft": "SR Donaufeld A",
       "Typ": "Männer",
@@ -270828,6 +270984,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.241394,
       "Longitude": 16.473635
+    },
+    {
+      "Spieldatum": "2027-04-18T22:22:00",
+      "Heimmannschaft": "ASV 13 A",
+      "Gastmannschaft": "Wienerberg 1921 B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 D",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
     },
     {
       "Spieldatum": "2027-04-18T22:22:00",
@@ -274367,19 +274536,6 @@
     },
     {
       "Spieldatum": "2027-04-18T23:59:00",
-      "Heimmannschaft": "Austria XVII",
-      "Gastmannschaft": "Bozok Wien",
-      "Typ": "Männer",
-      "Liga": "1.Klasse B",
-      "Spielort": "Polizei Sportanlage",
-      "Spielort Straße": "Dampfschiffhaufen",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.221112,
-      "Longitude": 16.430898
-    },
-    {
-      "Spieldatum": "2027-04-18T23:59:00",
       "Heimmannschaft": "FC Brigittenau",
       "Gastmannschaft": "Football ProSchool Vienna",
       "Typ": "Männer",
@@ -275784,6 +275940,19 @@
     },
     {
       "Spieldatum": "2027-04-24T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921 A",
+      "Gastmannschaft": "FavAC",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U9 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-04-24T09:00:00",
       "Heimmannschaft": "Wienerberg 1921 B",
       "Gastmannschaft": "FavAC B",
       "Typ": "Männer",
@@ -276382,6 +276551,19 @@
     },
     {
       "Spieldatum": "2027-04-25T13:30:00",
+      "Heimmannschaft": "Austria XVII",
+      "Gastmannschaft": "Teco7 FC",
+      "Typ": "Männer",
+      "Liga": "1.Klasse B Reserve",
+      "Spielort": "Polizei Sportanlage",
+      "Spielort Straße": "Dampfschiffhaufen",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.221112,
+      "Longitude": 16.430898
+    },
+    {
+      "Spieldatum": "2027-04-25T13:30:00",
       "Heimmannschaft": "FAC Wien",
       "Gastmannschaft": "Post SV A",
       "Typ": "Männer",
@@ -276418,6 +276600,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.157919,
       "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-04-25T15:30:00",
+      "Heimmannschaft": "Austria XVII",
+      "Gastmannschaft": "Teco7 FC",
+      "Typ": "Männer",
+      "Liga": "1.Klasse B",
+      "Spielort": "Polizei Sportanlage",
+      "Spielort Straße": "Dampfschiffhaufen",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.221112,
+      "Longitude": 16.430898
     },
     {
       "Spieldatum": "2027-04-25T15:30:00",
@@ -276548,19 +276743,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.183499,
       "Longitude": 16.398671
-    },
-    {
-      "Spieldatum": "2027-04-25T21:59:00",
-      "Heimmannschaft": "Austria XVII",
-      "Gastmannschaft": "Teco7 FC",
-      "Typ": "Männer",
-      "Liga": "1.Klasse B Reserve",
-      "Spielort": "Polizei Sportanlage",
-      "Spielort Straße": "Dampfschiffhaufen",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.221112,
-      "Longitude": 16.430898
     },
     {
       "Spieldatum": "2027-04-25T21:59:00",
@@ -277695,6 +277877,19 @@
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
+      "Heimmannschaft": "ASK Erlaa Torpedo 03 A",
+      "Gastmannschaft": "ASV 13 B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 C",
+      "Spielort": "ASK Erlaa",
+      "Spielort Straße": "Meischlgasse 26",
+      "Spielort PLZ": 1230,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.141549296954906,
+      "Longitude": 16.3216495513916
+    },
+    {
+      "Spieldatum": "2027-04-25T22:22:00",
       "Heimmannschaft": "Columbia Floridsdorf A",
       "Gastmannschaft": "Essling C",
       "Typ": "Männer",
@@ -277718,6 +277913,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.250543,
       "Longitude": 16.418322
+    },
+    {
+      "Spieldatum": "2027-04-25T22:22:00",
+      "Heimmannschaft": "ASK Erlaa Torpedo 03 B",
+      "Gastmannschaft": "ASV 13 A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 D",
+      "Spielort": "ASK Erlaa",
+      "Spielort Straße": "Meischlgasse 26",
+      "Spielort PLZ": 1230,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.141549296954906,
+      "Longitude": 16.3216495513916
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
@@ -278329,19 +278537,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.239916,
       "Longitude": 16.377702
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921 A",
-      "Gastmannschaft": "FavAC",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U9 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
@@ -281358,19 +281553,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.183499,
       "Longitude": 16.398671
-    },
-    {
-      "Spieldatum": "2027-04-25T23:59:00",
-      "Heimmannschaft": "Austria XVII",
-      "Gastmannschaft": "Teco7 FC",
-      "Typ": "Männer",
-      "Liga": "1.Klasse B",
-      "Spielort": "Polizei Sportanlage",
-      "Spielort Straße": "Dampfschiffhaufen",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.221112,
-      "Longitude": 16.430898
     },
     {
       "Spieldatum": "2027-04-25T23:59:00",
@@ -284442,6 +284624,19 @@
     },
     {
       "Spieldatum": "2027-05-02T22:22:00",
+      "Heimmannschaft": "ASV 13 B",
+      "Gastmannschaft": "SR Donaufeld A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 C",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
+    },
+    {
+      "Spieldatum": "2027-05-02T22:22:00",
       "Heimmannschaft": "Essling C",
       "Gastmannschaft": "Kapellerfeld",
       "Typ": "Männer",
@@ -284478,6 +284673,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.241394,
       "Longitude": 16.473635
+    },
+    {
+      "Spieldatum": "2027-05-02T22:22:00",
+      "Heimmannschaft": "ASV 13 A",
+      "Gastmannschaft": "SR Donaufeld B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 D",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
     },
     {
       "Spieldatum": "2027-05-02T22:22:00",
@@ -289382,6 +289590,32 @@
     },
     {
       "Spieldatum": "2027-05-09T13:30:00",
+      "Heimmannschaft": "Austria XVII",
+      "Gastmannschaft": "FC Brigittenau",
+      "Typ": "Männer",
+      "Liga": "1.Klasse B",
+      "Spielort": "Polizei Sportanlage",
+      "Spielort Straße": "Dampfschiffhaufen",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.221112,
+      "Longitude": 16.430898
+    },
+    {
+      "Spieldatum": "2027-05-09T13:30:00",
+      "Heimmannschaft": "Austria XVII",
+      "Gastmannschaft": "FC Brigittenau",
+      "Typ": "Männer",
+      "Liga": "1.Klasse B Reserve",
+      "Spielort": "Polizei Sportanlage",
+      "Spielort Straße": "Dampfschiffhaufen",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.221112,
+      "Longitude": 16.430898
+    },
+    {
+      "Spieldatum": "2027-05-09T13:30:00",
       "Heimmannschaft": "FAC Wien C",
       "Gastmannschaft": "Slovan HAC B",
       "Typ": "Männer",
@@ -289522,19 +289756,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.183499,
       "Longitude": 16.398671
-    },
-    {
-      "Spieldatum": "2027-05-09T21:59:00",
-      "Heimmannschaft": "Austria XVII",
-      "Gastmannschaft": "FC Brigittenau",
-      "Typ": "Männer",
-      "Liga": "1.Klasse B Reserve",
-      "Spielort": "Polizei Sportanlage",
-      "Spielort Straße": "Dampfschiffhaufen",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.221112,
-      "Longitude": 16.430898
     },
     {
       "Spieldatum": "2027-05-09T21:59:00",
@@ -290796,6 +291017,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.141549296954906,
       "Longitude": 16.3216495513916
+    },
+    {
+      "Spieldatum": "2027-05-09T22:22:00",
+      "Heimmannschaft": "Columbia Floridsdorf A",
+      "Gastmannschaft": "ASV 13 B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 C",
+      "Spielort": "Columbia",
+      "Spielort Straße": "Überfuhrstraße 2b",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.269294,
+      "Longitude": 16.38053
     },
     {
       "Spieldatum": "2027-05-09T22:22:00",
@@ -294660,19 +294894,6 @@
     },
     {
       "Spieldatum": "2027-05-09T23:59:00",
-      "Heimmannschaft": "Austria XVII",
-      "Gastmannschaft": "FC Brigittenau",
-      "Typ": "Männer",
-      "Liga": "1.Klasse B",
-      "Spielort": "Polizei Sportanlage",
-      "Spielort Straße": "Dampfschiffhaufen",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.221112,
-      "Longitude": 16.430898
-    },
-    {
-      "Spieldatum": "2027-05-09T23:59:00",
       "Heimmannschaft": "Bozok Wien",
       "Gastmannschaft": "1210 Wien",
       "Typ": "Männer",
@@ -297052,6 +297273,19 @@
     },
     {
       "Spieldatum": "2027-05-23T09:00:00",
+      "Heimmannschaft": "Wienerberg 1921",
+      "Gastmannschaft": "Essling A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U13 A",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-05-23T09:00:00",
       "Heimmannschaft": "TWL Elektra A",
       "Gastmannschaft": "First Vienna FC 1894 A",
       "Typ": "Männer",
@@ -297257,6 +297491,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165093,
       "Longitude": 16.365973
+    },
+    {
+      "Spieldatum": "2027-05-23T15:30:00",
+      "Heimmannschaft": "Austria XVII",
+      "Gastmannschaft": "1210 Wien",
+      "Typ": "Männer",
+      "Liga": "1.Klasse B",
+      "Spielort": "Polizei Sportanlage",
+      "Spielort Straße": "Dampfschiffhaufen",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.221112,
+      "Longitude": 16.430898
     },
     {
       "Spieldatum": "2027-05-23T15:30:00",
@@ -298027,19 +298274,6 @@
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "Wienerberg 1921",
-      "Gastmannschaft": "Essling A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U13 A",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
       "Heimmannschaft": "ASV 13 B",
       "Gastmannschaft": "FAC Wien B",
       "Typ": "Männer",
@@ -298417,6 +298651,19 @@
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
+      "Heimmannschaft": "ASV 13 B",
+      "Gastmannschaft": "Hirschstetten A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 C",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
+    },
+    {
+      "Spieldatum": "2027-05-23T22:22:00",
       "Heimmannschaft": "Essling C",
       "Gastmannschaft": "Wienerberg 1921 A",
       "Typ": "Männer",
@@ -298440,6 +298687,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.170987,
       "Longitude": 16.382252
+    },
+    {
+      "Spieldatum": "2027-05-23T22:22:00",
+      "Heimmannschaft": "ASV 13 A",
+      "Gastmannschaft": "Hirschstetten B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 D",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
@@ -301654,19 +301914,6 @@
     },
     {
       "Spieldatum": "2027-05-23T23:59:00",
-      "Heimmannschaft": "Austria XVII",
-      "Gastmannschaft": "1210 Wien",
-      "Typ": "Männer",
-      "Liga": "1.Klasse B",
-      "Spielort": "Polizei Sportanlage",
-      "Spielort Straße": "Dampfschiffhaufen",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.221112,
-      "Longitude": 16.430898
-    },
-    {
-      "Spieldatum": "2027-05-23T23:59:00",
       "Heimmannschaft": "FC Brigittenau",
       "Gastmannschaft": "Patron Wien",
       "Typ": "Männer",
@@ -303110,6 +303357,19 @@
     },
     {
       "Spieldatum": "2027-05-30T13:30:00",
+      "Heimmannschaft": "Austria XVII",
+      "Gastmannschaft": "WBC - IX",
+      "Typ": "Männer",
+      "Liga": "1.Klasse B Reserve",
+      "Spielort": "Polizei Sportanlage",
+      "Spielort Straße": "Dampfschiffhaufen",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.221112,
+      "Longitude": 16.430898
+    },
+    {
+      "Spieldatum": "2027-05-30T13:30:00",
       "Heimmannschaft": "FAC Wien C",
       "Gastmannschaft": "Dinamo Helfort B",
       "Typ": "Männer",
@@ -303120,6 +303380,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.269916,
       "Longitude": 16.3925
+    },
+    {
+      "Spieldatum": "2027-05-30T15:30:00",
+      "Heimmannschaft": "Austria XVII",
+      "Gastmannschaft": "WBC - IX",
+      "Typ": "Männer",
+      "Liga": "1.Klasse B",
+      "Spielort": "Polizei Sportanlage",
+      "Spielort Straße": "Dampfschiffhaufen",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.221112,
+      "Longitude": 16.430898
     },
     {
       "Spieldatum": "2027-05-30T15:30:00",
@@ -303198,19 +303471,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.1728,
       "Longitude": 16.407439
-    },
-    {
-      "Spieldatum": "2027-05-30T21:59:00",
-      "Heimmannschaft": "Austria XVII",
-      "Gastmannschaft": "WBC - IX",
-      "Typ": "Männer",
-      "Liga": "1.Klasse B Reserve",
-      "Spielort": "Polizei Sportanlage",
-      "Spielort Straße": "Dampfschiffhaufen",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.221112,
-      "Longitude": 16.430898
     },
     {
       "Spieldatum": "2027-05-30T21:59:00",
@@ -307865,19 +308125,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.183499,
       "Longitude": 16.398671
-    },
-    {
-      "Spieldatum": "2027-05-30T23:59:00",
-      "Heimmannschaft": "Austria XVII",
-      "Gastmannschaft": "WBC - IX",
-      "Typ": "Männer",
-      "Liga": "1.Klasse B",
-      "Spielort": "Polizei Sportanlage",
-      "Spielort Straße": "Dampfschiffhaufen",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.221112,
-      "Longitude": 16.430898
     },
     {
       "Spieldatum": "2027-05-30T23:59:00",
