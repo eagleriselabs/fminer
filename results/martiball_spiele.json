@@ -156575,7 +156575,7 @@
     {
       "Spieldatum": "2026-06-07T22:22:00",
       "Heimmannschaft": "Inzersdorf",
-      "Gastmannschaft": "ASV 13 B",
+      "Gastmannschaft": "FC Mauerwerk Immo",
       "Typ": "Männer",
       "Liga": "C-LIGA U12 C",
       "Spielort": "Gem.Wien Inzersdorf",
@@ -156588,7 +156588,7 @@
     {
       "Spieldatum": "2026-06-07T22:22:00",
       "Heimmannschaft": "Inzersdorf",
-      "Gastmannschaft": "FC Mauerwerk Immo",
+      "Gastmannschaft": "ASV 13 B",
       "Typ": "Männer",
       "Liga": "C-LIGA U12 C",
       "Spielort": "Gem.Wien Inzersdorf",
@@ -236198,19 +236198,6 @@
       "Longitude": 16.276404
     },
     {
-      "Spieldatum": "2026-12-12T10:00:00",
-      "Heimmannschaft": "Gersthofer SV",
-      "Gastmannschaft": "NAC",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U15",
-      "Spielort": "Post Sportanlage",
-      "Spielort Straße": "Roggendorfg. 2",
-      "Spielort PLZ": 1170,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.225324870552456,
-      "Longitude": 16.328420452719126
-    },
-    {
       "Spieldatum": "2026-12-12T11:00:00",
       "Heimmannschaft": "Polska",
       "Gastmannschaft": "Vienna 2016",
@@ -236235,19 +236222,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
-    },
-    {
-      "Spieldatum": "2026-12-12T12:00:00",
-      "Heimmannschaft": "Gersthofer SV",
-      "Gastmannschaft": "NAC",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U17",
-      "Spielort": "Post Sportanlage",
-      "Spielort Straße": "Roggendorfg. 2",
-      "Spielort PLZ": 1170,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.225324870552456,
-      "Longitude": 16.328420452719126
     },
     {
       "Spieldatum": "2026-12-12T12:00:00",
@@ -236287,19 +236261,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.28306,
       "Longitude": 16.409595
-    },
-    {
-      "Spieldatum": "2026-12-12T14:00:00",
-      "Heimmannschaft": "Gersthofer SV",
-      "Gastmannschaft": "Columbia Floridsdorf",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "Post Sportanlage",
-      "Spielort Straße": "Roggendorfg. 2",
-      "Spielort PLZ": 1170,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.225324870552456,
-      "Longitude": 16.328420452719126
     },
     {
       "Spieldatum": "2026-12-12T14:00:00",
@@ -236549,6 +236510,19 @@
       "Longitude": 16.395031
     },
     {
+      "Spieldatum": "2027-02-07T11:45:00",
+      "Heimmannschaft": "ASK Erlaa Torpedo 03",
+      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U17",
+      "Spielort": "ASK Erlaa",
+      "Spielort Straße": "Meischlgasse 26",
+      "Spielort PLZ": 1230,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.141549296954906,
+      "Longitude": 16.3216495513916
+    },
+    {
       "Spieldatum": "2027-02-07T13:00:00",
       "Heimmannschaft": "1980 Wien",
       "Gastmannschaft": "Slovan HAC",
@@ -236575,7 +236549,7 @@
       "Longitude": 16.335761
     },
     {
-      "Spieldatum": "2027-02-10T18:30:00",
+      "Spieldatum": "2027-02-10T18:00:00",
       "Heimmannschaft": "ASK Erlaa Torpedo 03 A",
       "Gastmannschaft": "Sportunion Mauer",
       "Typ": "Männer",
@@ -236733,6 +236707,19 @@
     {
       "Spieldatum": "2027-02-14T22:22:00",
       "Heimmannschaft": "SR Donaufeld",
+      "Gastmannschaft": "ASV 13",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U15",
+      "Spielort": "Donaufeld",
+      "Spielort Straße": "Nordmanngasse 24",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.250543,
+      "Longitude": 16.418322
+    },
+    {
+      "Spieldatum": "2027-02-14T22:22:00",
+      "Heimmannschaft": "SR Donaufeld",
       "Gastmannschaft": "1980 Wien",
       "Typ": "Männer",
       "Liga": "A-LIGA U15",
@@ -236746,20 +236733,7 @@
     {
       "Spieldatum": "2027-02-14T22:22:00",
       "Heimmannschaft": "SR Donaufeld",
-      "Gastmannschaft": "ASV 13",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U15",
-      "Spielort": "Donaufeld",
-      "Spielort Straße": "Nordmanngasse 24",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.250543,
-      "Longitude": 16.418322
-    },
-    {
-      "Spieldatum": "2027-02-14T22:22:00",
-      "Heimmannschaft": "SR Donaufeld",
-      "Gastmannschaft": "ASV 13",
+      "Gastmannschaft": "Gerasdorf Stammersdorf",
       "Typ": "Männer",
       "Liga": "A-LIGA U17",
       "Spielort": "Donaufeld",
@@ -236772,7 +236746,7 @@
     {
       "Spieldatum": "2027-02-14T22:22:00",
       "Heimmannschaft": "SR Donaufeld",
-      "Gastmannschaft": "Gerasdorf Stammersdorf",
+      "Gastmannschaft": "ASV 13",
       "Typ": "Männer",
       "Liga": "A-LIGA U17",
       "Spielort": "Donaufeld",
@@ -236820,19 +236794,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.204405,
       "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2027-02-14T22:22:00",
-      "Heimmannschaft": "ASK Erlaa Torpedo 03",
-      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "ASK Erlaa",
-      "Spielort Straße": "Meischlgasse 26",
-      "Spielort PLZ": 1230,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.141549296954906,
-      "Longitude": 16.3216495513916
     },
     {
       "Spieldatum": "2027-02-14T22:22:00",
@@ -238124,7 +238085,7 @@
     {
       "Spieldatum": "2027-02-28T22:22:00",
       "Heimmannschaft": "Hirschstetten",
-      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
+      "Gastmannschaft": "SC Großfeld",
       "Typ": "Männer",
       "Liga": "C-LIGA U13 A",
       "Spielort": "WFV-22 Hirschstetten",
@@ -238137,7 +238098,7 @@
     {
       "Spieldatum": "2027-02-28T22:22:00",
       "Heimmannschaft": "Hirschstetten",
-      "Gastmannschaft": "SC Großfeld",
+      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
       "Typ": "Männer",
       "Liga": "C-LIGA U13 A",
       "Spielort": "WFV-22 Hirschstetten",
@@ -238150,7 +238111,7 @@
     {
       "Spieldatum": "2027-02-28T22:22:00",
       "Heimmannschaft": "Mariahilf A",
-      "Gastmannschaft": "SC Großfeld",
+      "Gastmannschaft": "Wiener Viktoria",
       "Typ": "Männer",
       "Liga": "C-LIGA U13 A",
       "Spielort": "SGP Simmering",
@@ -238163,7 +238124,7 @@
     {
       "Spieldatum": "2027-02-28T22:22:00",
       "Heimmannschaft": "Mariahilf A",
-      "Gastmannschaft": "Wiener Viktoria",
+      "Gastmannschaft": "SC Großfeld",
       "Typ": "Männer",
       "Liga": "C-LIGA U13 A",
       "Spielort": "SGP Simmering",
@@ -239995,6 +239956,19 @@
     },
     {
       "Spieldatum": "2027-03-06T14:00:00",
+      "Heimmannschaft": "Ober St.Veit",
+      "Gastmannschaft": "FCK Wien",
+      "Typ": "Männer",
+      "Liga": "Oberliga A",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
+    },
+    {
+      "Spieldatum": "2027-03-06T14:00:00",
       "Heimmannschaft": "FavAC",
       "Gastmannschaft": "Scheiblingkirchen - Warth",
       "Typ": "Männer",
@@ -240057,6 +240031,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.139637,
       "Longitude": 16.38679
+    },
+    {
+      "Spieldatum": "2027-03-06T16:00:00",
+      "Heimmannschaft": "Ober St.Veit",
+      "Gastmannschaft": "FCK Wien",
+      "Typ": "Männer",
+      "Liga": "Oberliga A Reserve",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
     },
     {
       "Spieldatum": "2027-03-06T18:00:00",
@@ -240460,19 +240447,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.135722,
       "Longitude": 16.344692
-    },
-    {
-      "Spieldatum": "2027-03-07T21:59:00",
-      "Heimmannschaft": "Ober St.Veit",
-      "Gastmannschaft": "FCK Wien",
-      "Typ": "Männer",
-      "Liga": "Oberliga A Reserve",
-      "Spielort": "ASVÖ 13",
-      "Spielort Straße": "Linienamtsg. 7",
-      "Spielort PLZ": 1130,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.163089,
-      "Longitude": 16.276184
     },
     {
       "Spieldatum": "2027-03-07T21:59:00",
@@ -241893,19 +241867,6 @@
     },
     {
       "Spieldatum": "2027-03-07T23:59:00",
-      "Heimmannschaft": "Ober St.Veit",
-      "Gastmannschaft": "FCK Wien",
-      "Typ": "Männer",
-      "Liga": "Oberliga A",
-      "Spielort": "ASVÖ 13",
-      "Spielort Straße": "Linienamtsg. 7",
-      "Spielort PLZ": 1130,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.163089,
-      "Longitude": 16.276184
-    },
-    {
-      "Spieldatum": "2027-03-07T23:59:00",
       "Heimmannschaft": "Rennweger SV",
       "Gastmannschaft": "Gradisce",
       "Typ": "Männer",
@@ -242841,6 +242802,45 @@
       "Longitude": 16.265628
     },
     {
+      "Spieldatum": "2027-03-12T18:00:00",
+      "Heimmannschaft": "KSC / FCB Donaustadt",
+      "Gastmannschaft": "NAC",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 E",
+      "Spielort": "Donaustadt - Gemeinde Wien 22",
+      "Spielort Straße": "Am Langen Felde 60",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.250398,
+      "Longitude": 16.449018
+    },
+    {
+      "Spieldatum": "2027-03-12T18:00:00",
+      "Heimmannschaft": "KSC / FCB Donaustadt",
+      "Gastmannschaft": "Kapellerfeld C",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U9 A",
+      "Spielort": "Donaustadt - Gemeinde Wien 22",
+      "Spielort Straße": "Am Langen Felde 60",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.250398,
+      "Longitude": 16.449018
+    },
+    {
+      "Spieldatum": "2027-03-13T09:00:00",
+      "Heimmannschaft": "KSC / FCB Donaustadt",
+      "Gastmannschaft": "1980 Wien",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U14",
+      "Spielort": "Donaustadt - Gemeinde Wien 22",
+      "Spielort Straße": "Am Langen Felde 60",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.250398,
+      "Longitude": 16.449018
+    },
+    {
       "Spieldatum": "2027-03-13T09:00:00",
       "Heimmannschaft": "FAC Wien A",
       "Gastmannschaft": "FK Austria Wien",
@@ -242893,6 +242893,19 @@
       "Longitude": 16.3925
     },
     {
+      "Spieldatum": "2027-03-13T11:00:00",
+      "Heimmannschaft": "KSC / FCB Donaustadt",
+      "Gastmannschaft": "1210 Wien",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U15",
+      "Spielort": "Donaustadt - Gemeinde Wien 22",
+      "Spielort Straße": "Am Langen Felde 60",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.250398,
+      "Longitude": 16.449018
+    },
+    {
       "Spieldatum": "2027-03-13T11:30:00",
       "Heimmannschaft": "Wienerberg 1921 B",
       "Gastmannschaft": "Maccabi Wien",
@@ -242930,6 +242943,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-03-13T13:00:00",
+      "Heimmannschaft": "KSC / FCB Donaustadt",
+      "Gastmannschaft": "1980 Wien",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U13",
+      "Spielort": "Donaustadt - Gemeinde Wien 22",
+      "Spielort Straße": "Am Langen Felde 60",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.250398,
+      "Longitude": 16.449018
     },
     {
       "Spieldatum": "2027-03-13T13:15:00",
@@ -243101,6 +243127,32 @@
       "Longitude": 16.3925
     },
     {
+      "Spieldatum": "2027-03-14T09:00:00",
+      "Heimmannschaft": "KSC / FCB Donaustadt A",
+      "Gastmannschaft": "A XIII Auhof Center A",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U10 B",
+      "Spielort": "Donaustadt - Gemeinde Wien 22",
+      "Spielort Straße": "Am Langen Felde 60",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.250398,
+      "Longitude": 16.449018
+    },
+    {
+      "Spieldatum": "2027-03-14T09:00:00",
+      "Heimmannschaft": "KSC / FCB Donaustadt B",
+      "Gastmannschaft": "A XIII Auhof Center B",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U10 C",
+      "Spielort": "Donaustadt - Gemeinde Wien 22",
+      "Spielort Straße": "Am Langen Felde 60",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.250398,
+      "Longitude": 16.449018
+    },
+    {
       "Spieldatum": "2027-03-14T10:00:00",
       "Heimmannschaft": "FAC Wien B",
       "Gastmannschaft": "TWL Elektra B",
@@ -243166,6 +243218,32 @@
       "Longitude": 16.309532
     },
     {
+      "Spieldatum": "2027-03-14T12:45:00",
+      "Heimmannschaft": "KSC / FCB Donaustadt",
+      "Gastmannschaft": "1980 Wien A",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U11 A",
+      "Spielort": "Donaustadt - Gemeinde Wien 22",
+      "Spielort Straße": "Am Langen Felde 60",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.250398,
+      "Longitude": 16.449018
+    },
+    {
+      "Spieldatum": "2027-03-14T12:45:00",
+      "Heimmannschaft": "KSC / FCB Donaustadt",
+      "Gastmannschaft": "1980 Wien",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U12",
+      "Spielort": "Donaustadt - Gemeinde Wien 22",
+      "Spielort Straße": "Am Langen Felde 60",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.250398,
+      "Longitude": 16.449018
+    },
+    {
       "Spieldatum": "2027-03-14T13:30:00",
       "Heimmannschaft": "Austria XVII",
       "Gastmannschaft": "Wollers Komet",
@@ -243216,6 +243294,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-03-14T14:30:00",
+      "Heimmannschaft": "KSC / FCB Donaustadt",
+      "Gastmannschaft": "SU Schönbrunn",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U17",
+      "Spielort": "Donaustadt - Gemeinde Wien 22",
+      "Spielort Straße": "Am Langen Felde 60",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.250398,
+      "Longitude": 16.449018
     },
     {
       "Spieldatum": "2027-03-14T15:30:00",
@@ -244467,19 +244558,6 @@
     },
     {
       "Spieldatum": "2027-03-14T22:22:00",
-      "Heimmannschaft": "KSC / FCB Donaustadt",
-      "Gastmannschaft": "SU Schönbrunn",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U17",
-      "Spielort": "Donaustadt - Gemeinde Wien 22",
-      "Spielort Straße": "Am Langen Felde 60",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.250398,
-      "Longitude": 16.449018
-    },
-    {
-      "Spieldatum": "2027-03-14T22:22:00",
       "Heimmannschaft": "SR Donaufeld",
       "Gastmannschaft": "DSG SUSA Vienna",
       "Typ": "Männer",
@@ -245130,19 +245208,6 @@
     },
     {
       "Spieldatum": "2027-03-14T22:22:00",
-      "Heimmannschaft": "KSC / FCB Donaustadt",
-      "Gastmannschaft": "NAC",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 E",
-      "Spielort": "Donaustadt - Gemeinde Wien 22",
-      "Spielort Straße": "Am Langen Felde 60",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.250398,
-      "Longitude": 16.449018
-    },
-    {
-      "Spieldatum": "2027-03-14T22:22:00",
       "Heimmannschaft": "Mariahilf A",
       "Gastmannschaft": "Ankerbrot A",
       "Typ": "Männer",
@@ -245546,19 +245611,6 @@
     },
     {
       "Spieldatum": "2027-03-14T22:22:00",
-      "Heimmannschaft": "KSC / FCB Donaustadt A",
-      "Gastmannschaft": "A XIII Auhof Center A",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U10 B",
-      "Spielort": "Donaustadt - Gemeinde Wien 22",
-      "Spielort Straße": "Am Langen Felde 60",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.250398,
-      "Longitude": 16.449018
-    },
-    {
-      "Spieldatum": "2027-03-14T22:22:00",
       "Heimmannschaft": "Mariahilf A",
       "Gastmannschaft": "DSV Fortuna 05 A",
       "Typ": "Männer",
@@ -245621,19 +245673,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.241394,
       "Longitude": 16.473635
-    },
-    {
-      "Spieldatum": "2027-03-14T22:22:00",
-      "Heimmannschaft": "KSC / FCB Donaustadt B",
-      "Gastmannschaft": "A XIII Auhof Center B",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U10 C",
-      "Spielort": "Donaustadt - Gemeinde Wien 22",
-      "Spielort Straße": "Am Langen Felde 60",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.250398,
-      "Longitude": 16.449018
     },
     {
       "Spieldatum": "2027-03-14T22:22:00",
@@ -245715,19 +245754,6 @@
     },
     {
       "Spieldatum": "2027-03-14T22:22:00",
-      "Heimmannschaft": "KSC / FCB Donaustadt",
-      "Gastmannschaft": "1980 Wien A",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U11 A",
-      "Spielort": "Donaustadt - Gemeinde Wien 22",
-      "Spielort Straße": "Am Langen Felde 60",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.250398,
-      "Longitude": 16.449018
-    },
-    {
-      "Spieldatum": "2027-03-14T22:22:00",
       "Heimmannschaft": "A XIII Auhof Center A",
       "Gastmannschaft": "DSV Fortuna 05 A",
       "Typ": "Männer",
@@ -245767,19 +245793,6 @@
     },
     {
       "Spieldatum": "2027-03-14T22:22:00",
-      "Heimmannschaft": "KSC / FCB Donaustadt",
-      "Gastmannschaft": "1980 Wien",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U12",
-      "Spielort": "Donaustadt - Gemeinde Wien 22",
-      "Spielort Straße": "Am Langen Felde 60",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.250398,
-      "Longitude": 16.449018
-    },
-    {
-      "Spieldatum": "2027-03-14T22:22:00",
       "Heimmannschaft": "A XIII Auhof Center",
       "Gastmannschaft": "DSV Fortuna 05 A",
       "Typ": "Männer",
@@ -245819,19 +245832,6 @@
     },
     {
       "Spieldatum": "2027-03-14T22:22:00",
-      "Heimmannschaft": "KSC / FCB Donaustadt",
-      "Gastmannschaft": "1980 Wien",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U13",
-      "Spielort": "Donaustadt - Gemeinde Wien 22",
-      "Spielort Straße": "Am Langen Felde 60",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.250398,
-      "Longitude": 16.449018
-    },
-    {
-      "Spieldatum": "2027-03-14T22:22:00",
       "Heimmannschaft": "A XIII Auhof Center",
       "Gastmannschaft": "DSV Fortuna 05 A",
       "Typ": "Männer",
@@ -245868,32 +245868,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.230013,
       "Longitude": 16.421625
-    },
-    {
-      "Spieldatum": "2027-03-14T22:22:00",
-      "Heimmannschaft": "KSC / FCB Donaustadt",
-      "Gastmannschaft": "1980 Wien",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U14",
-      "Spielort": "Donaustadt - Gemeinde Wien 22",
-      "Spielort Straße": "Am Langen Felde 60",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.250398,
-      "Longitude": 16.449018
-    },
-    {
-      "Spieldatum": "2027-03-14T22:22:00",
-      "Heimmannschaft": "KSC / FCB Donaustadt",
-      "Gastmannschaft": "1210 Wien",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U15",
-      "Spielort": "Donaustadt - Gemeinde Wien 22",
-      "Spielort Straße": "Am Langen Felde 60",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.250398,
-      "Longitude": 16.449018
     },
     {
       "Spieldatum": "2027-03-14T22:22:00",
@@ -246180,19 +246154,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.22455828667249,
       "Longitude": 16.511904001235962
-    },
-    {
-      "Spieldatum": "2027-03-14T22:22:00",
-      "Heimmannschaft": "KSC / FCB Donaustadt",
-      "Gastmannschaft": "Kapellerfeld C",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U9 A",
-      "Spielort": "Donaustadt - Gemeinde Wien 22",
-      "Spielort Straße": "Am Langen Felde 60",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.250398,
-      "Longitude": 16.449018
     },
     {
       "Spieldatum": "2027-03-14T22:22:00",
@@ -250044,6 +250005,19 @@
     },
     {
       "Spieldatum": "2027-03-20T14:00:00",
+      "Heimmannschaft": "Ober St.Veit",
+      "Gastmannschaft": "Liesing ASK",
+      "Typ": "Männer",
+      "Liga": "Oberliga A",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
+    },
+    {
+      "Spieldatum": "2027-03-20T14:00:00",
       "Heimmannschaft": "Red Star Penzing",
       "Gastmannschaft": "1.Simmeringer SC",
       "Typ": "Männer",
@@ -250132,6 +250106,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.157919,
       "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-03-20T16:00:00",
+      "Heimmannschaft": "Ober St.Veit",
+      "Gastmannschaft": "Liesing ASK",
+      "Typ": "Männer",
+      "Liga": "Oberliga A Reserve",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
     },
     {
       "Spieldatum": "2027-03-20T16:00:00",
@@ -250769,19 +250756,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.136474,
       "Longitude": 16.22808
-    },
-    {
-      "Spieldatum": "2027-03-21T21:59:00",
-      "Heimmannschaft": "Ober St.Veit",
-      "Gastmannschaft": "Liesing ASK",
-      "Typ": "Männer",
-      "Liga": "Oberliga A Reserve",
-      "Spielort": "ASVÖ 13",
-      "Spielort Straße": "Linienamtsg. 7",
-      "Spielort PLZ": 1130,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.163089,
-      "Longitude": 16.276184
     },
     {
       "Spieldatum": "2027-03-21T21:59:00",
@@ -255319,19 +255293,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.136474,
       "Longitude": 16.22808
-    },
-    {
-      "Spieldatum": "2027-03-21T23:59:00",
-      "Heimmannschaft": "Ober St.Veit",
-      "Gastmannschaft": "Liesing ASK",
-      "Typ": "Männer",
-      "Liga": "Oberliga A",
-      "Spielort": "ASVÖ 13",
-      "Spielort Straße": "Linienamtsg. 7",
-      "Spielort PLZ": 1130,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.163089,
-      "Longitude": 16.276184
     },
     {
       "Spieldatum": "2027-03-21T23:59:00",
@@ -262849,6 +262810,19 @@
     },
     {
       "Spieldatum": "2027-04-10T14:00:00",
+      "Heimmannschaft": "Ober St.Veit",
+      "Gastmannschaft": "Wiener Sport - Club 1b",
+      "Typ": "Männer",
+      "Liga": "Oberliga A",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
+    },
+    {
+      "Spieldatum": "2027-04-10T14:00:00",
       "Heimmannschaft": "Sportunion Mauer",
       "Gastmannschaft": "First Vienna FC 1894 Amat.",
       "Typ": "Männer",
@@ -268345,19 +268319,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.135722,
       "Longitude": 16.344692
-    },
-    {
-      "Spieldatum": "2027-04-11T23:59:00",
-      "Heimmannschaft": "Ober St.Veit",
-      "Gastmannschaft": "Wiener Sport - Club 1b",
-      "Typ": "Männer",
-      "Liga": "Oberliga A",
-      "Spielort": "ASVÖ 13",
-      "Spielort Straße": "Linienamtsg. 7",
-      "Spielort PLZ": 1130,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.163089,
-      "Longitude": 16.276184
     },
     {
       "Spieldatum": "2027-04-11T23:59:00",
@@ -276161,6 +276122,19 @@
     },
     {
       "Spieldatum": "2027-04-24T14:00:00",
+      "Heimmannschaft": "Ober St.Veit",
+      "Gastmannschaft": "Kalksburg - Rodaun",
+      "Typ": "Männer",
+      "Liga": "Oberliga A",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
+    },
+    {
+      "Spieldatum": "2027-04-24T14:00:00",
       "Heimmannschaft": "Sportunion Mauer",
       "Gastmannschaft": "1.Simmeringer SC",
       "Typ": "Männer",
@@ -276210,6 +276184,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.269916,
       "Longitude": 16.3925
+    },
+    {
+      "Spieldatum": "2027-04-24T16:00:00",
+      "Heimmannschaft": "Ober St.Veit",
+      "Gastmannschaft": "Kalksburg - Rodaun",
+      "Typ": "Männer",
+      "Liga": "Oberliga A Reserve",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
     },
     {
       "Spieldatum": "2027-04-24T17:00:00",
@@ -276847,19 +276834,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165064,
       "Longitude": 16.425843
-    },
-    {
-      "Spieldatum": "2027-04-25T21:59:00",
-      "Heimmannschaft": "Ober St.Veit",
-      "Gastmannschaft": "Kalksburg - Rodaun",
-      "Typ": "Männer",
-      "Liga": "Oberliga A Reserve",
-      "Spielort": "ASVÖ 13",
-      "Spielort Straße": "Linienamtsg. 7",
-      "Spielort PLZ": 1130,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.163089,
-      "Longitude": 16.276184
     },
     {
       "Spieldatum": "2027-04-25T21:59:00",
@@ -281878,19 +281852,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.135722,
       "Longitude": 16.344692
-    },
-    {
-      "Spieldatum": "2027-04-25T23:59:00",
-      "Heimmannschaft": "Ober St.Veit",
-      "Gastmannschaft": "Kalksburg - Rodaun",
-      "Typ": "Männer",
-      "Liga": "Oberliga A",
-      "Spielort": "ASVÖ 13",
-      "Spielort Straße": "Linienamtsg. 7",
-      "Spielort PLZ": 1130,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.163089,
-      "Longitude": 16.276184
     },
     {
       "Spieldatum": "2027-04-25T23:59:00",
@@ -289408,6 +289369,19 @@
     },
     {
       "Spieldatum": "2027-05-08T14:00:00",
+      "Heimmannschaft": "Ober St.Veit",
+      "Gastmannschaft": "Inzersdorf",
+      "Typ": "Männer",
+      "Liga": "Oberliga A",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
+    },
+    {
+      "Spieldatum": "2027-05-08T14:00:00",
       "Heimmannschaft": "Red Star Penzing A",
       "Gastmannschaft": "TWL Elektra A",
       "Typ": "Männer",
@@ -289457,6 +289431,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.269916,
       "Longitude": 16.3925
+    },
+    {
+      "Spieldatum": "2027-05-08T16:00:00",
+      "Heimmannschaft": "Ober St.Veit",
+      "Gastmannschaft": "Inzersdorf",
+      "Typ": "Männer",
+      "Liga": "Oberliga A Reserve",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
     },
     {
       "Spieldatum": "2027-05-08T16:00:00",
@@ -289860,19 +289847,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.133841,
       "Longitude": 16.291942
-    },
-    {
-      "Spieldatum": "2027-05-09T21:59:00",
-      "Heimmannschaft": "Ober St.Veit",
-      "Gastmannschaft": "Inzersdorf",
-      "Typ": "Männer",
-      "Liga": "Oberliga A Reserve",
-      "Spielort": "ASVÖ 13",
-      "Spielort Straße": "Linienamtsg. 7",
-      "Spielort PLZ": 1130,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.163089,
-      "Longitude": 16.276184
     },
     {
       "Spieldatum": "2027-05-09T21:59:00",
@@ -295216,19 +295190,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.133841,
       "Longitude": 16.291942
-    },
-    {
-      "Spieldatum": "2027-05-09T23:59:00",
-      "Heimmannschaft": "Ober St.Veit",
-      "Gastmannschaft": "Inzersdorf",
-      "Typ": "Männer",
-      "Liga": "Oberliga A",
-      "Spielort": "ASVÖ 13",
-      "Spielort Straße": "Linienamtsg. 7",
-      "Spielort PLZ": 1130,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.163089,
-      "Longitude": 16.276184
     },
     {
       "Spieldatum": "2027-05-09T23:59:00",
@@ -309453,6 +309414,19 @@
       "Longitude": 16.335761
     },
     {
+      "Spieldatum": "2027-06-05T14:00:00",
+      "Heimmannschaft": "Ober St.Veit",
+      "Gastmannschaft": "Gradisce",
+      "Typ": "Männer",
+      "Liga": "Oberliga A",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
+    },
+    {
       "Spieldatum": "2027-06-05T14:15:00",
       "Heimmannschaft": "Wienerberg 1921 B",
       "Gastmannschaft": "SR Donaufeld B",
@@ -309516,6 +309490,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.263364,
       "Longitude": 16.423125
+    },
+    {
+      "Spieldatum": "2027-06-05T16:00:00",
+      "Heimmannschaft": "Ober St.Veit",
+      "Gastmannschaft": "Gradisce",
+      "Typ": "Männer",
+      "Liga": "Oberliga A Reserve",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
     },
     {
       "Spieldatum": "2027-06-05T16:15:00",
@@ -310101,19 +310088,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.136474,
       "Longitude": 16.22808
-    },
-    {
-      "Spieldatum": "2027-06-06T21:59:00",
-      "Heimmannschaft": "Ober St.Veit",
-      "Gastmannschaft": "Gradisce",
-      "Typ": "Männer",
-      "Liga": "Oberliga A Reserve",
-      "Spielort": "ASVÖ 13",
-      "Spielort Straße": "Linienamtsg. 7",
-      "Spielort PLZ": 1130,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.163089,
-      "Longitude": 16.276184
     },
     {
       "Spieldatum": "2027-06-06T21:59:00",
@@ -314157,19 +314131,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.136474,
       "Longitude": 16.22808
-    },
-    {
-      "Spieldatum": "2027-06-06T23:59:00",
-      "Heimmannschaft": "Ober St.Veit",
-      "Gastmannschaft": "Gradisce",
-      "Typ": "Männer",
-      "Liga": "Oberliga A",
-      "Spielort": "ASVÖ 13",
-      "Spielort Straße": "Linienamtsg. 7",
-      "Spielort PLZ": 1130,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.163089,
-      "Longitude": 16.276184
     },
     {
       "Spieldatum": "2027-06-06T23:59:00",
