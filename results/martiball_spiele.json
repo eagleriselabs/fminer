@@ -160058,19 +160058,6 @@
     },
     {
       "Spieldatum": "2026-09-05T09:00:00",
-      "Heimmannschaft": "Ostbahn XI",
-      "Gastmannschaft": "KSC / FCB Donaustadt",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U7 E",
-      "Spielort": "Ostbahn 11",
-      "Spielort Straße": "Hasenleitengasse 49",
-      "Spielort PLZ": 1110,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.164581,
-      "Longitude": 16.419164
-    },
-    {
-      "Spieldatum": "2026-09-05T09:00:00",
       "Heimmannschaft": "Red Star Penzing A",
       "Gastmannschaft": "FAC Wien A",
       "Typ": "Männer",
@@ -172655,19 +172642,6 @@
     },
     {
       "Spieldatum": "2026-09-18T18:00:00",
-      "Heimmannschaft": "KSC / FCB Donaustadt",
-      "Gastmannschaft": "Elite",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U7 E",
-      "Spielort": "Donaustadt - Gemeinde Wien 22",
-      "Spielort Straße": "Am Langen Felde 60",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.250398,
-      "Longitude": 16.449018
-    },
-    {
-      "Spieldatum": "2026-09-18T18:00:00",
       "Heimmannschaft": "Hirschstetten C",
       "Gastmannschaft": "ASK Erlaa Torpedo 03",
       "Typ": "Männer",
@@ -182613,19 +182587,6 @@
     },
     {
       "Spieldatum": "2026-09-27T09:00:00",
-      "Heimmannschaft": "Aspern",
-      "Gastmannschaft": "KSC / FCB Donaustadt",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U7 E",
-      "Spielort": "Aspern",
-      "Spielort Straße": "Biberhaufenweg 18",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.214871,
-      "Longitude": 16.48207
-    },
-    {
-      "Spieldatum": "2026-09-27T09:00:00",
       "Heimmannschaft": "Dinamo Helfort",
       "Gastmannschaft": "1980 Wien",
       "Typ": "Männer",
@@ -185691,19 +185652,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.164581,
       "Longitude": 16.419164
-    },
-    {
-      "Spieldatum": "2026-10-02T18:00:00",
-      "Heimmannschaft": "KSC / FCB Donaustadt",
-      "Gastmannschaft": "Hellas Kagran",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U7 E",
-      "Spielort": "Donaustadt - Gemeinde Wien 22",
-      "Spielort Straße": "Am Langen Felde 60",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.250398,
-      "Longitude": 16.449018
     },
     {
       "Spieldatum": "2026-10-02T18:00:00",
@@ -196676,19 +196624,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.254256,
       "Longitude": 16.360667
-    },
-    {
-      "Spieldatum": "2026-10-11T11:00:00",
-      "Heimmannschaft": "Altera Porta G",
-      "Gastmannschaft": "KSC / FCB Donaustadt",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U7 E",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2026-10-11T11:00:00",
@@ -209156,19 +209091,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165093,
       "Longitude": 16.365973
-    },
-    {
-      "Spieldatum": "2026-10-25T09:00:00",
-      "Heimmannschaft": "Football ProSchool Vienna",
-      "Gastmannschaft": "KSC / FCB Donaustadt",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U7 E",
-      "Spielort": "Donau",
-      "Spielort Straße": "Weissauweg 1",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.230013,
-      "Longitude": 16.421625
     },
     {
       "Spieldatum": "2026-10-25T09:00:00",
@@ -236445,7 +236367,7 @@
       "Longitude": 16.3396
     },
     {
-      "Spieldatum": "2027-01-23T00:00:00",
+      "Spieldatum": "2027-01-22T19:30:00",
       "Heimmannschaft": "FK Austria Wien",
       "Gastmannschaft": "Grazer AK 1902",
       "Typ": "Männer",
@@ -236471,7 +236393,20 @@
       "Longitude": 16.519334
     },
     {
-      "Spieldatum": "2027-01-30T00:00:00",
+      "Spieldatum": "2027-01-30T10:00:00",
+      "Heimmannschaft": "Slovan HAC",
+      "Gastmannschaft": "Wiener Viktoria",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U15",
+      "Spielort": "Slovan HAC",
+      "Spielort Straße": "Steinbruchstr. 5a",
+      "Spielort PLZ": 1140,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.204405,
+      "Longitude": 16.305012
+    },
+    {
+      "Spieldatum": "2027-01-31T17:00:00",
       "Heimmannschaft": "SK Rapid",
       "Gastmannschaft": "FK Austria Wien",
       "Typ": "Männer",
@@ -236484,7 +236419,7 @@
       "Longitude": 16.265628
     },
     {
-      "Spieldatum": "2027-02-06T00:00:00",
+      "Spieldatum": "2027-02-05T19:30:00",
       "Heimmannschaft": "FK Austria Wien",
       "Gastmannschaft": "SCR Altach",
       "Typ": "Männer",
@@ -236523,6 +236458,19 @@
       "Longitude": 16.3216495513916
     },
     {
+      "Spieldatum": "2027-02-07T12:00:00",
+      "Heimmannschaft": "Mariahilf A",
+      "Gastmannschaft": "Wiener Viktoria",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U14 A",
+      "Spielort": "SGP Simmering",
+      "Spielort Straße": "Leberstr. 84",
+      "Spielort PLZ": 1110,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.1728,
+      "Longitude": 16.407439
+    },
+    {
       "Spieldatum": "2027-02-07T13:00:00",
       "Heimmannschaft": "1980 Wien",
       "Gastmannschaft": "Slovan HAC",
@@ -236547,6 +236495,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240363,
       "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2027-02-08T20:00:00",
+      "Heimmannschaft": "Slovan HAC",
+      "Gastmannschaft": "Donau",
+      "Typ": "Männer",
+      "Liga": "WFV-LIGA U18",
+      "Spielort": "Slovan HAC",
+      "Spielort Straße": "Steinbruchstr. 5a",
+      "Spielort PLZ": 1140,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.204405,
+      "Longitude": 16.305012
     },
     {
       "Spieldatum": "2027-02-10T18:00:00",
@@ -236601,17 +236562,17 @@
       "Longitude": 16.38679
     },
     {
-      "Spieldatum": "2027-02-13T00:00:00",
-      "Heimmannschaft": "FK Austria Wien",
-      "Gastmannschaft": "TSV Egger Glas Hartberg",
+      "Spieldatum": "2027-02-12T20:00:00",
+      "Heimmannschaft": "Slovan HAC",
+      "Gastmannschaft": "Gerasdorf Stammersdorf",
       "Typ": "Männer",
-      "Liga": "ADMIRAL Bundesliga - Grunddurchgang",
-      "Spielort": "GENERALI-Arena",
-      "Spielort Straße": "Horrplatz 1",
-      "Spielort PLZ": 1100,
+      "Liga": "A-LIGA U17",
+      "Spielort": "Slovan HAC",
+      "Spielort Straße": "Steinbruchstr. 5a",
+      "Spielort PLZ": 1140,
       "Spielort Ort": "Wien",
-      "Latitude": 48.1611885,
-      "Longitude": 16.3883313
+      "Latitude": 48.204405,
+      "Longitude": 16.305012
     },
     {
       "Spieldatum": "2027-02-13T13:00:00",
@@ -236641,6 +236602,19 @@
     },
     {
       "Spieldatum": "2027-02-13T17:00:00",
+      "Heimmannschaft": "FK Austria Wien",
+      "Gastmannschaft": "TSV Egger Glas Hartberg",
+      "Typ": "Männer",
+      "Liga": "ADMIRAL Bundesliga - Grunddurchgang",
+      "Spielort": "GENERALI-Arena",
+      "Spielort Straße": "Horrplatz 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.1611885,
+      "Longitude": 16.3883313
+    },
+    {
+      "Spieldatum": "2027-02-13T17:00:00",
       "Heimmannschaft": "A11 - R.Oberlaa",
       "Gastmannschaft": "Dinamo Helfort A",
       "Typ": "Männer",
@@ -236651,6 +236625,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.139637,
       "Longitude": 16.38679
+    },
+    {
+      "Spieldatum": "2027-02-13T18:00:00",
+      "Heimmannschaft": "Slovan HAC",
+      "Gastmannschaft": "1210 Wien",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U15",
+      "Spielort": "Slovan HAC",
+      "Spielort Straße": "Steinbruchstr. 5a",
+      "Spielort PLZ": 1140,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.204405,
+      "Longitude": 16.305012
     },
     {
       "Spieldatum": "2027-02-14T11:45:00",
@@ -236707,19 +236694,6 @@
     {
       "Spieldatum": "2027-02-14T22:22:00",
       "Heimmannschaft": "SR Donaufeld",
-      "Gastmannschaft": "ASV 13",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U15",
-      "Spielort": "Donaufeld",
-      "Spielort Straße": "Nordmanngasse 24",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.250543,
-      "Longitude": 16.418322
-    },
-    {
-      "Spieldatum": "2027-02-14T22:22:00",
-      "Heimmannschaft": "SR Donaufeld",
       "Gastmannschaft": "1980 Wien",
       "Typ": "Männer",
       "Liga": "A-LIGA U15",
@@ -236733,9 +236707,9 @@
     {
       "Spieldatum": "2027-02-14T22:22:00",
       "Heimmannschaft": "SR Donaufeld",
-      "Gastmannschaft": "Gerasdorf Stammersdorf",
+      "Gastmannschaft": "ASV 13",
       "Typ": "Männer",
-      "Liga": "A-LIGA U17",
+      "Liga": "A-LIGA U15",
       "Spielort": "Donaufeld",
       "Spielort Straße": "Nordmanngasse 24",
       "Spielort PLZ": 1210,
@@ -236758,42 +236732,16 @@
     },
     {
       "Spieldatum": "2027-02-14T22:22:00",
-      "Heimmannschaft": "Slovan HAC",
+      "Heimmannschaft": "SR Donaufeld",
       "Gastmannschaft": "Gerasdorf Stammersdorf",
       "Typ": "Männer",
       "Liga": "A-LIGA U17",
-      "Spielort": "Slovan HAC",
-      "Spielort Straße": "Steinbruchstr. 5a",
-      "Spielort PLZ": 1140,
+      "Spielort": "Donaufeld",
+      "Spielort Straße": "Nordmanngasse 24",
+      "Spielort PLZ": 1210,
       "Spielort Ort": "Wien",
-      "Latitude": 48.204405,
-      "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2027-02-14T22:22:00",
-      "Heimmannschaft": "Slovan HAC",
-      "Gastmannschaft": "Wiener Viktoria",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U15",
-      "Spielort": "Slovan HAC",
-      "Spielort Straße": "Steinbruchstr. 5a",
-      "Spielort PLZ": 1140,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.204405,
-      "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2027-02-14T22:22:00",
-      "Heimmannschaft": "Slovan HAC",
-      "Gastmannschaft": "1210 Wien",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U15",
-      "Spielort": "Slovan HAC",
-      "Spielort Straße": "Steinbruchstr. 5a",
-      "Spielort PLZ": 1140,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.204405,
-      "Longitude": 16.305012
+      "Latitude": 48.250543,
+      "Longitude": 16.418322
     },
     {
       "Spieldatum": "2027-02-14T22:22:00",
@@ -236823,19 +236771,6 @@
     },
     {
       "Spieldatum": "2027-02-14T22:22:00",
-      "Heimmannschaft": "Mariahilf A",
-      "Gastmannschaft": "Wiener Viktoria",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U14 A",
-      "Spielort": "SGP Simmering",
-      "Spielort Straße": "Leberstr. 84",
-      "Spielort PLZ": 1110,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.1728,
-      "Longitude": 16.407439
-    },
-    {
-      "Spieldatum": "2027-02-14T22:22:00",
       "Heimmannschaft": "DSG Football School",
       "Gastmannschaft": "Hellas Kagran",
       "Typ": "Männer",
@@ -236846,32 +236781,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.28306,
       "Longitude": 16.409595
-    },
-    {
-      "Spieldatum": "2027-02-14T22:22:00",
-      "Heimmannschaft": "Slovan HAC",
-      "Gastmannschaft": "Donau",
-      "Typ": "Männer",
-      "Liga": "WFV-LIGA U18",
-      "Spielort": "Slovan HAC",
-      "Spielort Straße": "Steinbruchstr. 5a",
-      "Spielort PLZ": 1140,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.204405,
-      "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2027-02-20T00:00:00",
-      "Heimmannschaft": "SK Rapid",
-      "Gastmannschaft": "FC Red Bull Salzburg",
-      "Typ": "Männer",
-      "Liga": "ADMIRAL Bundesliga - Grunddurchgang",
-      "Spielort": "Allianz Stadion",
-      "Spielort Straße": "Gerhard Hanappi Platz 1",
-      "Spielort PLZ": 1140,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.197339,
-      "Longitude": 16.265628
     },
     {
       "Spieldatum": "2027-02-20T09:30:00",
@@ -236976,6 +236885,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.223531,
       "Longitude": 16.32412
+    },
+    {
+      "Spieldatum": "2027-02-21T17:00:00",
+      "Heimmannschaft": "SK Rapid",
+      "Gastmannschaft": "FC Red Bull Salzburg",
+      "Typ": "Männer",
+      "Liga": "ADMIRAL Bundesliga - Grunddurchgang",
+      "Spielort": "Allianz Stadion",
+      "Spielort Straße": "Gerhard Hanappi Platz 1",
+      "Spielort PLZ": 1140,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.197339,
+      "Longitude": 16.265628
     },
     {
       "Spieldatum": "2027-02-21T18:00:00",
@@ -237158,19 +237080,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.226636,
       "Longitude": 16.311161
-    },
-    {
-      "Spieldatum": "2027-02-27T00:00:00",
-      "Heimmannschaft": "FK Austria Wien",
-      "Gastmannschaft": "SV Oberbank Ried",
-      "Typ": "Männer",
-      "Liga": "ADMIRAL Bundesliga - Grunddurchgang",
-      "Spielort": "GENERALI-Arena",
-      "Spielort Straße": "Horrplatz 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.1611885,
-      "Longitude": 16.3883313
     },
     {
       "Spieldatum": "2027-02-27T09:30:00",
@@ -237394,6 +237303,19 @@
       "Longitude": 16.421625
     },
     {
+      "Spieldatum": "2027-02-28T08:45:00",
+      "Heimmannschaft": "Slovan HAC C",
+      "Gastmannschaft": "LAC - Inter B",
+      "Typ": "Männer",
+      "Liga": "WFV-LIGA U11 B",
+      "Spielort": "Slovan HAC",
+      "Spielort Straße": "Steinbruchstr. 5a",
+      "Spielort PLZ": 1140,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.204405,
+      "Longitude": 16.305012
+    },
+    {
       "Spieldatum": "2027-02-28T10:00:00",
       "Heimmannschaft": "A XIII Auhof Center",
       "Gastmannschaft": "Schwechat SV",
@@ -237405,6 +237327,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.199991,
       "Longitude": 16.276404
+    },
+    {
+      "Spieldatum": "2027-02-28T10:30:00",
+      "Heimmannschaft": "SK Slovan HAC",
+      "Gastmannschaft": "TWL Elektra",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga",
+      "Spielort": "Slovan HAC",
+      "Spielort Straße": "Steinbruchstr. 5a",
+      "Spielort PLZ": 1140,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.204405,
+      "Longitude": 16.305012
     },
     {
       "Spieldatum": "2027-02-28T12:00:00",
@@ -237431,6 +237366,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.28306,
       "Longitude": 16.409595
+    },
+    {
+      "Spieldatum": "2027-02-28T12:30:00",
+      "Heimmannschaft": "Slovan HAC",
+      "Gastmannschaft": "TWL Elektra",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga U23",
+      "Spielort": "Slovan HAC",
+      "Spielort Straße": "Steinbruchstr. 5a",
+      "Spielort PLZ": 1140,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.204405,
+      "Longitude": 16.305012
     },
     {
       "Spieldatum": "2027-02-28T12:45:00",
@@ -237470,6 +237418,45 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.199991,
       "Longitude": 16.276404
+    },
+    {
+      "Spieldatum": "2027-02-28T16:15:00",
+      "Heimmannschaft": "Slovan HAC",
+      "Gastmannschaft": "DSV Fortuna 05",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U15",
+      "Spielort": "Slovan HAC",
+      "Spielort Straße": "Steinbruchstr. 5a",
+      "Spielort PLZ": 1140,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.204405,
+      "Longitude": 16.305012
+    },
+    {
+      "Spieldatum": "2027-02-28T17:00:00",
+      "Heimmannschaft": "FK Austria Wien",
+      "Gastmannschaft": "SV Oberbank Ried",
+      "Typ": "Männer",
+      "Liga": "ADMIRAL Bundesliga - Grunddurchgang",
+      "Spielort": "GENERALI-Arena",
+      "Spielort Straße": "Horrplatz 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.1611885,
+      "Longitude": 16.3883313
+    },
+    {
+      "Spieldatum": "2027-02-28T18:00:00",
+      "Heimmannschaft": "Slovan HAC",
+      "Gastmannschaft": "DSV Fortuna 05",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U17",
+      "Spielort": "Slovan HAC",
+      "Spielort Straße": "Steinbruchstr. 5a",
+      "Spielort PLZ": 1140,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.204405,
+      "Longitude": 16.305012
     },
     {
       "Spieldatum": "2027-02-28T21:59:00",
@@ -237564,19 +237551,6 @@
     },
     {
       "Spieldatum": "2027-02-28T21:59:00",
-      "Heimmannschaft": "Slovan HAC",
-      "Gastmannschaft": "TWL Elektra",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga U23",
-      "Spielort": "Slovan HAC",
-      "Spielort Straße": "Steinbruchstr. 5a",
-      "Spielort PLZ": 1140,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.204405,
-      "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2027-02-28T21:59:00",
       "Heimmannschaft": "WAF pinova Telekom",
       "Gastmannschaft": "Gerasdorf Stammersdorf",
       "Typ": "Männer",
@@ -237652,19 +237626,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.250543,
       "Longitude": 16.418322
-    },
-    {
-      "Spieldatum": "2027-02-28T22:22:00",
-      "Heimmannschaft": "Slovan HAC",
-      "Gastmannschaft": "DSV Fortuna 05",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U17",
-      "Spielort": "Slovan HAC",
-      "Spielort Straße": "Steinbruchstr. 5a",
-      "Spielort PLZ": 1140,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.204405,
-      "Longitude": 16.305012
     },
     {
       "Spieldatum": "2027-02-28T22:22:00",
@@ -237860,19 +237821,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.265404,
       "Longitude": 16.443979
-    },
-    {
-      "Spieldatum": "2027-02-28T22:22:00",
-      "Heimmannschaft": "Slovan HAC",
-      "Gastmannschaft": "DSV Fortuna 05",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U15",
-      "Spielort": "Slovan HAC",
-      "Spielort Straße": "Steinbruchstr. 5a",
-      "Spielort PLZ": 1140,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.204405,
-      "Longitude": 16.305012
     },
     {
       "Spieldatum": "2027-02-28T22:22:00",
@@ -238526,19 +238474,6 @@
     },
     {
       "Spieldatum": "2027-02-28T22:22:00",
-      "Heimmannschaft": "Slovan HAC C",
-      "Gastmannschaft": "LAC - Inter B",
-      "Typ": "Männer",
-      "Liga": "WFV-LIGA U11 B",
-      "Spielort": "Slovan HAC",
-      "Spielort Straße": "Steinbruchstr. 5a",
-      "Spielort PLZ": 1140,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.204405,
-      "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2027-02-28T22:22:00",
       "Heimmannschaft": "Sportunion Mauer B",
       "Gastmannschaft": "Donau B",
       "Typ": "Männer",
@@ -239043,19 +238978,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.241765,
       "Longitude": 16.444089
-    },
-    {
-      "Spieldatum": "2027-02-28T23:59:00",
-      "Heimmannschaft": "SK Slovan HAC",
-      "Gastmannschaft": "TWL Elektra",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga",
-      "Spielort": "Slovan HAC",
-      "Spielort Straße": "Steinbruchstr. 5a",
-      "Spielort PLZ": 1140,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.204405,
-      "Longitude": 16.305012
     },
     {
       "Spieldatum": "2027-02-28T23:59:00",
@@ -239758,6 +239680,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165093,
       "Longitude": 16.365973
+    },
+    {
+      "Spieldatum": "2027-03-05T20:00:00",
+      "Heimmannschaft": "Slovan HAC",
+      "Gastmannschaft": "Schwechat SV",
+      "Typ": "Männer",
+      "Liga": "WFV-LIGA U18",
+      "Spielort": "Slovan HAC",
+      "Spielort Straße": "Steinbruchstr. 5a",
+      "Spielort PLZ": 1140,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.204405,
+      "Longitude": 16.305012
     },
     {
       "Spieldatum": "2027-03-05T20:15:00",
@@ -241152,6 +241087,19 @@
     },
     {
       "Spieldatum": "2027-03-07T22:22:00",
+      "Heimmannschaft": "Mariahilf A",
+      "Gastmannschaft": "First Vienna FC 1894 A",
+      "Typ": "Männer",
+      "Liga": "JUGENDCUP U14",
+      "Spielort": "SGP Simmering",
+      "Spielort Straße": "Leberstr. 84",
+      "Spielort PLZ": 1110,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.1728,
+      "Longitude": 16.407439
+    },
+    {
+      "Spieldatum": "2027-03-07T22:22:00",
       "Heimmannschaft": "1.Simmeringer SC A",
       "Gastmannschaft": "FAC Wien A",
       "Typ": "Männer",
@@ -241448,19 +241396,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.242739,
       "Longitude": 16.370454
-    },
-    {
-      "Spieldatum": "2027-03-07T22:22:00",
-      "Heimmannschaft": "Slovan HAC",
-      "Gastmannschaft": "Schwechat SV",
-      "Typ": "Männer",
-      "Liga": "WFV-LIGA U18",
-      "Spielort": "Slovan HAC",
-      "Spielort Straße": "Steinbruchstr. 5a",
-      "Spielort PLZ": 1140,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.204405,
-      "Longitude": 16.305012
     },
     {
       "Spieldatum": "2027-03-07T22:22:00",
@@ -242971,6 +242906,45 @@
       "Longitude": 16.3925
     },
     {
+      "Spieldatum": "2027-03-13T14:00:00",
+      "Heimmannschaft": "Penarol Wien",
+      "Gastmannschaft": "Vienna 2016",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A",
+      "Spielort": "Red Star Auto",
+      "Spielort Straße": "Kendlerstrasse 38",
+      "Spielort PLZ": 1160,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.20384,
+      "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-03-13T14:00:00",
+      "Heimmannschaft": "Yellow Star",
+      "Gastmannschaft": "ASK Erlaa Torpedo 03",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A Reserve",
+      "Spielort": "Simmering",
+      "Spielort Straße": "Simmeringer Hauptstr. 207-211",
+      "Spielort PLZ": 1110,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.165064,
+      "Longitude": 16.425843
+    },
+    {
+      "Spieldatum": "2027-03-13T14:00:00",
+      "Heimmannschaft": "Slovan HAC",
+      "Gastmannschaft": "Gerasdorf Stammersdorf A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U16",
+      "Spielort": "Slovan HAC",
+      "Spielort Straße": "Steinbruchstr. 5a",
+      "Spielort PLZ": 1140,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.204405,
+      "Longitude": 16.305012
+    },
+    {
       "Spieldatum": "2027-03-13T15:00:00",
       "Heimmannschaft": "SV Wienerberg 1921",
       "Gastmannschaft": "SV Klöcher Bau Oberwart",
@@ -243008,6 +242982,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.170987,
       "Longitude": 16.382252
+    },
+    {
+      "Spieldatum": "2027-03-13T16:00:00",
+      "Heimmannschaft": "Yellow Star",
+      "Gastmannschaft": "ASK Erlaa Torpedo 03",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A",
+      "Spielort": "Simmering",
+      "Spielort Straße": "Simmeringer Hauptstr. 207-211",
+      "Spielort PLZ": 1110,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.165064,
+      "Longitude": 16.425843
+    },
+    {
+      "Spieldatum": "2027-03-13T16:00:00",
+      "Heimmannschaft": "Penarol Wien",
+      "Gastmannschaft": "Vienna 2016",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A Reserve",
+      "Spielort": "Red Star Auto",
+      "Spielort Straße": "Kendlerstrasse 38",
+      "Spielort PLZ": 1160,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.20384,
+      "Longitude": 16.309532
     },
     {
       "Spieldatum": "2027-03-13T16:00:00",
@@ -243101,6 +243101,45 @@
       "Longitude": 16.421625
     },
     {
+      "Spieldatum": "2027-03-14T08:45:00",
+      "Heimmannschaft": "Slovan HAC A",
+      "Gastmannschaft": "Wienerberg 1921 A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 C",
+      "Spielort": "Slovan HAC",
+      "Spielort Straße": "Steinbruchstr. 5a",
+      "Spielort PLZ": 1140,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.204405,
+      "Longitude": 16.305012
+    },
+    {
+      "Spieldatum": "2027-03-14T08:45:00",
+      "Heimmannschaft": "Slovan HAC B",
+      "Gastmannschaft": "Wienerberg 1921 B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 D",
+      "Spielort": "Slovan HAC",
+      "Spielort Straße": "Steinbruchstr. 5a",
+      "Spielort PLZ": 1140,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.204405,
+      "Longitude": 16.305012
+    },
+    {
+      "Spieldatum": "2027-03-14T08:45:00",
+      "Heimmannschaft": "Slovan HAC C",
+      "Gastmannschaft": "Donau B",
+      "Typ": "Männer",
+      "Liga": "WFV-LIGA U11 B",
+      "Spielort": "Slovan HAC",
+      "Spielort Straße": "Steinbruchstr. 5a",
+      "Spielort PLZ": 1140,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.204405,
+      "Longitude": 16.305012
+    },
+    {
       "Spieldatum": "2027-03-14T09:00:00",
       "Heimmannschaft": "FAC Wien A",
       "Gastmannschaft": "FK Austria Wien",
@@ -243179,6 +243218,19 @@
       "Longitude": 16.309532
     },
     {
+      "Spieldatum": "2027-03-14T10:30:00",
+      "Heimmannschaft": "SK Slovan HAC",
+      "Gastmannschaft": "Red Star Penzing",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga",
+      "Spielort": "Slovan HAC",
+      "Spielort Straße": "Steinbruchstr. 5a",
+      "Spielort PLZ": 1140,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.204405,
+      "Longitude": 16.305012
+    },
+    {
       "Spieldatum": "2027-03-14T12:00:00",
       "Heimmannschaft": "FAC Wien C",
       "Gastmannschaft": "FavAC B",
@@ -243216,6 +243268,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-03-14T12:30:00",
+      "Heimmannschaft": "Slovan HAC",
+      "Gastmannschaft": "Red Star Penzing",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga U23",
+      "Spielort": "Slovan HAC",
+      "Spielort Straße": "Steinbruchstr. 5a",
+      "Spielort PLZ": 1140,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.204405,
+      "Longitude": 16.305012
     },
     {
       "Spieldatum": "2027-03-14T12:45:00",
@@ -243322,6 +243387,19 @@
       "Longitude": 16.449018
     },
     {
+      "Spieldatum": "2027-03-14T14:30:00",
+      "Heimmannschaft": "Slovan HAC",
+      "Gastmannschaft": "Wienerberg 1921",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U15",
+      "Spielort": "Slovan HAC",
+      "Spielort Straße": "Steinbruchstr. 5a",
+      "Spielort PLZ": 1140,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.204405,
+      "Longitude": 16.305012
+    },
+    {
       "Spieldatum": "2027-03-14T15:30:00",
       "Heimmannschaft": "Austria XVII",
       "Gastmannschaft": "Wollers Komet",
@@ -243374,6 +243452,19 @@
       "Longitude": 16.3925
     },
     {
+      "Spieldatum": "2027-03-14T16:30:00",
+      "Heimmannschaft": "Slovan HAC",
+      "Gastmannschaft": "Ostbahn XI",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U17",
+      "Spielort": "Slovan HAC",
+      "Spielort Straße": "Steinbruchstr. 5a",
+      "Spielort PLZ": 1140,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.204405,
+      "Longitude": 16.305012
+    },
+    {
       "Spieldatum": "2027-03-14T21:59:00",
       "Heimmannschaft": "Gipsy Kings Vienna",
       "Gastmannschaft": "ESV Ottakring",
@@ -243398,32 +243489,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.16619991249413,
       "Longitude": 16.336755752563477
-    },
-    {
-      "Spieldatum": "2027-03-14T21:59:00",
-      "Heimmannschaft": "Penarol Wien",
-      "Gastmannschaft": "Vienna 2016",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A Reserve",
-      "Spielort": "Red Star Auto",
-      "Spielort Straße": "Kendlerstrasse 38",
-      "Spielort PLZ": 1160,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.20384,
-      "Longitude": 16.309532
-    },
-    {
-      "Spieldatum": "2027-03-14T21:59:00",
-      "Heimmannschaft": "Yellow Star",
-      "Gastmannschaft": "ASK Erlaa Torpedo 03",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A Reserve",
-      "Spielort": "Simmering",
-      "Spielort Straße": "Simmeringer Hauptstr. 207-211",
-      "Spielort PLZ": 1110,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.165064,
-      "Longitude": 16.425843
     },
     {
       "Spieldatum": "2027-03-14T21:59:00",
@@ -243710,19 +243775,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.19099,
       "Longitude": 16.408953
-    },
-    {
-      "Spieldatum": "2027-03-14T21:59:00",
-      "Heimmannschaft": "Slovan HAC",
-      "Gastmannschaft": "Red Star Penzing",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga U23",
-      "Spielort": "Slovan HAC",
-      "Spielort Straße": "Steinbruchstr. 5a",
-      "Spielort PLZ": 1140,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.204405,
-      "Longitude": 16.305012
     },
     {
       "Spieldatum": "2027-03-14T22:22:00",
@@ -244558,19 +244610,6 @@
     },
     {
       "Spieldatum": "2027-03-14T22:22:00",
-      "Heimmannschaft": "Slovan HAC",
-      "Gastmannschaft": "Gerasdorf Stammersdorf A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U16",
-      "Spielort": "Slovan HAC",
-      "Spielort Straße": "Steinbruchstr. 5a",
-      "Spielort PLZ": 1140,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.204405,
-      "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2027-03-14T22:22:00",
       "Heimmannschaft": "A XIII Auhof Center",
       "Gastmannschaft": "ASV 13",
       "Typ": "Männer",
@@ -244594,19 +244633,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.250543,
       "Longitude": 16.418322
-    },
-    {
-      "Spieldatum": "2027-03-14T22:22:00",
-      "Heimmannschaft": "Slovan HAC",
-      "Gastmannschaft": "Ostbahn XI",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U17",
-      "Spielort": "Slovan HAC",
-      "Spielort Straße": "Steinbruchstr. 5a",
-      "Spielort PLZ": 1140,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.204405,
-      "Longitude": 16.305012
     },
     {
       "Spieldatum": "2027-03-14T22:22:00",
@@ -245130,19 +245156,6 @@
     },
     {
       "Spieldatum": "2027-03-14T22:22:00",
-      "Heimmannschaft": "Slovan HAC A",
-      "Gastmannschaft": "Wienerberg 1921 A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 C",
-      "Spielort": "Slovan HAC",
-      "Spielort Straße": "Steinbruchstr. 5a",
-      "Spielort PLZ": 1140,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.204405,
-      "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2027-03-14T22:22:00",
       "Heimmannschaft": "1980 Wien B",
       "Gastmannschaft": "Cro - Vienna B",
       "Typ": "Männer",
@@ -245192,19 +245205,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.250543,
       "Longitude": 16.418322
-    },
-    {
-      "Spieldatum": "2027-03-14T22:22:00",
-      "Heimmannschaft": "Slovan HAC B",
-      "Gastmannschaft": "Wienerberg 1921 B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 D",
-      "Spielort": "Slovan HAC",
-      "Spielort Straße": "Steinbruchstr. 5a",
-      "Spielort PLZ": 1140,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.204405,
-      "Longitude": 16.305012
     },
     {
       "Spieldatum": "2027-03-14T22:22:00",
@@ -245920,19 +245920,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.265404,
       "Longitude": 16.443979
-    },
-    {
-      "Spieldatum": "2027-03-14T22:22:00",
-      "Heimmannschaft": "Slovan HAC",
-      "Gastmannschaft": "Wienerberg 1921",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U15",
-      "Spielort": "Slovan HAC",
-      "Spielort Straße": "Steinbruchstr. 5a",
-      "Spielort PLZ": 1140,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.204405,
-      "Longitude": 16.305012
     },
     {
       "Spieldatum": "2027-03-14T22:22:00",
@@ -247613,19 +247600,6 @@
     },
     {
       "Spieldatum": "2027-03-14T22:22:00",
-      "Heimmannschaft": "Slovan HAC C",
-      "Gastmannschaft": "Donau B",
-      "Typ": "Männer",
-      "Liga": "WFV-LIGA U11 B",
-      "Spielort": "Slovan HAC",
-      "Spielort Straße": "Steinbruchstr. 5a",
-      "Spielort PLZ": 1140,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.204405,
-      "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2027-03-14T22:22:00",
       "Heimmannschaft": "Sportunion Mauer B",
       "Gastmannschaft": "TWL Elektra B",
       "Typ": "Männer",
@@ -248328,32 +248302,6 @@
     },
     {
       "Spieldatum": "2027-03-14T23:59:00",
-      "Heimmannschaft": "Penarol Wien",
-      "Gastmannschaft": "Vienna 2016",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A",
-      "Spielort": "Red Star Auto",
-      "Spielort Straße": "Kendlerstrasse 38",
-      "Spielort PLZ": 1160,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.20384,
-      "Longitude": 16.309532
-    },
-    {
-      "Spieldatum": "2027-03-14T23:59:00",
-      "Heimmannschaft": "Yellow Star",
-      "Gastmannschaft": "ASK Erlaa Torpedo 03",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A",
-      "Spielort": "Simmering",
-      "Spielort Straße": "Simmeringer Hauptstr. 207-211",
-      "Spielort PLZ": 1110,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.165064,
-      "Longitude": 16.425843
-    },
-    {
-      "Spieldatum": "2027-03-14T23:59:00",
       "Heimmannschaft": "1210 Wien",
       "Gastmannschaft": "Real Wien",
       "Typ": "Männer",
@@ -248871,19 +248819,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.19099,
       "Longitude": 16.408953
-    },
-    {
-      "Spieldatum": "2027-03-14T23:59:00",
-      "Heimmannschaft": "SK Slovan HAC",
-      "Gastmannschaft": "Red Star Penzing",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga",
-      "Spielort": "Slovan HAC",
-      "Spielort Straße": "Steinbruchstr. 5a",
-      "Spielort PLZ": 1140,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.204405,
-      "Longitude": 16.305012
     },
     {
       "Spieldatum": "2027-03-15T19:00:00",
@@ -255725,6 +255660,19 @@
     },
     {
       "Spieldatum": "2027-04-03T16:00:00",
+      "Heimmannschaft": "Yellow Star",
+      "Gastmannschaft": "Mello Wien",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A",
+      "Spielort": "Simmering",
+      "Spielort Straße": "Simmeringer Hauptstr. 207-211",
+      "Spielort PLZ": 1110,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.165064,
+      "Longitude": 16.425843
+    },
+    {
+      "Spieldatum": "2027-04-03T16:00:00",
       "Heimmannschaft": "WBC - IX",
       "Gastmannschaft": "Donau Kickers",
       "Typ": "Männer",
@@ -256036,6 +255984,19 @@
       "Longitude": 16.409595
     },
     {
+      "Spieldatum": "2027-04-04T17:00:00",
+      "Heimmannschaft": "Penarol Wien",
+      "Gastmannschaft": "ESV Ottakring",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A",
+      "Spielort": "Red Star Auto",
+      "Spielort Straße": "Kendlerstrasse 38",
+      "Spielort PLZ": 1160,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.20384,
+      "Longitude": 16.309532
+    },
+    {
       "Spieldatum": "2027-04-04T18:00:00",
       "Heimmannschaft": "Polska",
       "Gastmannschaft": "Mariahilf",
@@ -256062,6 +256023,19 @@
       "Longitude": 16.409595
     },
     {
+      "Spieldatum": "2027-04-04T19:00:00",
+      "Heimmannschaft": "Penarol Wien",
+      "Gastmannschaft": "ESV Ottakring",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A Reserve",
+      "Spielort": "Red Star Auto",
+      "Spielort Straße": "Kendlerstrasse 38",
+      "Spielort PLZ": 1160,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.20384,
+      "Longitude": 16.309532
+    },
+    {
       "Spieldatum": "2027-04-04T21:59:00",
       "Heimmannschaft": "Gipsy Kings Vienna",
       "Gastmannschaft": "Srbija Wien",
@@ -256073,19 +256047,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.170987,
       "Longitude": 16.382252
-    },
-    {
-      "Spieldatum": "2027-04-04T21:59:00",
-      "Heimmannschaft": "Penarol Wien",
-      "Gastmannschaft": "ESV Ottakring",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A Reserve",
-      "Spielort": "Red Star Auto",
-      "Spielort Straße": "Kendlerstrasse 38",
-      "Spielort PLZ": 1160,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.20384,
-      "Longitude": 16.309532
     },
     {
       "Spieldatum": "2027-04-04T21:59:00",
@@ -261042,19 +261003,6 @@
     },
     {
       "Spieldatum": "2027-04-04T23:59:00",
-      "Heimmannschaft": "Penarol Wien",
-      "Gastmannschaft": "ESV Ottakring",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A",
-      "Spielort": "Red Star Auto",
-      "Spielort Straße": "Kendlerstrasse 38",
-      "Spielort PLZ": 1160,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.20384,
-      "Longitude": 16.309532
-    },
-    {
-      "Spieldatum": "2027-04-04T23:59:00",
       "Heimmannschaft": "Penzinger SV",
       "Gastmannschaft": "Vienna 2016",
       "Typ": "Männer",
@@ -261065,19 +261013,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.199991,
       "Longitude": 16.276404
-    },
-    {
-      "Spieldatum": "2027-04-04T23:59:00",
-      "Heimmannschaft": "Yellow Star",
-      "Gastmannschaft": "Mello Wien",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A",
-      "Spielort": "Simmering",
-      "Spielort Straße": "Simmeringer Hauptstr. 207-211",
-      "Spielort PLZ": 1110,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.165064,
-      "Longitude": 16.425843
     },
     {
       "Spieldatum": "2027-04-04T23:59:00",
@@ -269361,6 +269296,19 @@
       "Longitude": 16.335761
     },
     {
+      "Spieldatum": "2027-04-17T12:00:00",
+      "Heimmannschaft": "Penarol Wien",
+      "Gastmannschaft": "Srbija Wien",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A",
+      "Spielort": "Red Star Auto",
+      "Spielort Straße": "Kendlerstrasse 38",
+      "Spielort PLZ": 1160,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.20384,
+      "Longitude": 16.309532
+    },
+    {
       "Spieldatum": "2027-04-17T12:15:00",
       "Heimmannschaft": "DSV Fortuna 05 A",
       "Gastmannschaft": "A XIII Auhof Center A",
@@ -269385,6 +269333,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240363,
       "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2027-04-17T14:00:00",
+      "Heimmannschaft": "Penarol Wien",
+      "Gastmannschaft": "Srbija Wien",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A Reserve",
+      "Spielort": "Red Star Auto",
+      "Spielort Straße": "Kendlerstrasse 38",
+      "Spielort PLZ": 1160,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.20384,
+      "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-04-17T14:00:00",
+      "Heimmannschaft": "Yellow Star",
+      "Gastmannschaft": "Mariahilf",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A Reserve",
+      "Spielort": "Simmering",
+      "Spielort Straße": "Simmeringer Hauptstr. 207-211",
+      "Spielort PLZ": 1110,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.165064,
+      "Longitude": 16.425843
     },
     {
       "Spieldatum": "2027-04-17T14:00:00",
@@ -269437,6 +269411,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240363,
       "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2027-04-17T16:00:00",
+      "Heimmannschaft": "Yellow Star",
+      "Gastmannschaft": "Mariahilf",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A",
+      "Spielort": "Simmering",
+      "Spielort Straße": "Simmeringer Hauptstr. 207-211",
+      "Spielort PLZ": 1110,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.165064,
+      "Longitude": 16.425843
     },
     {
       "Spieldatum": "2027-04-17T16:00:00",
@@ -269713,19 +269700,6 @@
     },
     {
       "Spieldatum": "2027-04-18T21:59:00",
-      "Heimmannschaft": "Penarol Wien",
-      "Gastmannschaft": "Srbija Wien",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A Reserve",
-      "Spielort": "Red Star Auto",
-      "Spielort Straße": "Kendlerstrasse 38",
-      "Spielort PLZ": 1160,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.20384,
-      "Longitude": 16.309532
-    },
-    {
-      "Spieldatum": "2027-04-18T21:59:00",
       "Heimmannschaft": "Penzinger SV",
       "Gastmannschaft": "ESV Ottakring",
       "Typ": "Männer",
@@ -269736,19 +269710,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.199991,
       "Longitude": 16.276404
-    },
-    {
-      "Spieldatum": "2027-04-18T21:59:00",
-      "Heimmannschaft": "Yellow Star",
-      "Gastmannschaft": "Mariahilf",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A Reserve",
-      "Spielort": "Simmering",
-      "Spielort Straße": "Simmeringer Hauptstr. 207-211",
-      "Spielort PLZ": 1110,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.165064,
-      "Longitude": 16.425843
     },
     {
       "Spieldatum": "2027-04-18T21:59:00",
@@ -274445,19 +274406,6 @@
     },
     {
       "Spieldatum": "2027-04-18T23:59:00",
-      "Heimmannschaft": "Penarol Wien",
-      "Gastmannschaft": "Srbija Wien",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A",
-      "Spielort": "Red Star Auto",
-      "Spielort Straße": "Kendlerstrasse 38",
-      "Spielort PLZ": 1160,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.20384,
-      "Longitude": 16.309532
-    },
-    {
-      "Spieldatum": "2027-04-18T23:59:00",
       "Heimmannschaft": "Penzinger SV",
       "Gastmannschaft": "ESV Ottakring",
       "Typ": "Männer",
@@ -274468,19 +274416,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.199991,
       "Longitude": 16.276404
-    },
-    {
-      "Spieldatum": "2027-04-18T23:59:00",
-      "Heimmannschaft": "Yellow Star",
-      "Gastmannschaft": "Mariahilf",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A",
-      "Spielort": "Simmering",
-      "Spielort Straße": "Simmeringer Hauptstr. 207-211",
-      "Spielort PLZ": 1110,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.165064,
-      "Longitude": 16.425843
     },
     {
       "Spieldatum": "2027-04-18T23:59:00",
@@ -282986,6 +282921,32 @@
     },
     {
       "Spieldatum": "2027-05-01T14:00:00",
+      "Heimmannschaft": "Penarol Wien",
+      "Gastmannschaft": "Besa Wien",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A",
+      "Spielort": "Red Star Auto",
+      "Spielort Straße": "Kendlerstrasse 38",
+      "Spielort PLZ": 1160,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.20384,
+      "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-05-01T14:00:00",
+      "Heimmannschaft": "Yellow Star",
+      "Gastmannschaft": "Margaretner AC",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A Reserve",
+      "Spielort": "Simmering",
+      "Spielort Straße": "Simmeringer Hauptstr. 207-211",
+      "Spielort PLZ": 1110,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.165064,
+      "Longitude": 16.425843
+    },
+    {
+      "Spieldatum": "2027-05-01T14:00:00",
       "Heimmannschaft": "WBC - IX",
       "Gastmannschaft": "Football ProSchool Vienna",
       "Typ": "Männer",
@@ -283035,6 +282996,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240363,
       "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2027-05-01T16:00:00",
+      "Heimmannschaft": "Yellow Star",
+      "Gastmannschaft": "Margaretner AC",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A",
+      "Spielort": "Simmering",
+      "Spielort Straße": "Simmeringer Hauptstr. 207-211",
+      "Spielort PLZ": 1110,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.165064,
+      "Longitude": 16.425843
+    },
+    {
+      "Spieldatum": "2027-05-01T16:00:00",
+      "Heimmannschaft": "Penarol Wien",
+      "Gastmannschaft": "Besa Wien",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A Reserve",
+      "Spielort": "Red Star Auto",
+      "Spielort Straße": "Kendlerstrasse 38",
+      "Spielort PLZ": 1160,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.20384,
+      "Longitude": 16.309532
     },
     {
       "Spieldatum": "2027-05-01T16:00:00",
@@ -283376,19 +283363,6 @@
     },
     {
       "Spieldatum": "2027-05-02T21:59:00",
-      "Heimmannschaft": "Penarol Wien",
-      "Gastmannschaft": "Besa Wien",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A Reserve",
-      "Spielort": "Red Star Auto",
-      "Spielort Straße": "Kendlerstrasse 38",
-      "Spielort PLZ": 1160,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.20384,
-      "Longitude": 16.309532
-    },
-    {
-      "Spieldatum": "2027-05-02T21:59:00",
       "Heimmannschaft": "Penzinger SV",
       "Gastmannschaft": "Srbija Wien",
       "Typ": "Männer",
@@ -283412,19 +283386,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.250398,
       "Longitude": 16.449018
-    },
-    {
-      "Spieldatum": "2027-05-02T21:59:00",
-      "Heimmannschaft": "Yellow Star",
-      "Gastmannschaft": "Margaretner AC",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A Reserve",
-      "Spielort": "Simmering",
-      "Spielort Straße": "Simmeringer Hauptstr. 207-211",
-      "Spielort PLZ": 1110,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.165064,
-      "Longitude": 16.425843
     },
     {
       "Spieldatum": "2027-05-02T21:59:00",
@@ -288004,19 +287965,6 @@
     },
     {
       "Spieldatum": "2027-05-02T23:59:00",
-      "Heimmannschaft": "Penarol Wien",
-      "Gastmannschaft": "Besa Wien",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A",
-      "Spielort": "Red Star Auto",
-      "Spielort Straße": "Kendlerstrasse 38",
-      "Spielort PLZ": 1160,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.20384,
-      "Longitude": 16.309532
-    },
-    {
-      "Spieldatum": "2027-05-02T23:59:00",
       "Heimmannschaft": "Penzinger SV",
       "Gastmannschaft": "Srbija Wien",
       "Typ": "Männer",
@@ -288040,19 +287988,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.250398,
       "Longitude": 16.449018
-    },
-    {
-      "Spieldatum": "2027-05-02T23:59:00",
-      "Heimmannschaft": "Yellow Star",
-      "Gastmannschaft": "Margaretner AC",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A",
-      "Spielort": "Simmering",
-      "Spielort Straße": "Simmeringer Hauptstr. 207-211",
-      "Spielort PLZ": 1110,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.165064,
-      "Longitude": 16.425843
     },
     {
       "Spieldatum": "2027-05-02T23:59:00",
@@ -297013,6 +296948,32 @@
     },
     {
       "Spieldatum": "2027-05-22T14:00:00",
+      "Heimmannschaft": "Penarol Wien",
+      "Gastmannschaft": "Polska",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A",
+      "Spielort": "Red Star Auto",
+      "Spielort Straße": "Kendlerstrasse 38",
+      "Spielort PLZ": 1160,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.20384,
+      "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-05-22T14:00:00",
+      "Heimmannschaft": "Yellow Star",
+      "Gastmannschaft": "Gipsy Kings Vienna",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A Reserve",
+      "Spielort": "Simmering",
+      "Spielort Straße": "Simmeringer Hauptstr. 207-211",
+      "Spielort PLZ": 1110,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.165064,
+      "Longitude": 16.425843
+    },
+    {
+      "Spieldatum": "2027-05-22T14:00:00",
       "Heimmannschaft": "WBC - IX",
       "Gastmannschaft": "Bozok Wien",
       "Typ": "Männer",
@@ -297075,6 +297036,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240363,
       "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2027-05-22T16:00:00",
+      "Heimmannschaft": "Yellow Star",
+      "Gastmannschaft": "Gipsy Kings Vienna",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A",
+      "Spielort": "Simmering",
+      "Spielort Straße": "Simmeringer Hauptstr. 207-211",
+      "Spielort PLZ": 1110,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.165064,
+      "Longitude": 16.425843
+    },
+    {
+      "Spieldatum": "2027-05-22T16:00:00",
+      "Heimmannschaft": "Penarol Wien",
+      "Gastmannschaft": "Polska",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A Reserve",
+      "Spielort": "Red Star Auto",
+      "Spielort Straße": "Kendlerstrasse 38",
+      "Spielort PLZ": 1160,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.20384,
+      "Longitude": 16.309532
     },
     {
       "Spieldatum": "2027-05-22T16:00:00",
@@ -297533,19 +297520,6 @@
     },
     {
       "Spieldatum": "2027-05-23T21:59:00",
-      "Heimmannschaft": "Penarol Wien",
-      "Gastmannschaft": "Polska",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A Reserve",
-      "Spielort": "Red Star Auto",
-      "Spielort Straße": "Kendlerstrasse 38",
-      "Spielort PLZ": 1160,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.20384,
-      "Longitude": 16.309532
-    },
-    {
-      "Spieldatum": "2027-05-23T21:59:00",
       "Heimmannschaft": "Penzinger SV",
       "Gastmannschaft": "Besa Wien",
       "Typ": "Männer",
@@ -297569,19 +297543,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.250398,
       "Longitude": 16.449018
-    },
-    {
-      "Spieldatum": "2027-05-23T21:59:00",
-      "Heimmannschaft": "Yellow Star",
-      "Gastmannschaft": "Gipsy Kings Vienna",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A Reserve",
-      "Spielort": "Simmering",
-      "Spielort Straße": "Simmeringer Hauptstr. 207-211",
-      "Spielort PLZ": 1110,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.165064,
-      "Longitude": 16.425843
     },
     {
       "Spieldatum": "2027-05-23T21:59:00",
@@ -301823,19 +301784,6 @@
     },
     {
       "Spieldatum": "2027-05-23T23:59:00",
-      "Heimmannschaft": "Penarol Wien",
-      "Gastmannschaft": "Polska",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A",
-      "Spielort": "Red Star Auto",
-      "Spielort Straße": "Kendlerstrasse 38",
-      "Spielort PLZ": 1160,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.20384,
-      "Longitude": 16.309532
-    },
-    {
-      "Spieldatum": "2027-05-23T23:59:00",
       "Heimmannschaft": "Penzinger SV",
       "Gastmannschaft": "Besa Wien",
       "Typ": "Männer",
@@ -301859,19 +301807,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.250398,
       "Longitude": 16.449018
-    },
-    {
-      "Spieldatum": "2027-05-23T23:59:00",
-      "Heimmannschaft": "Yellow Star",
-      "Gastmannschaft": "Gipsy Kings Vienna",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A",
-      "Spielort": "Simmering",
-      "Spielort Straße": "Simmeringer Hauptstr. 207-211",
-      "Spielort PLZ": 1110,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.165064,
-      "Longitude": 16.425843
     },
     {
       "Spieldatum": "2027-05-23T23:59:00",
@@ -309402,6 +309337,19 @@
     },
     {
       "Spieldatum": "2027-06-05T14:00:00",
+      "Heimmannschaft": "Yellow Star",
+      "Gastmannschaft": "Penarol Wien",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A Reserve",
+      "Spielort": "Simmering",
+      "Spielort Straße": "Simmeringer Hauptstr. 207-211",
+      "Spielort PLZ": 1110,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.165064,
+      "Longitude": 16.425843
+    },
+    {
+      "Spieldatum": "2027-06-05T14:00:00",
       "Heimmannschaft": "WBC - IX",
       "Gastmannschaft": "Patron Wien",
       "Typ": "Männer",
@@ -309490,6 +309438,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240363,
       "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2027-06-05T16:00:00",
+      "Heimmannschaft": "Yellow Star",
+      "Gastmannschaft": "Penarol Wien",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A",
+      "Spielort": "Simmering",
+      "Spielort Straße": "Simmeringer Hauptstr. 207-211",
+      "Spielort PLZ": 1110,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.165064,
+      "Longitude": 16.425843
     },
     {
       "Spieldatum": "2027-06-05T16:00:00",
@@ -309932,19 +309893,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.250398,
       "Longitude": 16.449018
-    },
-    {
-      "Spieldatum": "2027-06-06T21:59:00",
-      "Heimmannschaft": "Yellow Star",
-      "Gastmannschaft": "Penarol Wien",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A Reserve",
-      "Spielort": "Simmering",
-      "Spielort Straße": "Simmeringer Hauptstr. 207-211",
-      "Spielort PLZ": 1110,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.165064,
-      "Longitude": 16.425843
     },
     {
       "Spieldatum": "2027-06-06T21:59:00",
@@ -313848,19 +313796,6 @@
     },
     {
       "Spieldatum": "2027-06-06T23:59:00",
-      "Heimmannschaft": "Yellow Star",
-      "Gastmannschaft": "Penarol Wien",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A",
-      "Spielort": "Simmering",
-      "Spielort Straße": "Simmeringer Hauptstr. 207-211",
-      "Spielort PLZ": 1110,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.165064,
-      "Longitude": 16.425843
-    },
-    {
-      "Spieldatum": "2027-06-06T23:59:00",
       "Heimmannschaft": "1210 Wien",
       "Gastmannschaft": "FC Brigittenau",
       "Typ": "Männer",
@@ -314380,6 +314315,32 @@
       "Longitude": 16.277243
     },
     {
+      "Spieldatum": "2027-06-12T12:00:00",
+      "Heimmannschaft": "Penarol Wien",
+      "Gastmannschaft": "Penzinger SV",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A",
+      "Spielort": "Red Star Auto",
+      "Spielort Straße": "Kendlerstrasse 38",
+      "Spielort PLZ": 1160,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.20384,
+      "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-06-12T14:00:00",
+      "Heimmannschaft": "Penarol Wien",
+      "Gastmannschaft": "Penzinger SV",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A Reserve",
+      "Spielort": "Red Star Auto",
+      "Spielort Straße": "Kendlerstrasse 38",
+      "Spielort PLZ": 1160,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.20384,
+      "Longitude": 16.309532
+    },
+    {
       "Spieldatum": "2027-06-12T14:00:00",
       "Heimmannschaft": "Wienerberg 1921 1b",
       "Gastmannschaft": "Triester",
@@ -314495,19 +314456,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.16619991249413,
       "Longitude": 16.336755752563477
-    },
-    {
-      "Spieldatum": "2027-06-13T21:59:00",
-      "Heimmannschaft": "Penarol Wien",
-      "Gastmannschaft": "Penzinger SV",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A Reserve",
-      "Spielort": "Red Star Auto",
-      "Spielort Straße": "Kendlerstrasse 38",
-      "Spielort PLZ": 1160,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.20384,
-      "Longitude": 16.309532
     },
     {
       "Spieldatum": "2027-06-13T21:59:00",
@@ -314872,19 +314820,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.16619991249413,
       "Longitude": 16.336755752563477
-    },
-    {
-      "Spieldatum": "2027-06-13T23:59:00",
-      "Heimmannschaft": "Penarol Wien",
-      "Gastmannschaft": "Penzinger SV",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A",
-      "Spielort": "Red Star Auto",
-      "Spielort Straße": "Kendlerstrasse 38",
-      "Spielort PLZ": 1160,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.20384,
-      "Longitude": 16.309532
     },
     {
       "Spieldatum": "2027-06-13T23:59:00",
