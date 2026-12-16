@@ -156575,7 +156575,7 @@
     {
       "Spieldatum": "2026-06-07T22:22:00",
       "Heimmannschaft": "Inzersdorf",
-      "Gastmannschaft": "ASV 13 B",
+      "Gastmannschaft": "FC Mauerwerk Immo",
       "Typ": "Männer",
       "Liga": "C-LIGA U12 C",
       "Spielort": "Gem.Wien Inzersdorf",
@@ -156588,7 +156588,7 @@
     {
       "Spieldatum": "2026-06-07T22:22:00",
       "Heimmannschaft": "Inzersdorf",
-      "Gastmannschaft": "FC Mauerwerk Immo",
+      "Gastmannschaft": "ASV 13 B",
       "Typ": "Männer",
       "Liga": "C-LIGA U12 C",
       "Spielort": "Gem.Wien Inzersdorf",
@@ -236694,7 +236694,7 @@
     {
       "Spieldatum": "2027-02-14T22:22:00",
       "Heimmannschaft": "SR Donaufeld",
-      "Gastmannschaft": "1980 Wien",
+      "Gastmannschaft": "ASV 13",
       "Typ": "Männer",
       "Liga": "A-LIGA U15",
       "Spielort": "Donaufeld",
@@ -236707,7 +236707,7 @@
     {
       "Spieldatum": "2027-02-14T22:22:00",
       "Heimmannschaft": "SR Donaufeld",
-      "Gastmannschaft": "ASV 13",
+      "Gastmannschaft": "1980 Wien",
       "Typ": "Männer",
       "Liga": "A-LIGA U15",
       "Spielort": "Donaufeld",
@@ -236783,6 +236783,19 @@
       "Longitude": 16.409595
     },
     {
+      "Spieldatum": "2027-02-16T19:00:00",
+      "Heimmannschaft": "DSV Fortuna 05",
+      "Gastmannschaft": "LAC - Inter",
+      "Typ": "Männer",
+      "Liga": "\"Sport-Riss\" Wiener Landescup",
+      "Spielort": "Fortuna 05",
+      "Spielort Straße": "Krottenbachstr. 53",
+      "Spielort PLZ": 1190,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.240363,
+      "Longitude": 16.335761
+    },
+    {
       "Spieldatum": "2027-02-20T09:30:00",
       "Heimmannschaft": "Marswiese",
       "Gastmannschaft": "LAC - Inter A",
@@ -236833,6 +236846,84 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240031,
       "Longitude": 16.277565
+    },
+    {
+      "Spieldatum": "2027-02-21T00:00:00",
+      "Heimmannschaft": "ASV 13",
+      "Gastmannschaft": "SV Dinamo Helfort",
+      "Typ": "Männer",
+      "Liga": "\"Sport-Riss\" Wiener Landescup",
+      "Spielort": "ASVÖ 13",
+      "Spielort Straße": "Linienamtsg. 7",
+      "Spielort PLZ": 1130,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.163089,
+      "Longitude": 16.276184
+    },
+    {
+      "Spieldatum": "2027-02-21T00:00:00",
+      "Heimmannschaft": "Austria XIII Auhof Center",
+      "Gastmannschaft": "WAF pinova Telekom",
+      "Typ": "Männer",
+      "Liga": "\"Sport-Riss\" Wiener Landescup",
+      "Spielort": "Kinkplatz - Austria 13",
+      "Spielort Straße": "Kinkplatz",
+      "Spielort PLZ": 1140,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.199991,
+      "Longitude": 16.276404
+    },
+    {
+      "Spieldatum": "2027-02-21T00:00:00",
+      "Heimmannschaft": "FC Bhf. Favoriten",
+      "Gastmannschaft": "1980 Wien",
+      "Typ": "Männer",
+      "Liga": "\"Sport-Riss\" Wiener Landescup",
+      "Spielort": "Rax-Platz",
+      "Spielort Straße": "Raxstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.165093,
+      "Longitude": 16.365973
+    },
+    {
+      "Spieldatum": "2027-02-21T00:00:00",
+      "Heimmannschaft": "FC Stadlau",
+      "Gastmannschaft": "Post SV",
+      "Typ": "Männer",
+      "Liga": "\"Sport-Riss\" Wiener Landescup",
+      "Spielort": "Stadlau",
+      "Spielort Straße": "Erzherzog Karl Str. 108",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.230244,
+      "Longitude": 16.450798
+    },
+    {
+      "Spieldatum": "2027-02-21T00:00:00",
+      "Heimmannschaft": "Red Star Penzing",
+      "Gastmannschaft": "Triester",
+      "Typ": "Männer",
+      "Liga": "\"Sport-Riss\" Wiener Landescup",
+      "Spielort": "Red Star Auto",
+      "Spielort Straße": "Kendlerstrasse 38",
+      "Spielort PLZ": 1160,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.20384,
+      "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-02-21T00:00:00",
+      "Heimmannschaft": "Sportunion Mauer",
+      "Gastmannschaft": "TWL Elektra",
+      "Typ": "Männer",
+      "Liga": "\"Sport-Riss\" Wiener Landescup",
+      "Spielort": "Union Mauer",
+      "Spielort Straße": "Erhardg. 2",
+      "Spielort PLZ": 1230,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.155411,
+      "Longitude": 16.277243
     },
     {
       "Spieldatum": "2027-02-21T09:00:00",
@@ -238059,7 +238150,7 @@
     {
       "Spieldatum": "2027-02-28T22:22:00",
       "Heimmannschaft": "Mariahilf A",
-      "Gastmannschaft": "Wiener Viktoria",
+      "Gastmannschaft": "SC Großfeld",
       "Typ": "Männer",
       "Liga": "C-LIGA U13 A",
       "Spielort": "SGP Simmering",
@@ -238072,7 +238163,7 @@
     {
       "Spieldatum": "2027-02-28T22:22:00",
       "Heimmannschaft": "Mariahilf A",
-      "Gastmannschaft": "SC Großfeld",
+      "Gastmannschaft": "Wiener Viktoria",
       "Typ": "Männer",
       "Liga": "C-LIGA U13 A",
       "Spielort": "SGP Simmering",
@@ -240020,6 +240111,58 @@
       "Longitude": 16.309532
     },
     {
+      "Spieldatum": "2027-03-07T00:00:00",
+      "Heimmannschaft": "Mariahilf",
+      "Gastmannschaft": "DSG Alxingergasse",
+      "Typ": "Frauen",
+      "Liga": "Wiener Frauen Cup powered by UNIQA",
+      "Spielort": "SGP Simmering",
+      "Spielort Straße": "Leberstr. 84",
+      "Spielort PLZ": 1110,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.1728,
+      "Longitude": 16.407439
+    },
+    {
+      "Spieldatum": "2027-03-07T00:00:00",
+      "Heimmannschaft": "SC Pötzleinsdorf",
+      "Gastmannschaft": "Dynama*Dynamo Donau FC",
+      "Typ": "Frauen",
+      "Liga": "Wiener Frauen Cup powered by UNIQA",
+      "Spielort": "First Vienna Football Campus",
+      "Spielort Straße": "Spielmanng. 8",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.242739,
+      "Longitude": 16.370454
+    },
+    {
+      "Spieldatum": "2027-03-07T00:00:00",
+      "Heimmannschaft": "SPG FAC Wien / Essling KM - FR",
+      "Gastmannschaft": "FK Austria Wien 1c",
+      "Typ": "Frauen",
+      "Liga": "Wiener Frauen Cup powered by UNIQA",
+      "Spielort": "Essling",
+      "Spielort Straße": "Kirschenallee 2-4",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.214036,
+      "Longitude": 16.519334
+    },
+    {
+      "Spieldatum": "2027-03-07T00:00:00",
+      "Heimmannschaft": "SU Schönbrunn",
+      "Gastmannschaft": "FC Altera Porta",
+      "Typ": "Frauen",
+      "Liga": "Wiener Frauen Cup powered by UNIQA",
+      "Spielort": "Sportunion Schönbrunn",
+      "Spielort Straße": "Hervicusg. 13-15",
+      "Spielort PLZ": 1120,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.166628,
+      "Longitude": 16.304792
+    },
+    {
       "Spieldatum": "2027-03-07T09:00:00",
       "Heimmannschaft": "Red Star Penzing",
       "Gastmannschaft": "Stadlau",
@@ -240161,6 +240304,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240363,
       "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2027-03-07T18:30:00",
+      "Heimmannschaft": "DSG Instyle FC",
+      "Gastmannschaft": "DSG Equipo",
+      "Typ": "Männer",
+      "Liga": "DSG 2. Klasse",
+      "Spielort": "Nord Wien Platz",
+      "Spielort Straße": "Jedlersdorfer Platz 25",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.28306,
+      "Longitude": 16.409595
     },
     {
       "Spieldatum": "2027-03-07T21:59:00",
@@ -242153,19 +242309,6 @@
     },
     {
       "Spieldatum": "2027-03-11T22:22:00",
-      "Heimmannschaft": "DSG Instyle FC",
-      "Gastmannschaft": "DSG Equipo",
-      "Typ": "Männer",
-      "Liga": "DSG 2. Klasse",
-      "Spielort": "Nord Wien Platz",
-      "Spielort Straße": "Jedlersdorfer Platz 25",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.28306,
-      "Longitude": 16.409595
-    },
-    {
-      "Spieldatum": "2027-03-11T22:22:00",
       "Heimmannschaft": "DSG Latino Vienna City S.K.",
       "Gastmannschaft": "DSG O Jessas",
       "Typ": "Männer",
@@ -243232,6 +243375,19 @@
     },
     {
       "Spieldatum": "2027-03-14T12:00:00",
+      "Heimmannschaft": "Gipsy Kings Vienna",
+      "Gastmannschaft": "ESV Ottakring",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A",
+      "Spielort": "FavAC",
+      "Spielort Straße": "Kennerg. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.170987,
+      "Longitude": 16.382252
+    },
+    {
+      "Spieldatum": "2027-03-14T12:00:00",
       "Heimmannschaft": "FAC Wien C",
       "Gastmannschaft": "FavAC B",
       "Typ": "Männer",
@@ -243320,6 +243476,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.221112,
       "Longitude": 16.430898
+    },
+    {
+      "Spieldatum": "2027-03-14T14:00:00",
+      "Heimmannschaft": "Gipsy Kings Vienna",
+      "Gastmannschaft": "ESV Ottakring",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A Reserve",
+      "Spielort": "FavAC",
+      "Spielort Straße": "Kennerg. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.170987,
+      "Longitude": 16.382252
     },
     {
       "Spieldatum": "2027-03-14T14:00:00",
@@ -243463,19 +243632,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.204405,
       "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2027-03-14T21:59:00",
-      "Heimmannschaft": "Gipsy Kings Vienna",
-      "Gastmannschaft": "ESV Ottakring",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A Reserve",
-      "Spielort": "FavAC",
-      "Spielort Straße": "Kennerg. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.170987,
-      "Longitude": 16.382252
     },
     {
       "Spieldatum": "2027-03-14T21:59:00",
@@ -248273,19 +248429,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.279498,
       "Longitude": 16.40318
-    },
-    {
-      "Spieldatum": "2027-03-14T23:59:00",
-      "Heimmannschaft": "Gipsy Kings Vienna",
-      "Gastmannschaft": "ESV Ottakring",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A",
-      "Spielort": "FavAC",
-      "Spielort Straße": "Kennerg. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.170987,
-      "Longitude": 16.382252
     },
     {
       "Spieldatum": "2027-03-14T23:59:00",
@@ -255880,6 +256023,19 @@
       "Longitude": 16.3925
     },
     {
+      "Spieldatum": "2027-04-04T12:00:00",
+      "Heimmannschaft": "Gipsy Kings Vienna",
+      "Gastmannschaft": "Srbija Wien",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A",
+      "Spielort": "FavAC",
+      "Spielort Straße": "Kennerg. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.170987,
+      "Longitude": 16.382252
+    },
+    {
       "Spieldatum": "2027-04-04T12:30:00",
       "Heimmannschaft": "Wienerberg 1921 B",
       "Gastmannschaft": "Inzersdorf",
@@ -255930,6 +256086,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.221112,
       "Longitude": 16.430898
+    },
+    {
+      "Spieldatum": "2027-04-04T14:00:00",
+      "Heimmannschaft": "Gipsy Kings Vienna",
+      "Gastmannschaft": "Srbija Wien",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A Reserve",
+      "Spielort": "FavAC",
+      "Spielort Straße": "Kennerg. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.170987,
+      "Longitude": 16.382252
     },
     {
       "Spieldatum": "2027-04-04T15:00:00",
@@ -256011,6 +256180,19 @@
     },
     {
       "Spieldatum": "2027-04-04T18:00:00",
+      "Heimmannschaft": "DSG Instyle FC",
+      "Gastmannschaft": "DSG 1150 Allstars FC",
+      "Typ": "Männer",
+      "Liga": "DSG 2. Klasse",
+      "Spielort": "Nord Wien Platz",
+      "Spielort Straße": "Jedlersdorfer Platz 25",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.28306,
+      "Longitude": 16.409595
+    },
+    {
+      "Spieldatum": "2027-04-04T18:00:00",
       "Heimmannschaft": "DSG Dynama*Dynamo Donau FC",
       "Gastmannschaft": "DSG Sonntag 2012",
       "Typ": "Männer",
@@ -256034,19 +256216,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
-    },
-    {
-      "Spieldatum": "2027-04-04T21:59:00",
-      "Heimmannschaft": "Gipsy Kings Vienna",
-      "Gastmannschaft": "Srbija Wien",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A Reserve",
-      "Spielort": "FavAC",
-      "Spielort Straße": "Kennerg. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.170987,
-      "Longitude": 16.382252
     },
     {
       "Spieldatum": "2027-04-04T21:59:00",
@@ -260990,19 +261159,6 @@
     },
     {
       "Spieldatum": "2027-04-04T23:59:00",
-      "Heimmannschaft": "Gipsy Kings Vienna",
-      "Gastmannschaft": "Srbija Wien",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A",
-      "Spielort": "FavAC",
-      "Spielort Straße": "Kennerg. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.170987,
-      "Longitude": 16.382252
-    },
-    {
-      "Spieldatum": "2027-04-04T23:59:00",
       "Heimmannschaft": "Penzinger SV",
       "Gastmannschaft": "Vienna 2016",
       "Typ": "Männer",
@@ -261897,19 +262053,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240363,
       "Longitude": 16.335761
-    },
-    {
-      "Spieldatum": "2027-04-08T22:22:00",
-      "Heimmannschaft": "DSG Instyle FC",
-      "Gastmannschaft": "DSG 1150 Allstars FC",
-      "Typ": "Männer",
-      "Liga": "DSG 2. Klasse",
-      "Spielort": "Nord Wien Platz",
-      "Spielort Straße": "Jedlersdorfer Platz 25",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.28306,
-      "Longitude": 16.409595
     },
     {
       "Spieldatum": "2027-04-08T22:22:00",
@@ -269453,6 +269596,19 @@
     },
     {
       "Spieldatum": "2027-04-17T17:00:00",
+      "Heimmannschaft": "Gipsy Kings Vienna",
+      "Gastmannschaft": "Besa Wien",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A Reserve",
+      "Spielort": "FavAC",
+      "Spielort Straße": "Kennerg. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.170987,
+      "Longitude": 16.382252
+    },
+    {
+      "Spieldatum": "2027-04-17T17:00:00",
       "Heimmannschaft": "Wiener Viktoria",
       "Gastmannschaft": "SV Leobendorf",
       "Typ": "Männer",
@@ -269476,6 +269632,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240363,
       "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2027-04-17T19:00:00",
+      "Heimmannschaft": "Gipsy Kings Vienna",
+      "Gastmannschaft": "Besa Wien",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A",
+      "Spielort": "FavAC",
+      "Spielort Straße": "Kennerg. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.170987,
+      "Longitude": 16.382252
     },
     {
       "Spieldatum": "2027-04-18T10:00:00",
@@ -269686,17 +269855,17 @@
       "Longitude": 16.382252
     },
     {
-      "Spieldatum": "2027-04-18T21:59:00",
-      "Heimmannschaft": "Gipsy Kings Vienna",
-      "Gastmannschaft": "Besa Wien",
+      "Spieldatum": "2027-04-18T18:00:00",
+      "Heimmannschaft": "DSG Instyle FC",
+      "Gastmannschaft": "DSG Latino Vienna City S.K.",
       "Typ": "Männer",
-      "Liga": "1.Klasse A Reserve",
-      "Spielort": "FavAC",
-      "Spielort Straße": "Kennerg. 3",
-      "Spielort PLZ": 1100,
+      "Liga": "DSG 2. Klasse",
+      "Spielort": "Nord Wien Platz",
+      "Spielort Straße": "Jedlersdorfer Platz 25",
+      "Spielort PLZ": 1210,
       "Spielort Ort": "Wien",
-      "Latitude": 48.170987,
-      "Longitude": 16.382252
+      "Latitude": 48.28306,
+      "Longitude": 16.409595
     },
     {
       "Spieldatum": "2027-04-18T21:59:00",
@@ -274393,19 +274562,6 @@
     },
     {
       "Spieldatum": "2027-04-18T23:59:00",
-      "Heimmannschaft": "Gipsy Kings Vienna",
-      "Gastmannschaft": "Besa Wien",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A",
-      "Spielort": "FavAC",
-      "Spielort Straße": "Kennerg. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.170987,
-      "Longitude": 16.382252
-    },
-    {
-      "Spieldatum": "2027-04-18T23:59:00",
       "Heimmannschaft": "Penzinger SV",
       "Gastmannschaft": "ESV Ottakring",
       "Typ": "Männer",
@@ -275274,19 +275430,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.19099,
       "Longitude": 16.408953
-    },
-    {
-      "Spieldatum": "2027-04-22T22:22:00",
-      "Heimmannschaft": "DSG Instyle FC",
-      "Gastmannschaft": "DSG Latino Vienna City S.K.",
-      "Typ": "Männer",
-      "Liga": "DSG 2. Klasse",
-      "Spielort": "Nord Wien Platz",
-      "Spielort Straße": "Jedlersdorfer Platz 25",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.28306,
-      "Longitude": 16.409595
     },
     {
       "Spieldatum": "2027-04-22T22:22:00",
@@ -283349,6 +283492,19 @@
       "Longitude": 16.335761
     },
     {
+      "Spieldatum": "2027-05-02T18:00:00",
+      "Heimmannschaft": "DSG Instyle FC",
+      "Gastmannschaft": "DSG O Jessas",
+      "Typ": "Männer",
+      "Liga": "DSG 2. Klasse",
+      "Spielort": "Nord Wien Platz",
+      "Spielort Straße": "Jedlersdorfer Platz 25",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.28306,
+      "Longitude": 16.409595
+    },
+    {
       "Spieldatum": "2027-05-02T21:59:00",
       "Heimmannschaft": "ASK Erlaa Torpedo 03",
       "Gastmannschaft": "Mariahilf",
@@ -283438,19 +283594,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.247288,
       "Longitude": 16.371731
-    },
-    {
-      "Spieldatum": "2027-05-02T21:59:00",
-      "Heimmannschaft": "A11 - R.Oberlaa",
-      "Gastmannschaft": "DSV Fortuna 05",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "Rapid Oberlaa",
-      "Spielort Straße": "Franzosenweg 34",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.139637,
-      "Longitude": 16.38679
     },
     {
       "Spieldatum": "2027-05-02T21:59:00",
@@ -288810,19 +288953,6 @@
     },
     {
       "Spieldatum": "2027-05-06T22:22:00",
-      "Heimmannschaft": "DSG Instyle FC",
-      "Gastmannschaft": "DSG O Jessas",
-      "Typ": "Männer",
-      "Liga": "DSG 2. Klasse",
-      "Spielort": "Nord Wien Platz",
-      "Spielort Straße": "Jedlersdorfer Platz 25",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.28306,
-      "Longitude": 16.409595
-    },
-    {
-      "Spieldatum": "2027-05-06T22:22:00",
       "Heimmannschaft": "DSG Latino Vienna City S.K.",
       "Gastmannschaft": "Dsg Panda",
       "Typ": "Männer",
@@ -289304,6 +289434,19 @@
     },
     {
       "Spieldatum": "2027-05-08T14:00:00",
+      "Heimmannschaft": "Gipsy Kings Vienna",
+      "Gastmannschaft": "Penarol Wien",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A",
+      "Spielort": "FavAC",
+      "Spielort Straße": "Kennerg. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.170987,
+      "Longitude": 16.382252
+    },
+    {
+      "Spieldatum": "2027-05-08T14:00:00",
       "Heimmannschaft": "Ober St.Veit",
       "Gastmannschaft": "Inzersdorf",
       "Typ": "Männer",
@@ -289366,6 +289509,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.269916,
       "Longitude": 16.3925
+    },
+    {
+      "Spieldatum": "2027-05-08T16:00:00",
+      "Heimmannschaft": "Gipsy Kings Vienna",
+      "Gastmannschaft": "Penarol Wien",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A Reserve",
+      "Spielort": "FavAC",
+      "Spielort Straße": "Kennerg. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.170987,
+      "Longitude": 16.382252
     },
     {
       "Spieldatum": "2027-05-08T16:00:00",
@@ -289626,19 +289782,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.239916,
       "Longitude": 16.377702
-    },
-    {
-      "Spieldatum": "2027-05-09T21:59:00",
-      "Heimmannschaft": "Gipsy Kings Vienna",
-      "Gastmannschaft": "Penarol Wien",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A Reserve",
-      "Spielort": "FavAC",
-      "Spielort Straße": "Kennerg. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.170987,
-      "Longitude": 16.382252
     },
     {
       "Spieldatum": "2027-05-09T21:59:00",
@@ -294751,19 +294894,6 @@
     },
     {
       "Spieldatum": "2027-05-09T23:59:00",
-      "Heimmannschaft": "Gipsy Kings Vienna",
-      "Gastmannschaft": "Penarol Wien",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A",
-      "Spielort": "FavAC",
-      "Spielort Straße": "Kennerg. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.170987,
-      "Longitude": 16.382252
-    },
-    {
-      "Spieldatum": "2027-05-09T23:59:00",
       "Heimmannschaft": "Margaretner AC",
       "Gastmannschaft": "Penzinger SV",
       "Typ": "Männer",
@@ -296880,6 +297010,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165093,
       "Longitude": 16.365973
+    },
+    {
+      "Spieldatum": "2027-05-22T12:00:00",
+      "Heimmannschaft": "DSG Instyle FC",
+      "Gastmannschaft": "Dsg Panda",
+      "Typ": "Männer",
+      "Liga": "DSG 2. Klasse",
+      "Spielort": "Nord Wien Platz",
+      "Spielort Straße": "Jedlersdorfer Platz 25",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.28306,
+      "Longitude": 16.409595
     },
     {
       "Spieldatum": "2027-05-22T12:00:00",
@@ -302577,19 +302720,6 @@
     },
     {
       "Spieldatum": "2027-05-27T22:22:00",
-      "Heimmannschaft": "DSG Instyle FC",
-      "Gastmannschaft": "Dsg Panda",
-      "Typ": "Männer",
-      "Liga": "DSG 2. Klasse",
-      "Spielort": "Nord Wien Platz",
-      "Spielort Straße": "Jedlersdorfer Platz 25",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.28306,
-      "Longitude": 16.409595
-    },
-    {
-      "Spieldatum": "2027-05-27T22:22:00",
       "Heimmannschaft": "DSG Latino Vienna City S.K.",
       "Gastmannschaft": "DSG 1150 Allstars FC",
       "Typ": "Männer",
@@ -303240,6 +303370,19 @@
     },
     {
       "Spieldatum": "2027-05-30T12:00:00",
+      "Heimmannschaft": "Gipsy Kings Vienna",
+      "Gastmannschaft": "Penzinger SV",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A",
+      "Spielort": "FavAC",
+      "Spielort Straße": "Kennerg. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.170987,
+      "Longitude": 16.382252
+    },
+    {
+      "Spieldatum": "2027-05-30T12:00:00",
       "Heimmannschaft": "Dsg Celtic Hernals",
       "Gastmannschaft": "Dsg Neulandschule",
       "Typ": "Männer",
@@ -303276,6 +303419,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.269916,
       "Longitude": 16.3925
+    },
+    {
+      "Spieldatum": "2027-05-30T14:00:00",
+      "Heimmannschaft": "Gipsy Kings Vienna",
+      "Gastmannschaft": "Penzinger SV",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A Reserve",
+      "Spielort": "FavAC",
+      "Spielort Straße": "Kennerg. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.170987,
+      "Longitude": 16.382252
     },
     {
       "Spieldatum": "2027-05-30T15:30:00",
@@ -303320,19 +303476,6 @@
       "Spieldatum": "2027-05-30T18:00:00",
       "Heimmannschaft": "Polska",
       "Gastmannschaft": "Yellow Star",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A Reserve",
-      "Spielort": "FavAC",
-      "Spielort Straße": "Kennerg. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.170987,
-      "Longitude": 16.382252
-    },
-    {
-      "Spieldatum": "2027-05-30T21:59:00",
-      "Heimmannschaft": "Gipsy Kings Vienna",
-      "Gastmannschaft": "Penzinger SV",
       "Typ": "Männer",
       "Liga": "1.Klasse A Reserve",
       "Spielort": "FavAC",
@@ -307969,19 +308112,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.215234,
       "Longitude": 16.303975
-    },
-    {
-      "Spieldatum": "2027-05-30T23:59:00",
-      "Heimmannschaft": "Gipsy Kings Vienna",
-      "Gastmannschaft": "Penzinger SV",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A",
-      "Spielort": "FavAC",
-      "Spielort Straße": "Kennerg. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.170987,
-      "Longitude": 16.382252
     },
     {
       "Spieldatum": "2027-05-30T23:59:00",
@@ -312769,19 +312899,6 @@
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "Süssenbrunn",
-      "Gastmannschaft": "Wiener Akademik",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U9",
-      "Spielort": "Süssenbrunn",
-      "Spielort Straße": "Pehamg. 6",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.277874,
-      "Longitude": 16.491976
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
       "Heimmannschaft": "Wiener Viktoria",
       "Gastmannschaft": "Rennweger SV",
       "Typ": "Männer",
@@ -314406,6 +314523,32 @@
       "Longitude": 16.335761
     },
     {
+      "Spieldatum": "2027-06-13T12:00:00",
+      "Heimmannschaft": "Gipsy Kings Vienna",
+      "Gastmannschaft": "Vienna 2016",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A",
+      "Spielort": "FavAC",
+      "Spielort Straße": "Kennerg. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.170987,
+      "Longitude": 16.382252
+    },
+    {
+      "Spieldatum": "2027-06-13T14:00:00",
+      "Heimmannschaft": "Gipsy Kings Vienna",
+      "Gastmannschaft": "Vienna 2016",
+      "Typ": "Männer",
+      "Liga": "1.Klasse A Reserve",
+      "Spielort": "FavAC",
+      "Spielort Straße": "Kennerg. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.170987,
+      "Longitude": 16.382252
+    },
+    {
       "Spieldatum": "2027-06-13T16:00:00",
       "Heimmannschaft": "Polska",
       "Gastmannschaft": "ASK Erlaa Torpedo 03",
@@ -314422,19 +314565,6 @@
       "Spieldatum": "2027-06-13T18:00:00",
       "Heimmannschaft": "Polska",
       "Gastmannschaft": "ASK Erlaa Torpedo 03",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A Reserve",
-      "Spielort": "FavAC",
-      "Spielort Straße": "Kennerg. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.170987,
-      "Longitude": 16.382252
-    },
-    {
-      "Spieldatum": "2027-06-13T21:59:00",
-      "Heimmannschaft": "Gipsy Kings Vienna",
-      "Gastmannschaft": "Vienna 2016",
       "Typ": "Männer",
       "Liga": "1.Klasse A Reserve",
       "Spielort": "FavAC",
@@ -314794,19 +314924,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.215234,
       "Longitude": 16.303975
-    },
-    {
-      "Spieldatum": "2027-06-13T23:59:00",
-      "Heimmannschaft": "Gipsy Kings Vienna",
-      "Gastmannschaft": "Vienna 2016",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A",
-      "Spielort": "FavAC",
-      "Spielort Straße": "Kennerg. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.170987,
-      "Longitude": 16.382252
     },
     {
       "Spieldatum": "2027-06-13T23:59:00",
