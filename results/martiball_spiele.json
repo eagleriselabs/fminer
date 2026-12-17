@@ -156575,7 +156575,7 @@
     {
       "Spieldatum": "2026-06-07T22:22:00",
       "Heimmannschaft": "Inzersdorf",
-      "Gastmannschaft": "FC Mauerwerk Immo",
+      "Gastmannschaft": "ASV 13 B",
       "Typ": "Männer",
       "Liga": "C-LIGA U12 C",
       "Spielort": "Gem.Wien Inzersdorf",
@@ -156588,7 +156588,7 @@
     {
       "Spieldatum": "2026-06-07T22:22:00",
       "Heimmannschaft": "Inzersdorf",
-      "Gastmannschaft": "ASV 13 B",
+      "Gastmannschaft": "FC Mauerwerk Immo",
       "Typ": "Männer",
       "Liga": "C-LIGA U12 C",
       "Spielort": "Gem.Wien Inzersdorf",
@@ -211641,19 +211641,6 @@
       "Longitude": 16.277243
     },
     {
-      "Spieldatum": "2026-10-31T11:45:00",
-      "Heimmannschaft": "ASV 13",
-      "Gastmannschaft": "Stadlau",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "ASVÖ 13",
-      "Spielort Straße": "Linienamtsg. 7",
-      "Spielort PLZ": 1130,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.163089,
-      "Longitude": 16.276184
-    },
-    {
       "Spieldatum": "2026-10-31T12:00:00",
       "Heimmannschaft": "DSG Going Toulouse",
       "Gastmannschaft": "DSG Inter Leopoldau",
@@ -211756,19 +211743,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.144813,
       "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2026-10-31T12:30:00",
-      "Heimmannschaft": "DSV Fortuna 05",
-      "Gastmannschaft": "NAC",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "Fortuna 05",
-      "Spielort Straße": "Krottenbachstr. 53",
-      "Spielort PLZ": 1190,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.240363,
-      "Longitude": 16.335761
     },
     {
       "Spieldatum": "2026-10-31T12:30:00",
@@ -212201,19 +212175,6 @@
     },
     {
       "Spieldatum": "2026-10-31T16:00:00",
-      "Heimmannschaft": "Sportunion Schönbrunn",
-      "Gastmannschaft": "Columbia Floridsdorf",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "Sportunion Schönbrunn",
-      "Spielort Straße": "Hervicusg. 13-15",
-      "Spielort PLZ": 1120,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.166628,
-      "Longitude": 16.304792
-    },
-    {
-      "Spieldatum": "2026-10-31T16:00:00",
       "Heimmannschaft": "Hellas Kagran A",
       "Gastmannschaft": "Wiener Viktoria",
       "Typ": "Männer",
@@ -212341,19 +212302,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.170987,
       "Longitude": 16.382252
-    },
-    {
-      "Spieldatum": "2026-10-31T17:00:00",
-      "Heimmannschaft": "Royal Persia",
-      "Gastmannschaft": "Ankerbrot",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "Donau",
-      "Spielort Straße": "Weissauweg 1",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.230013,
-      "Longitude": 16.421625
     },
     {
       "Spieldatum": "2026-10-31T17:00:00",
@@ -212653,19 +212601,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.170987,
       "Longitude": 16.382252
-    },
-    {
-      "Spieldatum": "2026-11-01T13:00:00",
-      "Heimmannschaft": "Ostbahn XI",
-      "Gastmannschaft": "Maccabi Wien",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "Ostbahn 11",
-      "Spielort Straße": "Hasenleitengasse 49",
-      "Spielort PLZ": 1110,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.164581,
-      "Longitude": 16.419164
     },
     {
       "Spieldatum": "2026-11-01T13:00:00",
@@ -221561,19 +221496,6 @@
     },
     {
       "Spieldatum": "2026-11-14T12:00:00",
-      "Heimmannschaft": "First Vienna FC 1894 B",
-      "Gastmannschaft": "Schwechat SV B",
-      "Typ": "Männer",
-      "Liga": "WFV-LIGA U11 B",
-      "Spielort": "First Vienna Football Campus",
-      "Spielort Straße": "Spielmanng. 8",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.242739,
-      "Longitude": 16.370454
-    },
-    {
-      "Spieldatum": "2026-11-14T12:00:00",
       "Heimmannschaft": "Post SV",
       "Gastmannschaft": "A XIII Auhof Center",
       "Typ": "Männer",
@@ -221664,19 +221586,6 @@
       "Longitude": 16.303975
     },
     {
-      "Spieldatum": "2026-11-14T12:30:00",
-      "Heimmannschaft": "Wiener Sport - Club B",
-      "Gastmannschaft": "TWL Elektra B",
-      "Typ": "Männer",
-      "Liga": "WFV-LIGA U11 B",
-      "Spielort": "Trainingszentrum Wr. Sportklub",
-      "Spielort Straße": "Erdbrustgasse 4-18",
-      "Spielort PLZ": 1160,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.215234,
-      "Longitude": 16.303975
-    },
-    {
       "Spieldatum": "2026-11-14T12:45:00",
       "Heimmannschaft": "Hirschstetten",
       "Gastmannschaft": "SC Großfeld",
@@ -221717,19 +221626,6 @@
     },
     {
       "Spieldatum": "2026-11-14T13:00:00",
-      "Heimmannschaft": "FCJ Alt - Ottakring",
-      "Gastmannschaft": "Aspern",
-      "Typ": "Männer",
-      "Liga": "Oberliga B",
-      "Spielort": "Kinkplatz - Austria 13",
-      "Spielort Straße": "Kinkplatz",
-      "Spielort PLZ": 1140,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.199991,
-      "Longitude": 16.276404
-    },
-    {
-      "Spieldatum": "2026-11-14T13:00:00",
       "Heimmannschaft": "KSC / FCB Donaustadt",
       "Gastmannschaft": "Elite",
       "Typ": "Männer",
@@ -221747,19 +221643,6 @@
       "Gastmannschaft": "LAC - Inter A",
       "Typ": "Männer",
       "Liga": "WFV-LIGA U11 A",
-      "Spielort": "Stadlau",
-      "Spielort Straße": "Erzherzog Karl Str. 108",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.230244,
-      "Longitude": 16.450798
-    },
-    {
-      "Spieldatum": "2026-11-14T13:00:00",
-      "Heimmannschaft": "Stadlau B",
-      "Gastmannschaft": "LAC - Inter B",
-      "Typ": "Männer",
-      "Liga": "WFV-LIGA U11 B",
       "Spielort": "Stadlau",
       "Spielort Straße": "Erzherzog Karl Str. 108",
       "Spielort PLZ": 1220,
@@ -221805,19 +221688,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.166628,
       "Longitude": 16.304792
-    },
-    {
-      "Spieldatum": "2026-11-14T14:00:00",
-      "Heimmannschaft": "Penarol Wien",
-      "Gastmannschaft": "Yellow Star",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A",
-      "Spielort": "Red Star Auto",
-      "Spielort Straße": "Kendlerstrasse 38",
-      "Spielort PLZ": 1160,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.20384,
-      "Longitude": 16.309532
     },
     {
       "Spieldatum": "2026-11-14T14:00:00",
@@ -222029,19 +221899,6 @@
     },
     {
       "Spieldatum": "2026-11-14T14:00:00",
-      "Heimmannschaft": "1.Simmeringer SC B",
-      "Gastmannschaft": "Slovan HAC C",
-      "Typ": "Männer",
-      "Liga": "WFV-LIGA U11 B",
-      "Spielort": "Simmering",
-      "Spielort Straße": "Simmeringer Hauptstr. 207-211",
-      "Spielort PLZ": 1110,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.165064,
-      "Longitude": 16.425843
-    },
-    {
-      "Spieldatum": "2026-11-14T14:00:00",
       "Heimmannschaft": "Wiener Viktoria",
       "Gastmannschaft": "Dynama*Dynamo Donau FC",
       "Typ": "Frauen",
@@ -222132,19 +221989,6 @@
       "Longitude": 16.365973
     },
     {
-      "Spieldatum": "2026-11-14T14:15:00",
-      "Heimmannschaft": "Süssenbrunn",
-      "Gastmannschaft": "Torin Adler",
-      "Typ": "Männer",
-      "Liga": "Oberliga B",
-      "Spielort": "Süssenbrunn",
-      "Spielort Straße": "Pehamg. 6",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.277874,
-      "Longitude": 16.491976
-    },
-    {
       "Spieldatum": "2026-11-14T14:30:00",
       "Heimmannschaft": "Essling",
       "Gastmannschaft": "Slovan HAC A",
@@ -222198,19 +222042,6 @@
     },
     {
       "Spieldatum": "2026-11-14T15:00:00",
-      "Heimmannschaft": "Gipsy Kings Vienna",
-      "Gastmannschaft": "ASK Erlaa Torpedo 03",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A",
-      "Spielort": "FavAC",
-      "Spielort Straße": "Kennerg. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.170987,
-      "Longitude": 16.382252
-    },
-    {
-      "Spieldatum": "2026-11-14T15:00:00",
       "Heimmannschaft": "ASV 13 A",
       "Gastmannschaft": "Dinamo Helfort",
       "Typ": "Männer",
@@ -222250,45 +222081,6 @@
     },
     {
       "Spieldatum": "2026-11-14T15:00:00",
-      "Heimmannschaft": "Hirschstetten",
-      "Gastmannschaft": "SC Großfeld",
-      "Typ": "Männer",
-      "Liga": "Oberliga B",
-      "Spielort": "WFV-22 Hirschstetten",
-      "Spielort Straße": "Oberfeldgasse 41",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.241394,
-      "Longitude": 16.473635
-    },
-    {
-      "Spieldatum": "2026-11-14T15:00:00",
-      "Heimmannschaft": "Marswiese",
-      "Gastmannschaft": "SR Donaufeld 1b",
-      "Typ": "Männer",
-      "Liga": "Oberliga B",
-      "Spielort": "Marswiese",
-      "Spielort Straße": "Neuwaldegger Str. 57a",
-      "Spielort PLZ": 1170,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.240031,
-      "Longitude": 16.277565
-    },
-    {
-      "Spieldatum": "2026-11-14T15:00:00",
-      "Heimmannschaft": "UFK Schwemm",
-      "Gastmannschaft": "Donau 1b",
-      "Typ": "Männer",
-      "Liga": "Oberliga B",
-      "Spielort": "Union Landhaus",
-      "Spielort Straße": "Jochbergengasse",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.279498,
-      "Longitude": 16.40318
-    },
-    {
-      "Spieldatum": "2026-11-14T15:00:00",
       "Heimmannschaft": "FCJ Alt - Ottakring",
       "Gastmannschaft": "Aspern",
       "Typ": "Männer",
@@ -222312,19 +222104,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.166628,
       "Longitude": 16.304792
-    },
-    {
-      "Spieldatum": "2026-11-14T15:15:00",
-      "Heimmannschaft": "KSC / FCB Donaustadt",
-      "Gastmannschaft": "Elite",
-      "Typ": "Männer",
-      "Liga": "Oberliga B",
-      "Spielort": "Donaustadt - Gemeinde Wien 22",
-      "Spielort Straße": "Am Langen Felde 60",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.250398,
-      "Longitude": 16.449018
     },
     {
       "Spieldatum": "2026-11-14T15:30:00",
@@ -222624,19 +222403,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.242739,
       "Longitude": 16.370454
-    },
-    {
-      "Spieldatum": "2026-11-14T17:00:00",
-      "Heimmannschaft": "Besa Wien",
-      "Gastmannschaft": "Vienna 2016",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A",
-      "Spielort": "FavAC",
-      "Spielort Straße": "Kennerg. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.170987,
-      "Longitude": 16.382252
     },
     {
       "Spieldatum": "2026-11-14T17:00:00",
@@ -223407,19 +223173,6 @@
     },
     {
       "Spieldatum": "2026-11-15T09:00:00",
-      "Heimmannschaft": "FAC Wien B",
-      "Gastmannschaft": "Donau B",
-      "Typ": "Männer",
-      "Liga": "WFV-LIGA U11 B",
-      "Spielort": "FAC-Platz",
-      "Spielort Straße": "Hopfengasse 8",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.269916,
-      "Longitude": 16.3925
-    },
-    {
-      "Spieldatum": "2026-11-15T09:00:00",
       "Heimmannschaft": "FK Austria Wien",
       "Gastmannschaft": "Red Star Penzing",
       "Typ": "Männer",
@@ -223992,19 +223745,6 @@
     },
     {
       "Spieldatum": "2026-11-15T11:00:00",
-      "Heimmannschaft": "Gartenstadt",
-      "Gastmannschaft": "Marianum",
-      "Typ": "Männer",
-      "Liga": "Oberliga B",
-      "Spielort": "ASKÖ XX",
-      "Spielort Straße": "Hopsagasse 5",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.247288,
-      "Longitude": 16.371731
-    },
-    {
-      "Spieldatum": "2026-11-15T11:00:00",
       "Heimmannschaft": "Altera Porta",
       "Gastmannschaft": "Elite B",
       "Typ": "Männer",
@@ -224236,19 +223976,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.214036,
       "Longitude": 16.519334
-    },
-    {
-      "Spieldatum": "2026-11-15T12:00:00",
-      "Heimmannschaft": "Margaretner AC",
-      "Gastmannschaft": "Mello Wien",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A",
-      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
-      "Spielort Straße": "Eibesbrunnergasse 13",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.16619991249413,
-      "Longitude": 16.336755752563477
     },
     {
       "Spieldatum": "2026-11-15T12:00:00",
@@ -225110,19 +224837,6 @@
     },
     {
       "Spieldatum": "2026-11-15T16:00:00",
-      "Heimmannschaft": "Polska",
-      "Gastmannschaft": "Penzinger SV",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A",
-      "Spielort": "FavAC",
-      "Spielort Straße": "Kennerg. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.170987,
-      "Longitude": 16.382252
-    },
-    {
-      "Spieldatum": "2026-11-15T16:00:00",
       "Heimmannschaft": "Patron Wien",
       "Gastmannschaft": "WBC - IX",
       "Typ": "Männer",
@@ -225367,19 +225081,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.19099,
       "Longitude": 16.408953
-    },
-    {
-      "Spieldatum": "2026-11-15T17:00:00",
-      "Heimmannschaft": "Srbija Wien",
-      "Gastmannschaft": "ESV Ottakring",
-      "Typ": "Männer",
-      "Liga": "1.Klasse A",
-      "Spielort": "Rennweg",
-      "Spielort Straße": "Grasbergerg. 18",
-      "Spielort PLZ": 1030,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.183499,
-      "Longitude": 16.398671
     },
     {
       "Spieldatum": "2026-11-15T17:00:00",
@@ -236315,19 +236016,6 @@
       "Longitude": 16.408953
     },
     {
-      "Spieldatum": "2026-12-13T18:00:00",
-      "Heimmannschaft": "DSG Semper Victoria",
-      "Gastmannschaft": "DSG Eventus Wien",
-      "Typ": "Männer",
-      "Liga": "DSG LIGA",
-      "Spielort": "LAC",
-      "Spielort Straße": "Baumg. 87",
-      "Spielort PLZ": 1030,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.19099,
-      "Longitude": 16.408953
-    },
-    {
       "Spieldatum": "2026-12-14T19:00:00",
       "Heimmannschaft": "DSG Südtirol 16",
       "Gastmannschaft": "DSG Sonntag 2012",
@@ -236588,6 +236276,19 @@
       "Longitude": 16.419164
     },
     {
+      "Spieldatum": "2027-02-13T14:00:00",
+      "Heimmannschaft": "Sportunion Mauer",
+      "Gastmannschaft": "TWL Elektra",
+      "Typ": "Männer",
+      "Liga": "\"Sport-Riss\" Wiener Landescup",
+      "Spielort": "Union Mauer",
+      "Spielort Straße": "Erhardg. 2",
+      "Spielort PLZ": 1230,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.155411,
+      "Longitude": 16.277243
+    },
+    {
       "Spieldatum": "2027-02-13T16:00:00",
       "Heimmannschaft": "Marswiese",
       "Gastmannschaft": "Schwechat SV",
@@ -236836,6 +236537,19 @@
     },
     {
       "Spieldatum": "2027-02-20T16:00:00",
+      "Heimmannschaft": "FC Bhf. Favoriten",
+      "Gastmannschaft": "1980 Wien",
+      "Typ": "Männer",
+      "Liga": "\"Sport-Riss\" Wiener Landescup",
+      "Spielort": "Rax-Platz",
+      "Spielort Straße": "Raxstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.165093,
+      "Longitude": 16.365973
+    },
+    {
+      "Spieldatum": "2027-02-20T16:00:00",
       "Heimmannschaft": "Marswiese",
       "Gastmannschaft": "Red Star Penzing",
       "Typ": "Männer",
@@ -236848,7 +236562,7 @@
       "Longitude": 16.277565
     },
     {
-      "Spieldatum": "2027-02-21T00:00:00",
+      "Spieldatum": "2027-02-20T16:15:00",
       "Heimmannschaft": "ASV 13",
       "Gastmannschaft": "SV Dinamo Helfort",
       "Typ": "Männer",
@@ -236875,19 +236589,6 @@
     },
     {
       "Spieldatum": "2027-02-21T00:00:00",
-      "Heimmannschaft": "FC Bhf. Favoriten",
-      "Gastmannschaft": "1980 Wien",
-      "Typ": "Männer",
-      "Liga": "\"Sport-Riss\" Wiener Landescup",
-      "Spielort": "Rax-Platz",
-      "Spielort Straße": "Raxstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.165093,
-      "Longitude": 16.365973
-    },
-    {
-      "Spieldatum": "2027-02-21T00:00:00",
       "Heimmannschaft": "FC Stadlau",
       "Gastmannschaft": "Post SV",
       "Typ": "Männer",
@@ -236911,19 +236612,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
-    },
-    {
-      "Spieldatum": "2027-02-21T00:00:00",
-      "Heimmannschaft": "Sportunion Mauer",
-      "Gastmannschaft": "TWL Elektra",
-      "Typ": "Männer",
-      "Liga": "\"Sport-Riss\" Wiener Landescup",
-      "Spielort": "Union Mauer",
-      "Spielort Straße": "Erhardg. 2",
-      "Spielort PLZ": 1230,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.155411,
-      "Longitude": 16.277243
     },
     {
       "Spieldatum": "2027-02-21T09:00:00",
@@ -237173,6 +236861,19 @@
       "Longitude": 16.311161
     },
     {
+      "Spieldatum": "2027-02-26T20:00:00",
+      "Heimmannschaft": "WAF pinova Telekom",
+      "Gastmannschaft": "A11 - R.Oberlaa",
+      "Typ": "Männer",
+      "Liga": "WFV-LIGA U18",
+      "Spielort": "WAF Gruabn",
+      "Spielort Straße": "Meldemannstr. 13",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.239916,
+      "Longitude": 16.377702
+    },
+    {
       "Spieldatum": "2027-02-27T09:30:00",
       "Heimmannschaft": "KSC / FCB Donaustadt",
       "Gastmannschaft": "Ostbahn XI",
@@ -237407,6 +237108,19 @@
       "Longitude": 16.305012
     },
     {
+      "Spieldatum": "2027-02-28T09:00:00",
+      "Heimmannschaft": "WAF pinova Telekom",
+      "Gastmannschaft": "Gerasdorf Stammersdorf",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga U23",
+      "Spielort": "WAF Gruabn",
+      "Spielort Straße": "Meldemannstr. 13",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.239916,
+      "Longitude": 16.377702
+    },
+    {
       "Spieldatum": "2027-02-28T10:00:00",
       "Heimmannschaft": "A XIII Auhof Center",
       "Gastmannschaft": "Schwechat SV",
@@ -237431,6 +237145,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.204405,
       "Longitude": 16.305012
+    },
+    {
+      "Spieldatum": "2027-02-28T11:15:00",
+      "Heimmannschaft": "WAF pinova Telekom",
+      "Gastmannschaft": "SV Gerasdorf Stammersdorf",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga",
+      "Spielort": "WAF Gruabn",
+      "Spielort Straße": "Meldemannstr. 13",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.239916,
+      "Longitude": 16.377702
+    },
+    {
+      "Spieldatum": "2027-02-28T11:30:00",
+      "Heimmannschaft": "Maccabi Wien",
+      "Gastmannschaft": "A11 - R.Oberlaa",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga",
+      "Spielort": "Körner Trainingszentrum powered by Varta",
+      "Spielort Straße": "Josef Fritsch Weg 2-4",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.207304,
+      "Longitude": 16.428909
     },
     {
       "Spieldatum": "2027-02-28T12:00:00",
@@ -237483,6 +237223,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.141549296954906,
       "Longitude": 16.3216495513916
+    },
+    {
+      "Spieldatum": "2027-02-28T14:00:00",
+      "Heimmannschaft": "Maccabi Wien",
+      "Gastmannschaft": "A11 - R.Oberlaa",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga U23",
+      "Spielort": "Körner Trainingszentrum powered by Varta",
+      "Spielort Straße": "Josef Fritsch Weg 2-4",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.207304,
+      "Longitude": 16.428909
     },
     {
       "Spieldatum": "2027-02-28T14:00:00",
@@ -237577,19 +237330,6 @@
     },
     {
       "Spieldatum": "2027-02-28T21:59:00",
-      "Heimmannschaft": "Maccabi Wien",
-      "Gastmannschaft": "A11 - R.Oberlaa",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "Körner Trainingszentrum powered by Varta",
-      "Spielort Straße": "Josef Fritsch Weg 2-4",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.207304,
-      "Longitude": 16.428909
-    },
-    {
-      "Spieldatum": "2027-02-28T21:59:00",
       "Heimmannschaft": "Sportunion Schönbrunn",
       "Gastmannschaft": "Mannswörth",
       "Typ": "Männer",
@@ -237639,19 +237379,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.241765,
       "Longitude": 16.444089
-    },
-    {
-      "Spieldatum": "2027-02-28T21:59:00",
-      "Heimmannschaft": "WAF pinova Telekom",
-      "Gastmannschaft": "Gerasdorf Stammersdorf",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga U23",
-      "Spielort": "WAF Gruabn",
-      "Spielort Straße": "Meldemannstr. 13",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.239916,
-      "Longitude": 16.377702
     },
     {
       "Spieldatum": "2027-02-28T22:22:00",
@@ -238760,19 +238487,6 @@
     },
     {
       "Spieldatum": "2027-02-28T22:22:00",
-      "Heimmannschaft": "WAF pinova Telekom",
-      "Gastmannschaft": "A11 - R.Oberlaa",
-      "Typ": "Männer",
-      "Liga": "WFV-LIGA U18",
-      "Spielort": "WAF Gruabn",
-      "Spielort Straße": "Meldemannstr. 13",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.239916,
-      "Longitude": 16.377702
-    },
-    {
-      "Spieldatum": "2027-02-28T22:22:00",
       "Heimmannschaft": "Wiener Sport - Club B",
       "Gastmannschaft": "Sportunion Mauer",
       "Typ": "Männer",
@@ -239007,19 +238721,6 @@
     },
     {
       "Spieldatum": "2027-02-28T23:59:00",
-      "Heimmannschaft": "Maccabi Wien",
-      "Gastmannschaft": "A11 - R.Oberlaa",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga",
-      "Spielort": "Körner Trainingszentrum powered by Varta",
-      "Spielort Straße": "Josef Fritsch Weg 2-4",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.207304,
-      "Longitude": 16.428909
-    },
-    {
-      "Spieldatum": "2027-02-28T23:59:00",
       "Heimmannschaft": "Sportunion Schönbrunn",
       "Gastmannschaft": "SC Mannswörth",
       "Typ": "Männer",
@@ -239069,19 +238770,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.241765,
       "Longitude": 16.444089
-    },
-    {
-      "Spieldatum": "2027-02-28T23:59:00",
-      "Heimmannschaft": "WAF pinova Telekom",
-      "Gastmannschaft": "SV Gerasdorf Stammersdorf",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga",
-      "Spielort": "WAF Gruabn",
-      "Spielort Straße": "Meldemannstr. 13",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.239916,
-      "Longitude": 16.377702
     },
     {
       "Spieldatum": "2027-03-02T16:45:00",
@@ -240060,6 +239748,19 @@
     },
     {
       "Spieldatum": "2027-03-06T16:00:00",
+      "Heimmannschaft": "WAF pinova Telekom",
+      "Gastmannschaft": "SR Donaufeld",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U15",
+      "Spielort": "WAF Gruabn",
+      "Spielort Straße": "Meldemannstr. 13",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.239916,
+      "Longitude": 16.377702
+    },
+    {
+      "Spieldatum": "2027-03-06T16:00:00",
       "Heimmannschaft": "Ober St.Veit",
       "Gastmannschaft": "FCK Wien",
       "Typ": "Männer",
@@ -240176,6 +239877,19 @@
       "Longitude": 16.309532
     },
     {
+      "Spieldatum": "2027-03-07T09:00:00",
+      "Heimmannschaft": "WAF pinova Telekom",
+      "Gastmannschaft": "1980 Wien",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga U23",
+      "Spielort": "WAF Gruabn",
+      "Spielort Straße": "Meldemannstr. 13",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.239916,
+      "Longitude": 16.377702
+    },
+    {
       "Spieldatum": "2027-03-07T10:30:00",
       "Heimmannschaft": "DSV Fortuna 05",
       "Gastmannschaft": "Maccabi Wien",
@@ -240200,6 +239914,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165093,
       "Longitude": 16.365973
+    },
+    {
+      "Spieldatum": "2027-03-07T11:15:00",
+      "Heimmannschaft": "WAF pinova Telekom",
+      "Gastmannschaft": "1980 Wien",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga",
+      "Spielort": "WAF Gruabn",
+      "Spielort Straße": "Meldemannstr. 13",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.239916,
+      "Longitude": 16.377702
     },
     {
       "Spieldatum": "2027-03-07T12:30:00",
@@ -240644,19 +240371,6 @@
       "Longitude": 16.32412
     },
     {
-      "Spieldatum": "2027-03-07T21:59:00",
-      "Heimmannschaft": "WAF pinova Telekom",
-      "Gastmannschaft": "1980 Wien",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga U23",
-      "Spielort": "WAF Gruabn",
-      "Spielort Straße": "Meldemannstr. 13",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.239916,
-      "Longitude": 16.377702
-    },
-    {
       "Spieldatum": "2027-03-07T22:22:00",
       "Heimmannschaft": "ASV 13",
       "Gastmannschaft": "Marswiese",
@@ -240694,19 +240408,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.170987,
       "Longitude": 16.382252
-    },
-    {
-      "Spieldatum": "2027-03-07T22:22:00",
-      "Heimmannschaft": "WAF pinova Telekom",
-      "Gastmannschaft": "SR Donaufeld",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U15",
-      "Spielort": "WAF Gruabn",
-      "Spielort Straße": "Meldemannstr. 13",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.239916,
-      "Longitude": 16.377702
     },
     {
       "Spieldatum": "2027-03-07T22:22:00",
@@ -242113,19 +241814,6 @@
       "Longitude": 16.310258
     },
     {
-      "Spieldatum": "2027-03-07T23:59:00",
-      "Heimmannschaft": "WAF pinova Telekom",
-      "Gastmannschaft": "1980 Wien",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga",
-      "Spielort": "WAF Gruabn",
-      "Spielort Straße": "Meldemannstr. 13",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.239916,
-      "Longitude": 16.377702
-    },
-    {
       "Spieldatum": "2027-03-08T19:45:00",
       "Heimmannschaft": "DSG Magic Unicorns",
       "Gastmannschaft": "DSG Vienna Internationals",
@@ -242906,6 +242594,19 @@
       "Longitude": 16.449018
     },
     {
+      "Spieldatum": "2027-03-12T20:00:00",
+      "Heimmannschaft": "WAF pinova Telekom",
+      "Gastmannschaft": "Columbia Floridsdorf",
+      "Typ": "Männer",
+      "Liga": "WFV-LIGA U18",
+      "Spielort": "WAF Gruabn",
+      "Spielort Straße": "Meldemannstr. 13",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.239916,
+      "Longitude": 16.377702
+    },
+    {
       "Spieldatum": "2027-03-13T09:00:00",
       "Heimmannschaft": "KSC / FCB Donaustadt",
       "Gastmannschaft": "1980 Wien",
@@ -243336,6 +243037,19 @@
     },
     {
       "Spieldatum": "2027-03-14T10:00:00",
+      "Heimmannschaft": "First Vienna FC 1894 G",
+      "Gastmannschaft": "Altera Porta G",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 E",
+      "Spielort": "Naturarena Hohe Warte",
+      "Spielort Straße": "Klabundgasse",
+      "Spielort PLZ": 1190,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.247428,
+      "Longitude": 16.359464
+    },
+    {
+      "Spieldatum": "2027-03-14T10:00:00",
       "Heimmannschaft": "FAC Wien B",
       "Gastmannschaft": "TWL Elektra B",
       "Typ": "Männer",
@@ -243372,6 +243086,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.204405,
       "Longitude": 16.305012
+    },
+    {
+      "Spieldatum": "2027-03-14T11:30:00",
+      "Heimmannschaft": "Maccabi Wien",
+      "Gastmannschaft": "SV Essling",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga",
+      "Spielort": "Körner Trainingszentrum powered by Varta",
+      "Spielort Straße": "Josef Fritsch Weg 2-4",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.207304,
+      "Longitude": 16.428909
     },
     {
       "Spieldatum": "2027-03-14T12:00:00",
@@ -243489,6 +243216,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.170987,
       "Longitude": 16.382252
+    },
+    {
+      "Spieldatum": "2027-03-14T14:00:00",
+      "Heimmannschaft": "Maccabi Wien",
+      "Gastmannschaft": "Essling",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga U23",
+      "Spielort": "Körner Trainingszentrum powered by Varta",
+      "Spielort Straße": "Josef Fritsch Weg 2-4",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.207304,
+      "Longitude": 16.428909
     },
     {
       "Spieldatum": "2027-03-14T14:00:00",
@@ -243723,19 +243463,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.16619991249413,
       "Longitude": 16.336755752563477
-    },
-    {
-      "Spieldatum": "2027-03-14T21:59:00",
-      "Heimmannschaft": "Maccabi Wien",
-      "Gastmannschaft": "Essling",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "Körner Trainingszentrum powered by Varta",
-      "Spielort Straße": "Josef Fritsch Weg 2-4",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.207304,
-      "Longitude": 16.428909
     },
     {
       "Spieldatum": "2027-03-14T21:59:00",
@@ -245036,19 +244763,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.214871,
       "Longitude": 16.48207
-    },
-    {
-      "Spieldatum": "2027-03-14T22:22:00",
-      "Heimmannschaft": "First Vienna FC 1894 G",
-      "Gastmannschaft": "Altera Porta G",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U7 E",
-      "Spielort": "First Vienna Football Campus",
-      "Spielort Straße": "Spielmanng. 8",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.242739,
-      "Longitude": 16.370454
     },
     {
       "Spieldatum": "2027-03-14T22:22:00",
@@ -248224,19 +247938,6 @@
     },
     {
       "Spieldatum": "2027-03-14T22:22:00",
-      "Heimmannschaft": "WAF pinova Telekom",
-      "Gastmannschaft": "Columbia Floridsdorf",
-      "Typ": "Männer",
-      "Liga": "WFV-LIGA U18",
-      "Spielort": "WAF Gruabn",
-      "Spielort Straße": "Meldemannstr. 13",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.239916,
-      "Longitude": 16.377702
-    },
-    {
-      "Spieldatum": "2027-03-14T22:22:00",
       "Heimmannschaft": "First Vienna FC 1894 A",
       "Gastmannschaft": "Wiener Sport - Club A",
       "Typ": "Männer",
@@ -248572,19 +248273,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.230244,
       "Longitude": 16.450798
-    },
-    {
-      "Spieldatum": "2027-03-14T23:59:00",
-      "Heimmannschaft": "Maccabi Wien",
-      "Gastmannschaft": "SV Essling",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga",
-      "Spielort": "Körner Trainingszentrum powered by Varta",
-      "Spielort Straße": "Josef Fritsch Weg 2-4",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.207304,
-      "Longitude": 16.428909
     },
     {
       "Spieldatum": "2027-03-14T23:59:00",
@@ -250407,6 +250095,19 @@
       "Longitude": 16.309532
     },
     {
+      "Spieldatum": "2027-03-21T09:00:00",
+      "Heimmannschaft": "WAF pinova Telekom",
+      "Gastmannschaft": "Slovan HAC",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga U23",
+      "Spielort": "WAF Gruabn",
+      "Spielort Straße": "Meldemannstr. 13",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.239916,
+      "Longitude": 16.377702
+    },
+    {
       "Spieldatum": "2027-03-21T10:30:00",
       "Heimmannschaft": "Red Star Penzing",
       "Gastmannschaft": "Sportunion Mauer",
@@ -250418,6 +250119,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-03-21T11:15:00",
+      "Heimmannschaft": "WAF pinova Telekom",
+      "Gastmannschaft": "SK Slovan HAC",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga",
+      "Spielort": "WAF Gruabn",
+      "Spielort Straße": "Meldemannstr. 13",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.239916,
+      "Longitude": 16.377702
     },
     {
       "Spieldatum": "2027-03-21T12:00:00",
@@ -250925,19 +250639,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.241765,
       "Longitude": 16.444089
-    },
-    {
-      "Spieldatum": "2027-03-21T21:59:00",
-      "Heimmannschaft": "WAF pinova Telekom",
-      "Gastmannschaft": "Slovan HAC",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga U23",
-      "Spielort": "WAF Gruabn",
-      "Spielort Straße": "Meldemannstr. 13",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.239916,
-      "Longitude": 16.377702
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
@@ -253892,45 +253593,6 @@
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "FCJ Alt - Ottakring",
-      "Gastmannschaft": "ASK Erlaa Torpedo 03 B",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U16 B-TEAMS",
-      "Spielort": "Kinkplatz - Austria 13",
-      "Spielort Straße": "Kinkplatz",
-      "Spielort PLZ": 1140,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.199991,
-      "Longitude": 16.276404
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "FavAC B",
-      "Gastmannschaft": "Columbia Floridsdorf B",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U16 B-TEAMS",
-      "Spielort": "FavAC",
-      "Spielort Straße": "Kennerg. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.170987,
-      "Longitude": 16.382252
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "Marianum",
-      "Gastmannschaft": "DSG SUSA Vienna B",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U16 B-TEAMS",
-      "Spielort": "Post Sportanlage",
-      "Spielort Straße": "Roggendorfg. 2",
-      "Spielort PLZ": 1170,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.223531,
-      "Longitude": 16.32412
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
       "Heimmannschaft": "DSG Football School",
       "Gastmannschaft": "Süssenbrunn",
       "Typ": "Männer",
@@ -255516,19 +255178,6 @@
       "Longitude": 16.32412
     },
     {
-      "Spieldatum": "2027-03-21T23:59:00",
-      "Heimmannschaft": "WAF pinova Telekom",
-      "Gastmannschaft": "SK Slovan HAC",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga",
-      "Spielort": "WAF Gruabn",
-      "Spielort Straße": "Meldemannstr. 13",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.239916,
-      "Longitude": 16.377702
-    },
-    {
       "Spieldatum": "2027-03-27T15:00:00",
       "Heimmannschaft": "SV Wienerberg 1921",
       "Gastmannschaft": "Mattersburger Sportverein 2020",
@@ -255998,6 +255647,19 @@
     },
     {
       "Spieldatum": "2027-04-04T11:30:00",
+      "Heimmannschaft": "Maccabi Wien",
+      "Gastmannschaft": "NAC",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga",
+      "Spielort": "Körner Trainingszentrum powered by Varta",
+      "Spielort Straße": "Josef Fritsch Weg 2-4",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.207304,
+      "Longitude": 16.428909
+    },
+    {
+      "Spieldatum": "2027-04-04T11:30:00",
       "Heimmannschaft": "FAC Wien B",
       "Gastmannschaft": "ASK Erlaa Torpedo 03 B",
       "Typ": "Männer",
@@ -256099,6 +255761,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.170987,
       "Longitude": 16.382252
+    },
+    {
+      "Spieldatum": "2027-04-04T14:00:00",
+      "Heimmannschaft": "Maccabi Wien",
+      "Gastmannschaft": "NAC",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga U23",
+      "Spielort": "Körner Trainingszentrum powered by Varta",
+      "Spielort Straße": "Josef Fritsch Weg 2-4",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.207304,
+      "Longitude": 16.428909
     },
     {
       "Spieldatum": "2027-04-04T15:00:00",
@@ -256320,19 +255995,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.214036,
       "Longitude": 16.519334
-    },
-    {
-      "Spieldatum": "2027-04-04T21:59:00",
-      "Heimmannschaft": "Maccabi Wien",
-      "Gastmannschaft": "NAC",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "Körner Trainingszentrum powered by Varta",
-      "Spielort Straße": "Josef Fritsch Weg 2-4",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.207304,
-      "Longitude": 16.428909
     },
     {
       "Spieldatum": "2027-04-04T21:59:00",
@@ -261289,19 +260951,6 @@
     },
     {
       "Spieldatum": "2027-04-04T23:59:00",
-      "Heimmannschaft": "Maccabi Wien",
-      "Gastmannschaft": "NAC",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga",
-      "Spielort": "Körner Trainingszentrum powered by Varta",
-      "Spielort Straße": "Josef Fritsch Weg 2-4",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.207304,
-      "Longitude": 16.428909
-    },
-    {
-      "Spieldatum": "2027-04-04T23:59:00",
       "Heimmannschaft": "SV Essling",
       "Gastmannschaft": "Ankerbrot",
       "Typ": "Männer",
@@ -262537,6 +262186,19 @@
     },
     {
       "Spieldatum": "2027-04-09T20:00:00",
+      "Heimmannschaft": "WAF pinova Telekom",
+      "Gastmannschaft": "Slovan HAC",
+      "Typ": "Männer",
+      "Liga": "WFV-LIGA U18",
+      "Spielort": "WAF Gruabn",
+      "Spielort Straße": "Meldemannstr. 13",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.239916,
+      "Longitude": 16.377702
+    },
+    {
+      "Spieldatum": "2027-04-09T20:00:00",
       "Heimmannschaft": "Red Star Penzing",
       "Gastmannschaft": "Dinamo Helfort",
       "Typ": "Männer",
@@ -263147,6 +262809,19 @@
       "Longitude": 16.3396
     },
     {
+      "Spieldatum": "2027-04-11T09:00:00",
+      "Heimmannschaft": "WAF pinova Telekom",
+      "Gastmannschaft": "LAC - Inter",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga U23",
+      "Spielort": "WAF Gruabn",
+      "Spielort Straße": "Meldemannstr. 13",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.239916,
+      "Longitude": 16.377702
+    },
+    {
       "Spieldatum": "2027-04-11T10:00:00",
       "Heimmannschaft": "FAC Wien A",
       "Gastmannschaft": "SK Rapid",
@@ -263223,6 +262898,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165093,
       "Longitude": 16.365973
+    },
+    {
+      "Spieldatum": "2027-04-11T11:15:00",
+      "Heimmannschaft": "WAF pinova Telekom",
+      "Gastmannschaft": "LAC - Inter",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga",
+      "Spielort": "WAF Gruabn",
+      "Spielort Straße": "Meldemannstr. 13",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.239916,
+      "Longitude": 16.377702
     },
     {
       "Spieldatum": "2027-04-11T11:30:00",
@@ -263678,19 +263366,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.223531,
       "Longitude": 16.32412
-    },
-    {
-      "Spieldatum": "2027-04-11T21:59:00",
-      "Heimmannschaft": "WAF pinova Telekom",
-      "Gastmannschaft": "LAC - Inter",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga U23",
-      "Spielort": "WAF Gruabn",
-      "Spielort Straße": "Meldemannstr. 13",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.239916,
-      "Longitude": 16.377702
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
@@ -267802,19 +267477,6 @@
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "WAF pinova Telekom",
-      "Gastmannschaft": "Slovan HAC",
-      "Typ": "Männer",
-      "Liga": "WFV-LIGA U18",
-      "Spielort": "WAF Gruabn",
-      "Spielort Straße": "Meldemannstr. 13",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.239916,
-      "Longitude": 16.377702
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
       "Heimmannschaft": "Wiener Sport - Club B",
       "Gastmannschaft": "Dinamo Helfort",
       "Typ": "Männer",
@@ -268540,19 +268202,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.223531,
       "Longitude": 16.32412
-    },
-    {
-      "Spieldatum": "2027-04-11T23:59:00",
-      "Heimmannschaft": "WAF pinova Telekom",
-      "Gastmannschaft": "LAC - Inter",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga",
-      "Spielort": "WAF Gruabn",
-      "Spielort Straße": "Meldemannstr. 13",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.239916,
-      "Longitude": 16.377702
     },
     {
       "Spieldatum": "2027-04-12T20:15:00",
@@ -269660,6 +269309,19 @@
       "Longitude": 16.335761
     },
     {
+      "Spieldatum": "2027-04-18T11:30:00",
+      "Heimmannschaft": "Maccabi Wien",
+      "Gastmannschaft": "Ankerbrot",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga",
+      "Spielort": "Körner Trainingszentrum powered by Varta",
+      "Spielort Straße": "Josef Fritsch Weg 2-4",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.207304,
+      "Longitude": 16.428909
+    },
+    {
       "Spieldatum": "2027-04-18T11:45:00",
       "Heimmannschaft": "DSV Fortuna 05 B",
       "Gastmannschaft": "WAF pinova Telekom B",
@@ -269736,6 +269398,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240363,
       "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2027-04-18T14:00:00",
+      "Heimmannschaft": "Maccabi Wien",
+      "Gastmannschaft": "Ankerbrot",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga U23",
+      "Spielort": "Körner Trainingszentrum powered by Varta",
+      "Spielort Straße": "Josef Fritsch Weg 2-4",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.207304,
+      "Longitude": 16.428909
     },
     {
       "Spieldatum": "2027-04-18T14:00:00",
@@ -269957,19 +269632,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.214036,
       "Longitude": 16.519334
-    },
-    {
-      "Spieldatum": "2027-04-18T21:59:00",
-      "Heimmannschaft": "Maccabi Wien",
-      "Gastmannschaft": "Ankerbrot",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "Körner Trainingszentrum powered by Varta",
-      "Spielort Straße": "Josef Fritsch Weg 2-4",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.207304,
-      "Longitude": 16.428909
     },
     {
       "Spieldatum": "2027-04-18T21:59:00",
@@ -274692,19 +274354,6 @@
     },
     {
       "Spieldatum": "2027-04-18T23:59:00",
-      "Heimmannschaft": "Maccabi Wien",
-      "Gastmannschaft": "Ankerbrot",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga",
-      "Spielort": "Körner Trainingszentrum powered by Varta",
-      "Spielort Straße": "Josef Fritsch Weg 2-4",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.207304,
-      "Longitude": 16.428909
-    },
-    {
-      "Spieldatum": "2027-04-18T23:59:00",
       "Heimmannschaft": "NAC",
       "Gastmannschaft": "Columbia Floridsdorf",
       "Typ": "Männer",
@@ -275913,6 +275562,19 @@
       "Longitude": 16.311161
     },
     {
+      "Spieldatum": "2027-04-23T20:00:00",
+      "Heimmannschaft": "WAF pinova Telekom",
+      "Gastmannschaft": "LAC - Inter",
+      "Typ": "Männer",
+      "Liga": "WFV-LIGA U18",
+      "Spielort": "WAF Gruabn",
+      "Spielort Straße": "Meldemannstr. 13",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.239916,
+      "Longitude": 16.377702
+    },
+    {
       "Spieldatum": "2027-04-23T20:15:00",
       "Heimmannschaft": "DSG Wiener SK Lation",
       "Gastmannschaft": "DSG Nero Diavolo",
@@ -276498,6 +276160,19 @@
       "Longitude": 16.309532
     },
     {
+      "Spieldatum": "2027-04-25T09:00:00",
+      "Heimmannschaft": "WAF pinova Telekom",
+      "Gastmannschaft": "TWL Elektra",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga U23",
+      "Spielort": "WAF Gruabn",
+      "Spielort Straße": "Meldemannstr. 13",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.239916,
+      "Longitude": 16.377702
+    },
+    {
       "Spieldatum": "2027-04-25T10:00:00",
       "Heimmannschaft": "FAC Wien A",
       "Gastmannschaft": "Post SV A",
@@ -276548,6 +276223,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165093,
       "Longitude": 16.365973
+    },
+    {
+      "Spieldatum": "2027-04-25T11:15:00",
+      "Heimmannschaft": "WAF pinova Telekom",
+      "Gastmannschaft": "TWL Elektra",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga",
+      "Spielort": "WAF Gruabn",
+      "Spielort Straße": "Meldemannstr. 13",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.239916,
+      "Longitude": 16.377702
     },
     {
       "Spieldatum": "2027-04-25T11:30:00",
@@ -277016,19 +276704,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.223531,
       "Longitude": 16.32412
-    },
-    {
-      "Spieldatum": "2027-04-25T21:59:00",
-      "Heimmannschaft": "WAF pinova Telekom",
-      "Gastmannschaft": "TWL Elektra",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga U23",
-      "Spielort": "WAF Gruabn",
-      "Spielort Straße": "Meldemannstr. 13",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.239916,
-      "Longitude": 16.377702
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
@@ -281348,19 +281023,6 @@
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "WAF pinova Telekom",
-      "Gastmannschaft": "LAC - Inter",
-      "Typ": "Männer",
-      "Liga": "WFV-LIGA U18",
-      "Spielort": "WAF Gruabn",
-      "Spielort Straße": "Meldemannstr. 13",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.239916,
-      "Longitude": 16.377702
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
       "Heimmannschaft": "Wiener Sport - Club B",
       "Gastmannschaft": "Donau",
       "Typ": "Männer",
@@ -282086,19 +281748,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.223531,
       "Longitude": 16.32412
-    },
-    {
-      "Spieldatum": "2027-04-25T23:59:00",
-      "Heimmannschaft": "WAF pinova Telekom",
-      "Gastmannschaft": "TWL Elektra",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga",
-      "Spielort": "WAF Gruabn",
-      "Spielort Straße": "Meldemannstr. 13",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.239916,
-      "Longitude": 16.377702
     },
     {
       "Spieldatum": "2027-04-27T19:00:00",
@@ -283336,6 +282985,19 @@
       "Longitude": 16.365973
     },
     {
+      "Spieldatum": "2027-05-02T11:30:00",
+      "Heimmannschaft": "Maccabi Wien",
+      "Gastmannschaft": "Columbia Floridsdorf",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga",
+      "Spielort": "Körner Trainingszentrum powered by Varta",
+      "Spielort Straße": "Josef Fritsch Weg 2-4",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.207304,
+      "Longitude": 16.428909
+    },
+    {
       "Spieldatum": "2027-05-02T11:45:00",
       "Heimmannschaft": "DSV Fortuna 05 B",
       "Gastmannschaft": "Hellas Kagran B",
@@ -283399,6 +283061,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240363,
       "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2027-05-02T14:00:00",
+      "Heimmannschaft": "Maccabi Wien",
+      "Gastmannschaft": "Columbia Floridsdorf",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga U23",
+      "Spielort": "Körner Trainingszentrum powered by Varta",
+      "Spielort Straße": "Josef Fritsch Weg 2-4",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.207304,
+      "Longitude": 16.428909
     },
     {
       "Spieldatum": "2027-05-02T14:30:00",
@@ -283597,6 +283272,19 @@
     },
     {
       "Spieldatum": "2027-05-02T21:59:00",
+      "Heimmannschaft": "A11 - R.Oberlaa",
+      "Gastmannschaft": "DSV Fortuna 05",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga U23",
+      "Spielort": "Rapid Oberlaa",
+      "Spielort Straße": "Franzosenweg 34",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.139637,
+      "Longitude": 16.38679
+    },
+    {
+      "Spieldatum": "2027-05-02T21:59:00",
       "Heimmannschaft": "ASV 13",
       "Gastmannschaft": "Kapellerfeld",
       "Typ": "Männer",
@@ -283646,19 +283334,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.214036,
       "Longitude": 16.519334
-    },
-    {
-      "Spieldatum": "2027-05-02T21:59:00",
-      "Heimmannschaft": "Maccabi Wien",
-      "Gastmannschaft": "Columbia Floridsdorf",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "Körner Trainingszentrum powered by Varta",
-      "Spielort Straße": "Josef Fritsch Weg 2-4",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.207304,
-      "Longitude": 16.428909
     },
     {
       "Spieldatum": "2027-05-02T21:59:00",
@@ -288264,19 +287939,6 @@
     },
     {
       "Spieldatum": "2027-05-02T23:59:00",
-      "Heimmannschaft": "Maccabi Wien",
-      "Gastmannschaft": "Columbia Floridsdorf",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga",
-      "Spielort": "Körner Trainingszentrum powered by Varta",
-      "Spielort Straße": "Josef Fritsch Weg 2-4",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.207304,
-      "Longitude": 16.428909
-    },
-    {
-      "Spieldatum": "2027-05-02T23:59:00",
       "Heimmannschaft": "NAC",
       "Gastmannschaft": "Sportunion Schönbrunn",
       "Typ": "Männer",
@@ -289303,6 +288965,19 @@
       "Longitude": 16.3883313
     },
     {
+      "Spieldatum": "2027-05-07T20:00:00",
+      "Heimmannschaft": "WAF pinova Telekom",
+      "Gastmannschaft": "Schwechat SV",
+      "Typ": "Männer",
+      "Liga": "WFV-LIGA U18",
+      "Spielort": "WAF Gruabn",
+      "Spielort Straße": "Meldemannstr. 13",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.239916,
+      "Longitude": 16.377702
+    },
+    {
       "Spieldatum": "2027-05-08T09:00:00",
       "Heimmannschaft": "FAC Wien A",
       "Gastmannschaft": "LAC - Inter A",
@@ -289628,6 +289303,19 @@
       "Longitude": 16.3925
     },
     {
+      "Spieldatum": "2027-05-09T09:00:00",
+      "Heimmannschaft": "WAF pinova Telekom",
+      "Gastmannschaft": "Red Star Penzing",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga U23",
+      "Spielort": "WAF Gruabn",
+      "Spielort Straße": "Meldemannstr. 13",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.239916,
+      "Longitude": 16.377702
+    },
+    {
       "Spieldatum": "2027-05-09T10:00:00",
       "Heimmannschaft": "FAC Wien B",
       "Gastmannschaft": "Dinamo Helfort B",
@@ -289652,6 +289340,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.269916,
       "Longitude": 16.3925
+    },
+    {
+      "Spieldatum": "2027-05-09T11:15:00",
+      "Heimmannschaft": "WAF pinova Telekom",
+      "Gastmannschaft": "Red Star Penzing",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga",
+      "Spielort": "WAF Gruabn",
+      "Spielort Straße": "Meldemannstr. 13",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.239916,
+      "Longitude": 16.377702
     },
     {
       "Spieldatum": "2027-05-09T11:30:00",
@@ -290029,19 +289730,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.241765,
       "Longitude": 16.444089
-    },
-    {
-      "Spieldatum": "2027-05-09T21:59:00",
-      "Heimmannschaft": "WAF pinova Telekom",
-      "Gastmannschaft": "Red Star Penzing",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga U23",
-      "Spielort": "WAF Gruabn",
-      "Spielort Straße": "Meldemannstr. 13",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.239916,
-      "Longitude": 16.377702
     },
     {
       "Spieldatum": "2027-05-09T22:22:00",
@@ -294660,19 +294348,6 @@
     },
     {
       "Spieldatum": "2027-05-09T22:22:00",
-      "Heimmannschaft": "WAF pinova Telekom",
-      "Gastmannschaft": "Schwechat SV",
-      "Typ": "Männer",
-      "Liga": "WFV-LIGA U18",
-      "Spielort": "WAF Gruabn",
-      "Spielort Straße": "Meldemannstr. 13",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.239916,
-      "Longitude": 16.377702
-    },
-    {
-      "Spieldatum": "2027-05-09T22:22:00",
       "Heimmannschaft": "Wiener Sport - Club B",
       "Gastmannschaft": "TWL Elektra A",
       "Typ": "Männer",
@@ -295411,19 +295086,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.223531,
       "Longitude": 16.32412
-    },
-    {
-      "Spieldatum": "2027-05-09T23:59:00",
-      "Heimmannschaft": "WAF pinova Telekom",
-      "Gastmannschaft": "Red Star Penzing",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga",
-      "Spielort": "WAF Gruabn",
-      "Spielort Straße": "Meldemannstr. 13",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.239916,
-      "Longitude": 16.377702
     },
     {
       "Spieldatum": "2027-05-12T18:45:00",
@@ -296258,6 +295920,32 @@
       "Longitude": 16.324931
     },
     {
+      "Spieldatum": "2027-05-16T09:00:00",
+      "Heimmannschaft": "WAF pinova Telekom",
+      "Gastmannschaft": "Hellas Kagran",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga U23",
+      "Spielort": "WAF Gruabn",
+      "Spielort Straße": "Meldemannstr. 13",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.239916,
+      "Longitude": 16.377702
+    },
+    {
+      "Spieldatum": "2027-05-16T11:15:00",
+      "Heimmannschaft": "WAF pinova Telekom",
+      "Gastmannschaft": "Hellas Kagran",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga",
+      "Spielort": "WAF Gruabn",
+      "Spielort Straße": "Meldemannstr. 13",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.239916,
+      "Longitude": 16.377702
+    },
+    {
       "Spieldatum": "2027-05-16T21:59:00",
       "Heimmannschaft": "A11 - R.Oberlaa",
       "Gastmannschaft": "Cro - Vienna",
@@ -296386,19 +296074,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.204405,
       "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2027-05-16T21:59:00",
-      "Heimmannschaft": "WAF pinova Telekom",
-      "Gastmannschaft": "Hellas Kagran",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga U23",
-      "Spielort": "WAF Gruabn",
-      "Spielort Straße": "Meldemannstr. 13",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.239916,
-      "Longitude": 16.377702
     },
     {
       "Spieldatum": "2027-05-16T22:22:00",
@@ -296596,19 +296271,6 @@
       "Longitude": 16.305012
     },
     {
-      "Spieldatum": "2027-05-16T23:59:00",
-      "Heimmannschaft": "WAF pinova Telekom",
-      "Gastmannschaft": "Hellas Kagran",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga",
-      "Spielort": "WAF Gruabn",
-      "Spielort Straße": "Meldemannstr. 13",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.239916,
-      "Longitude": 16.377702
-    },
-    {
       "Spieldatum": "2027-05-17T00:00:00",
       "Heimmannschaft": "SK Rapid II",
       "Gastmannschaft": "SV Austria Salzburg",
@@ -296737,6 +296399,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240031,
       "Longitude": 16.277565
+    },
+    {
+      "Spieldatum": "2027-05-21T20:00:00",
+      "Heimmannschaft": "WAF pinova Telekom",
+      "Gastmannschaft": "Red Star Penzing",
+      "Typ": "Männer",
+      "Liga": "WFV-LIGA U18",
+      "Spielort": "WAF Gruabn",
+      "Spielort Straße": "Meldemannstr. 13",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.239916,
+      "Longitude": 16.377702
     },
     {
       "Spieldatum": "2027-05-21T20:00:00",
@@ -296908,6 +296583,19 @@
       "Longitude": 16.365973
     },
     {
+      "Spieldatum": "2027-05-22T10:00:00",
+      "Heimmannschaft": "First Vienna FC 1894 G",
+      "Gastmannschaft": "Ostbahn XI",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 E",
+      "Spielort": "Naturarena Hohe Warte",
+      "Spielort Straße": "Klabundgasse",
+      "Spielort PLZ": 1190,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.247428,
+      "Longitude": 16.359464
+    },
+    {
       "Spieldatum": "2027-05-22T10:30:00",
       "Heimmannschaft": "DSV Fortuna 05 A",
       "Gastmannschaft": "Hellas Kagran A",
@@ -297010,6 +296698,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165093,
       "Longitude": 16.365973
+    },
+    {
+      "Spieldatum": "2027-05-22T11:30:00",
+      "Heimmannschaft": "First Vienna FC 1894",
+      "Gastmannschaft": "Wiener Viktoria",
+      "Typ": "Männer",
+      "Liga": "WFV Mädchenliga U10",
+      "Spielort": "Naturarena Hohe Warte",
+      "Spielort Straße": "Klabundgasse",
+      "Spielort PLZ": 1190,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.247428,
+      "Longitude": 16.359464
     },
     {
       "Spieldatum": "2027-05-22T12:00:00",
@@ -297467,6 +297168,19 @@
       "Longitude": 16.365973
     },
     {
+      "Spieldatum": "2027-05-23T11:30:00",
+      "Heimmannschaft": "Maccabi Wien",
+      "Gastmannschaft": "SC Ostbahn XI",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga",
+      "Spielort": "Körner Trainingszentrum powered by Varta",
+      "Spielort Straße": "Josef Fritsch Weg 2-4",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.207304,
+      "Longitude": 16.428909
+    },
+    {
       "Spieldatum": "2027-05-23T12:00:00",
       "Heimmannschaft": "DSG Dynama*Dynamo Donau FC",
       "Gastmannschaft": "DSG Ukraina Wien SKV",
@@ -297556,6 +297270,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.157919,
       "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-05-23T14:00:00",
+      "Heimmannschaft": "Maccabi Wien",
+      "Gastmannschaft": "Ostbahn XI",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga U23",
+      "Spielort": "Körner Trainingszentrum powered by Varta",
+      "Spielort Straße": "Josef Fritsch Weg 2-4",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.207304,
+      "Longitude": 16.428909
     },
     {
       "Spieldatum": "2027-05-23T14:30:00",
@@ -297790,19 +297517,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.214036,
       "Longitude": 16.519334
-    },
-    {
-      "Spieldatum": "2027-05-23T21:59:00",
-      "Heimmannschaft": "Maccabi Wien",
-      "Gastmannschaft": "Ostbahn XI",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "Körner Trainingszentrum powered by Varta",
-      "Spielort Straße": "Josef Fritsch Weg 2-4",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.207304,
-      "Longitude": 16.428909
     },
     {
       "Spieldatum": "2027-05-23T21:59:00",
@@ -298817,19 +298531,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.22455828667249,
       "Longitude": 16.511904001235962
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "First Vienna FC 1894 G",
-      "Gastmannschaft": "Ostbahn XI",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U7 E",
-      "Spielort": "First Vienna Football Campus",
-      "Spielort Straße": "Spielmanng. 8",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.242739,
-      "Longitude": 16.370454
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
@@ -301732,19 +301433,6 @@
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "WAF pinova Telekom",
-      "Gastmannschaft": "Red Star Penzing",
-      "Typ": "Männer",
-      "Liga": "WFV-LIGA U18",
-      "Spielort": "WAF Gruabn",
-      "Spielort Straße": "Meldemannstr. 13",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.239916,
-      "Longitude": 16.377702
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
       "Heimmannschaft": "Wiener Sport - Club B",
       "Gastmannschaft": "1.Simmeringer SC",
       "Typ": "Männer",
@@ -301877,19 +301565,6 @@
       "Spieldatum": "2027-05-23T23:00:00",
       "Heimmannschaft": "DSG Pötzleinsdorf 1.SC",
       "Gastmannschaft": "ASK Erlaa Torpedo 03",
-      "Typ": "Männer",
-      "Liga": "WFV Mädchenliga U10",
-      "Spielort": "First Vienna Football Campus",
-      "Spielort Straße": "Spielmanng. 8",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.242739,
-      "Longitude": 16.370454
-    },
-    {
-      "Spieldatum": "2027-05-23T23:00:00",
-      "Heimmannschaft": "First Vienna FC 1894",
-      "Gastmannschaft": "Wiener Viktoria",
       "Typ": "Männer",
       "Liga": "WFV Mädchenliga U10",
       "Spielort": "First Vienna Football Campus",
@@ -302067,19 +301742,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.230244,
       "Longitude": 16.450798
-    },
-    {
-      "Spieldatum": "2027-05-23T23:59:00",
-      "Heimmannschaft": "Maccabi Wien",
-      "Gastmannschaft": "SC Ostbahn XI",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga",
-      "Spielort": "Körner Trainingszentrum powered by Varta",
-      "Spielort Straße": "Josef Fritsch Weg 2-4",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.207304,
-      "Longitude": 16.428909
     },
     {
       "Spieldatum": "2027-05-23T23:59:00",
@@ -309090,6 +308752,19 @@
     },
     {
       "Spieldatum": "2027-06-04T20:00:00",
+      "Heimmannschaft": "WAF pinova Telekom",
+      "Gastmannschaft": "Wiener Sport - Club B",
+      "Typ": "Männer",
+      "Liga": "WFV-LIGA U18",
+      "Spielort": "WAF Gruabn",
+      "Spielort Straße": "Meldemannstr. 13",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.239916,
+      "Longitude": 16.377702
+    },
+    {
+      "Spieldatum": "2027-06-04T20:00:00",
       "Heimmannschaft": "Red Star Penzing",
       "Gastmannschaft": "Sportunion Mauer",
       "Typ": "Männer",
@@ -309362,6 +309037,19 @@
       "Longitude": 16.365973
     },
     {
+      "Spieldatum": "2027-06-05T11:30:00",
+      "Heimmannschaft": "WAF pinova Telekom",
+      "Gastmannschaft": "Schwechat SV",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga U23",
+      "Spielort": "WAF Gruabn",
+      "Spielort Straße": "Meldemannstr. 13",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.239916,
+      "Longitude": 16.377702
+    },
+    {
       "Spieldatum": "2027-06-05T12:00:00",
       "Heimmannschaft": "Red Star Penzing",
       "Gastmannschaft": "First Vienna FC 1894",
@@ -309516,6 +309204,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.163089,
       "Longitude": 16.276184
+    },
+    {
+      "Spieldatum": "2027-06-05T14:00:00",
+      "Heimmannschaft": "WAF pinova Telekom",
+      "Gastmannschaft": "SV Schwechat",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga",
+      "Spielort": "WAF Gruabn",
+      "Spielort Straße": "Meldemannstr. 13",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.239916,
+      "Longitude": 16.377702
     },
     {
       "Spieldatum": "2027-06-05T14:15:00",
@@ -309818,6 +309519,19 @@
     },
     {
       "Spieldatum": "2027-06-06T11:30:00",
+      "Heimmannschaft": "Maccabi Wien",
+      "Gastmannschaft": "Sportunion Schönbrunn",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga",
+      "Spielort": "Körner Trainingszentrum powered by Varta",
+      "Spielort Straße": "Josef Fritsch Weg 2-4",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.207304,
+      "Longitude": 16.428909
+    },
+    {
+      "Spieldatum": "2027-06-06T11:30:00",
       "Heimmannschaft": "Wienerberg 1921 A",
       "Gastmannschaft": "SR Donaufeld A",
       "Typ": "Männer",
@@ -309893,6 +309607,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165093,
       "Longitude": 16.365973
+    },
+    {
+      "Spieldatum": "2027-06-06T14:00:00",
+      "Heimmannschaft": "Maccabi Wien",
+      "Gastmannschaft": "Sportunion Schönbrunn",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga U23",
+      "Spielort": "Körner Trainingszentrum powered by Varta",
+      "Spielort Straße": "Josef Fritsch Weg 2-4",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.207304,
+      "Longitude": 16.428909
     },
     {
       "Spieldatum": "2027-06-06T14:00:00",
@@ -310117,19 +309844,6 @@
     },
     {
       "Spieldatum": "2027-06-06T21:59:00",
-      "Heimmannschaft": "Maccabi Wien",
-      "Gastmannschaft": "Sportunion Schönbrunn",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "Körner Trainingszentrum powered by Varta",
-      "Spielort Straße": "Josef Fritsch Weg 2-4",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.207304,
-      "Longitude": 16.428909
-    },
-    {
-      "Spieldatum": "2027-06-06T21:59:00",
       "Heimmannschaft": "NAC",
       "Gastmannschaft": "Gersthofer SV",
       "Typ": "Männer",
@@ -310309,19 +310023,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.205946,
       "Longitude": 16.310258
-    },
-    {
-      "Spieldatum": "2027-06-06T21:59:00",
-      "Heimmannschaft": "WAF pinova Telekom",
-      "Gastmannschaft": "Schwechat SV",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga U23",
-      "Spielort": "WAF Gruabn",
-      "Spielort Straße": "Meldemannstr. 13",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.239916,
-      "Longitude": 16.377702
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
@@ -312899,6 +312600,19 @@
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
+      "Heimmannschaft": "Süssenbrunn",
+      "Gastmannschaft": "Wiener Akademik",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U9",
+      "Spielort": "Süssenbrunn",
+      "Spielort Straße": "Pehamg. 6",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.277874,
+      "Longitude": 16.491976
+    },
+    {
+      "Spieldatum": "2027-06-06T22:22:00",
       "Heimmannschaft": "Wiener Viktoria",
       "Gastmannschaft": "Rennweger SV",
       "Typ": "Männer",
@@ -313692,19 +313406,6 @@
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "WAF pinova Telekom",
-      "Gastmannschaft": "Wiener Sport - Club B",
-      "Typ": "Männer",
-      "Liga": "WFV-LIGA U18",
-      "Spielort": "WAF Gruabn",
-      "Spielort Straße": "Meldemannstr. 13",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.239916,
-      "Longitude": 16.377702
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
       "Heimmannschaft": "1.Simmeringer SC A",
       "Gastmannschaft": "Wiener Sport - Club A",
       "Typ": "Männer",
@@ -314014,19 +313715,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.16619991249413,
       "Longitude": 16.336755752563477
-    },
-    {
-      "Spieldatum": "2027-06-06T23:59:00",
-      "Heimmannschaft": "Maccabi Wien",
-      "Gastmannschaft": "Sportunion Schönbrunn",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga",
-      "Spielort": "Körner Trainingszentrum powered by Varta",
-      "Spielort Straße": "Josef Fritsch Weg 2-4",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.207304,
-      "Longitude": 16.428909
     },
     {
       "Spieldatum": "2027-06-06T23:59:00",
@@ -314378,19 +314066,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.205946,
       "Longitude": 16.310258
-    },
-    {
-      "Spieldatum": "2027-06-06T23:59:00",
-      "Heimmannschaft": "WAF pinova Telekom",
-      "Gastmannschaft": "SV Schwechat",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga",
-      "Spielort": "WAF Gruabn",
-      "Spielort Straße": "Meldemannstr. 13",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.239916,
-      "Longitude": 16.377702
     },
     {
       "Spieldatum": "2027-06-09T18:45:00",
