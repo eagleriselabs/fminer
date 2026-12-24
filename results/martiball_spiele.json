@@ -156575,7 +156575,7 @@
     {
       "Spieldatum": "2026-06-07T22:22:00",
       "Heimmannschaft": "Inzersdorf",
-      "Gastmannschaft": "ASV 13 B",
+      "Gastmannschaft": "FC Mauerwerk Immo",
       "Typ": "Männer",
       "Liga": "C-LIGA U12 C",
       "Spielort": "Gem.Wien Inzersdorf",
@@ -156588,7 +156588,7 @@
     {
       "Spieldatum": "2026-06-07T22:22:00",
       "Heimmannschaft": "Inzersdorf",
-      "Gastmannschaft": "FC Mauerwerk Immo",
+      "Gastmannschaft": "ASV 13 B",
       "Typ": "Männer",
       "Liga": "C-LIGA U12 C",
       "Spielort": "Gem.Wien Inzersdorf",
@@ -237524,6 +237524,19 @@
       "Longitude": 16.449018
     },
     {
+      "Spieldatum": "2027-02-27T16:30:00",
+      "Heimmannschaft": "SV Donau",
+      "Gastmannschaft": "SC / ESV Parndorf 1919",
+      "Typ": "Männer",
+      "Liga": "Regionalliga Ost",
+      "Spielort": "Donau",
+      "Spielort Straße": "Weissauweg 1",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.230013,
+      "Longitude": 16.421625
+    },
+    {
       "Spieldatum": "2027-02-27T17:00:00",
       "Heimmannschaft": "Wiener Viktoria",
       "Gastmannschaft": "FavAC",
@@ -237561,19 +237574,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.2395233586597,
       "Longitude": 16.277832984924316
-    },
-    {
-      "Spieldatum": "2027-02-28T00:00:00",
-      "Heimmannschaft": "SV Donau",
-      "Gastmannschaft": "SC / ESV Parndorf 1919",
-      "Typ": "Männer",
-      "Liga": "Regionalliga Ost",
-      "Spielort": "Donau",
-      "Spielort Straße": "Weissauweg 1",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.230013,
-      "Longitude": 16.421625
     },
     {
       "Spieldatum": "2027-02-28T08:45:00",
@@ -238319,7 +238319,7 @@
     {
       "Spieldatum": "2027-02-28T22:22:00",
       "Heimmannschaft": "Hirschstetten",
-      "Gastmannschaft": "SC Großfeld",
+      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
       "Typ": "Männer",
       "Liga": "C-LIGA U13 A",
       "Spielort": "WFV-22 Hirschstetten",
@@ -238332,7 +238332,7 @@
     {
       "Spieldatum": "2027-02-28T22:22:00",
       "Heimmannschaft": "Hirschstetten",
-      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
+      "Gastmannschaft": "SC Großfeld",
       "Typ": "Männer",
       "Liga": "C-LIGA U13 A",
       "Spielort": "WFV-22 Hirschstetten",
@@ -240592,6 +240592,19 @@
       "Longitude": 16.3396
     },
     {
+      "Spieldatum": "2027-03-07T14:30:00",
+      "Heimmannschaft": "Donau 1b",
+      "Gastmannschaft": "Gartenstadt",
+      "Typ": "Männer",
+      "Liga": "Oberliga B",
+      "Spielort": "Donau",
+      "Spielort Straße": "Weissauweg 1",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.230013,
+      "Longitude": 16.421625
+    },
+    {
       "Spieldatum": "2027-03-07T15:00:00",
       "Heimmannschaft": "DSV Fortuna 05",
       "Gastmannschaft": "Wiener Viktoria",
@@ -242127,19 +242140,6 @@
     },
     {
       "Spieldatum": "2027-03-07T23:59:00",
-      "Heimmannschaft": "Donau 1b",
-      "Gastmannschaft": "Gartenstadt",
-      "Typ": "Männer",
-      "Liga": "Oberliga B",
-      "Spielort": "Donau",
-      "Spielort Straße": "Weissauweg 1",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.230013,
-      "Longitude": 16.421625
-    },
-    {
-      "Spieldatum": "2027-03-07T23:59:00",
       "Heimmannschaft": "Elite",
       "Gastmannschaft": "Hirschstetten",
       "Typ": "Männer",
@@ -243335,6 +243335,19 @@
       "Longitude": 16.309532
     },
     {
+      "Spieldatum": "2027-03-13T12:45:00",
+      "Heimmannschaft": "Hirschstetten",
+      "Gastmannschaft": "Aspern",
+      "Typ": "Männer",
+      "Liga": "Oberliga B Reserve",
+      "Spielort": "WFV-22 Hirschstetten",
+      "Spielort Straße": "Oberfeldgasse 41",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.241394,
+      "Longitude": 16.473635
+    },
+    {
       "Spieldatum": "2027-03-13T13:00:00",
       "Heimmannschaft": "KSC / FCB Donaustadt",
       "Gastmannschaft": "1980 Wien",
@@ -243450,6 +243463,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.262302,
       "Longitude": 16.435964
+    },
+    {
+      "Spieldatum": "2027-03-13T15:00:00",
+      "Heimmannschaft": "Hirschstetten",
+      "Gastmannschaft": "Aspern",
+      "Typ": "Männer",
+      "Liga": "Oberliga B",
+      "Spielort": "WFV-22 Hirschstetten",
+      "Spielort Straße": "Oberfeldgasse 41",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.241394,
+      "Longitude": 16.473635
     },
     {
       "Spieldatum": "2027-03-13T15:00:00",
@@ -243582,6 +243608,19 @@
       "Longitude": 16.418322
     },
     {
+      "Spieldatum": "2027-03-13T16:30:00",
+      "Heimmannschaft": "SV Donau",
+      "Gastmannschaft": "SV Horn",
+      "Typ": "Männer",
+      "Liga": "Regionalliga Ost",
+      "Spielort": "Donau",
+      "Spielort Straße": "Weissauweg 1",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.230013,
+      "Longitude": 16.421625
+    },
+    {
       "Spieldatum": "2027-03-13T17:00:00",
       "Heimmannschaft": "FAC Wien B",
       "Gastmannschaft": "FavAC B",
@@ -243673,11 +243712,11 @@
       "Longitude": 16.425843
     },
     {
-      "Spieldatum": "2027-03-14T00:00:00",
-      "Heimmannschaft": "SV Donau",
-      "Gastmannschaft": "SV Horn",
+      "Spieldatum": "2027-03-13T18:45:00",
+      "Heimmannschaft": "Donau 1b",
+      "Gastmannschaft": "SC Großfeld",
       "Typ": "Männer",
-      "Liga": "Regionalliga Ost",
+      "Liga": "Oberliga B",
       "Spielort": "Donau",
       "Spielort Straße": "Weissauweg 1",
       "Spielort PLZ": 1220,
@@ -244438,19 +244477,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.199991,
       "Longitude": 16.276404
-    },
-    {
-      "Spieldatum": "2027-03-14T21:59:00",
-      "Heimmannschaft": "Hirschstetten",
-      "Gastmannschaft": "Aspern",
-      "Typ": "Männer",
-      "Liga": "Oberliga B Reserve",
-      "Spielort": "WFV-22 Hirschstetten",
-      "Spielort Straße": "Oberfeldgasse 41",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.241394,
-      "Longitude": 16.473635
     },
     {
       "Spieldatum": "2027-03-14T21:59:00",
@@ -248939,19 +248965,6 @@
     },
     {
       "Spieldatum": "2027-03-14T23:59:00",
-      "Heimmannschaft": "Donau 1b",
-      "Gastmannschaft": "SC Großfeld",
-      "Typ": "Männer",
-      "Liga": "Oberliga B",
-      "Spielort": "Donau",
-      "Spielort Straße": "Weissauweg 1",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.230013,
-      "Longitude": 16.421625
-    },
-    {
-      "Spieldatum": "2027-03-14T23:59:00",
       "Heimmannschaft": "FCJ Alt - Ottakring",
       "Gastmannschaft": "Gartenstadt",
       "Typ": "Männer",
@@ -248962,19 +248975,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.199991,
       "Longitude": 16.276404
-    },
-    {
-      "Spieldatum": "2027-03-14T23:59:00",
-      "Heimmannschaft": "Hirschstetten",
-      "Gastmannschaft": "Aspern",
-      "Typ": "Männer",
-      "Liga": "Oberliga B",
-      "Spielort": "WFV-22 Hirschstetten",
-      "Spielort Straße": "Oberfeldgasse 41",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.241394,
-      "Longitude": 16.473635
     },
     {
       "Spieldatum": "2027-03-14T23:59:00",
@@ -255685,7 +255685,7 @@
       "Longitude": 16.418322
     },
     {
-      "Spieldatum": "2027-03-28T00:00:00",
+      "Spieldatum": "2027-03-27T16:30:00",
       "Heimmannschaft": "SV Donau",
       "Gastmannschaft": "SV Klöcher Bau Oberwart",
       "Typ": "Männer",
@@ -255932,6 +255932,19 @@
       "Longitude": 16.309532
     },
     {
+      "Spieldatum": "2027-04-03T12:45:00",
+      "Heimmannschaft": "Hirschstetten",
+      "Gastmannschaft": "UFK Schwemm",
+      "Typ": "Männer",
+      "Liga": "Oberliga B Reserve",
+      "Spielort": "WFV-22 Hirschstetten",
+      "Spielort Straße": "Oberfeldgasse 41",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.241394,
+      "Longitude": 16.473635
+    },
+    {
       "Spieldatum": "2027-04-03T13:00:00",
       "Heimmannschaft": "DSG Football School",
       "Gastmannschaft": "SU Schönbrunn",
@@ -255995,6 +256008,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240363,
       "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2027-04-03T15:00:00",
+      "Heimmannschaft": "Hirschstetten",
+      "Gastmannschaft": "UFK Schwemm",
+      "Typ": "Männer",
+      "Liga": "Oberliga B",
+      "Spielort": "WFV-22 Hirschstetten",
+      "Spielort Straße": "Oberfeldgasse 41",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.241394,
+      "Longitude": 16.473635
     },
     {
       "Spieldatum": "2027-04-03T15:00:00",
@@ -256138,6 +256164,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-04-03T18:00:00",
+      "Heimmannschaft": "Donau 1b",
+      "Gastmannschaft": "SR Donaufeld 1b",
+      "Typ": "Männer",
+      "Liga": "Oberliga B",
+      "Spielort": "Donau",
+      "Spielort Straße": "Weissauweg 1",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.230013,
+      "Longitude": 16.421625
     },
     {
       "Spieldatum": "2027-04-03T19:00:00",
@@ -256827,19 +256866,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.183499,
       "Longitude": 16.398671
-    },
-    {
-      "Spieldatum": "2027-04-04T21:59:00",
-      "Heimmannschaft": "Hirschstetten",
-      "Gastmannschaft": "UFK Schwemm",
-      "Typ": "Männer",
-      "Liga": "Oberliga B Reserve",
-      "Spielort": "WFV-22 Hirschstetten",
-      "Spielort Straße": "Oberfeldgasse 41",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.241394,
-      "Longitude": 16.473635
     },
     {
       "Spieldatum": "2027-04-04T21:59:00",
@@ -261718,32 +261744,6 @@
     },
     {
       "Spieldatum": "2027-04-04T23:59:00",
-      "Heimmannschaft": "Donau 1b",
-      "Gastmannschaft": "SR Donaufeld 1b",
-      "Typ": "Männer",
-      "Liga": "Oberliga B",
-      "Spielort": "Donau",
-      "Spielort Straße": "Weissauweg 1",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.230013,
-      "Longitude": 16.421625
-    },
-    {
-      "Spieldatum": "2027-04-04T23:59:00",
-      "Heimmannschaft": "Hirschstetten",
-      "Gastmannschaft": "UFK Schwemm",
-      "Typ": "Männer",
-      "Liga": "Oberliga B",
-      "Spielort": "WFV-22 Hirschstetten",
-      "Spielort Straße": "Oberfeldgasse 41",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.241394,
-      "Longitude": 16.473635
-    },
-    {
-      "Spieldatum": "2027-04-04T23:59:00",
       "Heimmannschaft": "KSC / FCB Donaustadt",
       "Gastmannschaft": "FCJ Alt - Ottakring",
       "Typ": "Männer",
@@ -262692,6 +262692,19 @@
       "Longitude": 16.335761
     },
     {
+      "Spieldatum": "2027-04-09T19:30:00",
+      "Heimmannschaft": "SV Donau",
+      "Gastmannschaft": "Mattersburger Sportverein 2020",
+      "Typ": "Männer",
+      "Liga": "Regionalliga Ost",
+      "Spielort": "Donau",
+      "Spielort Straße": "Weissauweg 1",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.230013,
+      "Longitude": 16.421625
+    },
+    {
       "Spieldatum": "2027-04-09T20:00:00",
       "Heimmannschaft": "Inzersdorf",
       "Gastmannschaft": "Triester",
@@ -263444,19 +263457,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.239916,
       "Longitude": 16.377702
-    },
-    {
-      "Spieldatum": "2027-04-11T00:00:00",
-      "Heimmannschaft": "SV Donau",
-      "Gastmannschaft": "Mattersburger Sportverein 2020",
-      "Typ": "Männer",
-      "Liga": "Regionalliga Ost",
-      "Spielort": "Donau",
-      "Spielort Straße": "Weissauweg 1",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.230013,
-      "Longitude": 16.421625
     },
     {
       "Spieldatum": "2027-04-11T09:00:00",
@@ -269712,6 +269712,19 @@
       "Longitude": 16.359464
     },
     {
+      "Spieldatum": "2027-04-17T12:45:00",
+      "Heimmannschaft": "Hirschstetten",
+      "Gastmannschaft": "FCJ Alt - Ottakring",
+      "Typ": "Männer",
+      "Liga": "Oberliga B Reserve",
+      "Spielort": "WFV-22 Hirschstetten",
+      "Spielort Straße": "Oberfeldgasse 41",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.241394,
+      "Longitude": 16.473635
+    },
+    {
       "Spieldatum": "2027-04-17T14:00:00",
       "Heimmannschaft": "Penarol Wien",
       "Gastmannschaft": "Srbija Wien",
@@ -269801,6 +269814,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.262302,
       "Longitude": 16.435964
+    },
+    {
+      "Spieldatum": "2027-04-17T15:00:00",
+      "Heimmannschaft": "Hirschstetten",
+      "Gastmannschaft": "FCJ Alt - Ottakring",
+      "Typ": "Männer",
+      "Liga": "Oberliga B",
+      "Spielort": "WFV-22 Hirschstetten",
+      "Spielort Straße": "Oberfeldgasse 41",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.241394,
+      "Longitude": 16.473635
     },
     {
       "Spieldatum": "2027-04-17T15:30:00",
@@ -269944,6 +269970,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240363,
       "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2027-04-17T18:30:00",
+      "Heimmannschaft": "Donau 1b",
+      "Gastmannschaft": "Elite",
+      "Typ": "Männer",
+      "Liga": "Oberliga B",
+      "Spielort": "Donau",
+      "Spielort Straße": "Weissauweg 1",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.230013,
+      "Longitude": 16.421625
     },
     {
       "Spieldatum": "2027-04-17T19:00:00",
@@ -270490,19 +270529,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.16619991249413,
       "Longitude": 16.336755752563477
-    },
-    {
-      "Spieldatum": "2027-04-18T21:59:00",
-      "Heimmannschaft": "Hirschstetten",
-      "Gastmannschaft": "FCJ Alt - Ottakring",
-      "Typ": "Männer",
-      "Liga": "Oberliga B Reserve",
-      "Spielort": "WFV-22 Hirschstetten",
-      "Spielort Straße": "Oberfeldgasse 41",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.241394,
-      "Longitude": 16.473635
     },
     {
       "Spieldatum": "2027-04-18T21:59:00",
@@ -275199,32 +275225,6 @@
     },
     {
       "Spieldatum": "2027-04-18T23:59:00",
-      "Heimmannschaft": "Donau 1b",
-      "Gastmannschaft": "Elite",
-      "Typ": "Männer",
-      "Liga": "Oberliga B",
-      "Spielort": "Donau",
-      "Spielort Straße": "Weissauweg 1",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.230013,
-      "Longitude": 16.421625
-    },
-    {
-      "Spieldatum": "2027-04-18T23:59:00",
-      "Heimmannschaft": "Hirschstetten",
-      "Gastmannschaft": "FCJ Alt - Ottakring",
-      "Typ": "Männer",
-      "Liga": "Oberliga B",
-      "Spielort": "WFV-22 Hirschstetten",
-      "Spielort Straße": "Oberfeldgasse 41",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.241394,
-      "Longitude": 16.473635
-    },
-    {
-      "Spieldatum": "2027-04-18T23:59:00",
       "Heimmannschaft": "Marswiese",
       "Gastmannschaft": "KSC / FCB Donaustadt",
       "Typ": "Männer",
@@ -276070,6 +276070,19 @@
     },
     {
       "Spieldatum": "2027-04-23T19:30:00",
+      "Heimmannschaft": "SV Donau",
+      "Gastmannschaft": "Wiener Viktoria",
+      "Typ": "Männer",
+      "Liga": "Regionalliga Ost",
+      "Spielort": "Donau",
+      "Spielort Straße": "Weissauweg 1",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.230013,
+      "Longitude": 16.421625
+    },
+    {
+      "Spieldatum": "2027-04-23T19:30:00",
       "Heimmannschaft": "Wiener Sport - Club",
       "Gastmannschaft": "SPG Krems SC / Getzersdorf KM",
       "Typ": "Männer",
@@ -276538,10 +276551,10 @@
     },
     {
       "Spieldatum": "2027-04-24T12:30:00",
-      "Heimmannschaft": "Wienerberg 1921 B",
-      "Gastmannschaft": "FavAC B",
+      "Heimmannschaft": "Wienerberg 1921",
+      "Gastmannschaft": "FavAC",
       "Typ": "Männer",
-      "Liga": "A-LIGA U13 B",
+      "Liga": "A-LIGA U13 A",
       "Spielort": "Wienerberg Arena",
       "Spielort Straße": "Computerstr. 3",
       "Spielort PLZ": 1100,
@@ -276888,24 +276901,11 @@
       "Longitude": 16.377702
     },
     {
-      "Spieldatum": "2027-04-25T00:00:00",
-      "Heimmannschaft": "SV Donau",
-      "Gastmannschaft": "Wiener Viktoria",
-      "Typ": "Männer",
-      "Liga": "Regionalliga Ost",
-      "Spielort": "Donau",
-      "Spielort Straße": "Weissauweg 1",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.230013,
-      "Longitude": 16.421625
-    },
-    {
       "Spieldatum": "2027-04-25T09:00:00",
-      "Heimmannschaft": "Wienerberg 1921",
-      "Gastmannschaft": "FavAC",
+      "Heimmannschaft": "Wienerberg 1921 B",
+      "Gastmannschaft": "FavAC B",
       "Typ": "Männer",
-      "Liga": "A-LIGA U13 A",
+      "Liga": "A-LIGA U13 B",
       "Spielort": "Wienerberg Arena",
       "Spielort Straße": "Computerstr. 3",
       "Spielort PLZ": 1100,
@@ -283258,6 +283258,19 @@
       "Longitude": 16.335761
     },
     {
+      "Spieldatum": "2027-05-01T12:45:00",
+      "Heimmannschaft": "Hirschstetten",
+      "Gastmannschaft": "Marswiese",
+      "Typ": "Männer",
+      "Liga": "Oberliga B Reserve",
+      "Spielort": "WFV-22 Hirschstetten",
+      "Spielort Straße": "Oberfeldgasse 41",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.241394,
+      "Longitude": 16.473635
+    },
+    {
       "Spieldatum": "2027-05-01T14:00:00",
       "Heimmannschaft": "Penarol Wien",
       "Gastmannschaft": "Besa Wien",
@@ -283321,6 +283334,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.157919,
       "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-05-01T15:00:00",
+      "Heimmannschaft": "Hirschstetten",
+      "Gastmannschaft": "Marswiese",
+      "Typ": "Männer",
+      "Liga": "Oberliga B",
+      "Spielort": "WFV-22 Hirschstetten",
+      "Spielort Straße": "Oberfeldgasse 41",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.241394,
+      "Longitude": 16.473635
     },
     {
       "Spieldatum": "2027-05-01T15:45:00",
@@ -283464,6 +283490,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-05-01T19:30:00",
+      "Heimmannschaft": "Donau 1b",
+      "Gastmannschaft": "Aspern",
+      "Typ": "Männer",
+      "Liga": "Oberliga B",
+      "Spielort": "Donau",
+      "Spielort Straße": "Weissauweg 1",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.230013,
+      "Longitude": 16.421625
     },
     {
       "Spieldatum": "2027-05-01T20:00:00",
@@ -284036,19 +284075,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.262302,
       "Longitude": 16.435964
-    },
-    {
-      "Spieldatum": "2027-05-02T21:59:00",
-      "Heimmannschaft": "Hirschstetten",
-      "Gastmannschaft": "Marswiese",
-      "Typ": "Männer",
-      "Liga": "Oberliga B Reserve",
-      "Spielort": "WFV-22 Hirschstetten",
-      "Spielort Straße": "Oberfeldgasse 41",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.241394,
-      "Longitude": 16.473635
     },
     {
       "Spieldatum": "2027-05-02T21:59:00",
@@ -288784,19 +288810,6 @@
     },
     {
       "Spieldatum": "2027-05-02T23:59:00",
-      "Heimmannschaft": "Donau 1b",
-      "Gastmannschaft": "Aspern",
-      "Typ": "Männer",
-      "Liga": "Oberliga B",
-      "Spielort": "Donau",
-      "Spielort Straße": "Weissauweg 1",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.230013,
-      "Longitude": 16.421625
-    },
-    {
-      "Spieldatum": "2027-05-02T23:59:00",
       "Heimmannschaft": "Elite",
       "Gastmannschaft": "Marianum",
       "Typ": "Männer",
@@ -288807,19 +288820,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.262302,
       "Longitude": 16.435964
-    },
-    {
-      "Spieldatum": "2027-05-02T23:59:00",
-      "Heimmannschaft": "Hirschstetten",
-      "Gastmannschaft": "Marswiese",
-      "Typ": "Männer",
-      "Liga": "Oberliga B",
-      "Spielort": "WFV-22 Hirschstetten",
-      "Spielort Straße": "Oberfeldgasse 41",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.241394,
-      "Longitude": 16.473635
     },
     {
       "Spieldatum": "2027-05-02T23:59:00",
@@ -289511,6 +289511,19 @@
       "Longitude": 16.3883313
     },
     {
+      "Spieldatum": "2027-05-07T19:30:00",
+      "Heimmannschaft": "SV Donau",
+      "Gastmannschaft": "SR Donaufeld",
+      "Typ": "Männer",
+      "Liga": "Regionalliga Ost",
+      "Spielort": "Donau",
+      "Spielort Straße": "Weissauweg 1",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.230013,
+      "Longitude": 16.421625
+    },
+    {
       "Spieldatum": "2027-05-07T20:00:00",
       "Heimmannschaft": "WAF pinova Telekom",
       "Gastmannschaft": "Schwechat SV",
@@ -289888,6 +289901,19 @@
       "Longitude": 16.3396
     },
     {
+      "Spieldatum": "2027-05-08T15:00:00",
+      "Heimmannschaft": "Hirschstetten",
+      "Gastmannschaft": "Donau 1b",
+      "Typ": "Männer",
+      "Liga": "Oberliga B",
+      "Spielort": "WFV-22 Hirschstetten",
+      "Spielort Straße": "Oberfeldgasse 41",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.241394,
+      "Longitude": 16.473635
+    },
+    {
       "Spieldatum": "2027-05-08T15:15:00",
       "Heimmannschaft": "FAC Wien A",
       "Gastmannschaft": "LAC - Inter",
@@ -290042,19 +290068,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.239916,
       "Longitude": 16.377702
-    },
-    {
-      "Spieldatum": "2027-05-09T00:00:00",
-      "Heimmannschaft": "SV Donau",
-      "Gastmannschaft": "SR Donaufeld",
-      "Typ": "Männer",
-      "Liga": "Regionalliga Ost",
-      "Spielort": "Donau",
-      "Spielort Straße": "Weissauweg 1",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.230013,
-      "Longitude": 16.421625
     },
     {
       "Spieldatum": "2027-05-09T09:00:00",
@@ -295531,19 +295544,6 @@
     },
     {
       "Spieldatum": "2027-05-09T23:59:00",
-      "Heimmannschaft": "Hirschstetten",
-      "Gastmannschaft": "Donau 1b",
-      "Typ": "Männer",
-      "Liga": "Oberliga B",
-      "Spielort": "WFV-22 Hirschstetten",
-      "Spielort Straße": "Oberfeldgasse 41",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.241394,
-      "Longitude": 16.473635
-    },
-    {
-      "Spieldatum": "2027-05-09T23:59:00",
       "Heimmannschaft": "KSC / FCB Donaustadt",
       "Gastmannschaft": "Torin Adler",
       "Typ": "Männer",
@@ -296973,6 +296973,19 @@
       "Longitude": 16.277565
     },
     {
+      "Spieldatum": "2027-05-21T19:30:00",
+      "Heimmannschaft": "SV Donau",
+      "Gastmannschaft": "SV Leobendorf",
+      "Typ": "Männer",
+      "Liga": "Regionalliga Ost",
+      "Spielort": "Donau",
+      "Spielort Straße": "Weissauweg 1",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.230013,
+      "Longitude": 16.421625
+    },
+    {
       "Spieldatum": "2027-05-21T20:00:00",
       "Heimmannschaft": "Inzersdorf",
       "Gastmannschaft": "FK Adige",
@@ -297584,6 +297597,19 @@
       "Longitude": 16.309532
     },
     {
+      "Spieldatum": "2027-05-22T19:30:00",
+      "Heimmannschaft": "Donau 1b",
+      "Gastmannschaft": "Marianum",
+      "Typ": "Männer",
+      "Liga": "Oberliga B",
+      "Spielort": "Donau",
+      "Spielort Straße": "Weissauweg 1",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.230013,
+      "Longitude": 16.421625
+    },
+    {
       "Spieldatum": "2027-05-22T20:00:00",
       "Heimmannschaft": "DSG Südtirol 07",
       "Gastmannschaft": "DSG Magic Unicorns",
@@ -297621,19 +297647,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.247428,
       "Longitude": 16.359464
-    },
-    {
-      "Spieldatum": "2027-05-23T00:00:00",
-      "Heimmannschaft": "SV Donau",
-      "Gastmannschaft": "SV Leobendorf",
-      "Typ": "Männer",
-      "Liga": "Regionalliga Ost",
-      "Spielort": "Donau",
-      "Spielort Straße": "Weissauweg 1",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.230013,
-      "Longitude": 16.421625
     },
     {
       "Spieldatum": "2027-05-23T09:00:00",
@@ -302629,19 +302642,6 @@
     },
     {
       "Spieldatum": "2027-05-23T23:59:00",
-      "Heimmannschaft": "Donau 1b",
-      "Gastmannschaft": "Marianum",
-      "Typ": "Männer",
-      "Liga": "Oberliga B",
-      "Spielort": "Donau",
-      "Spielort Straße": "Weissauweg 1",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.230013,
-      "Longitude": 16.421625
-    },
-    {
-      "Spieldatum": "2027-05-23T23:59:00",
       "Heimmannschaft": "Elite",
       "Gastmannschaft": "Gartenstadt",
       "Typ": "Männer",
@@ -303577,6 +303577,19 @@
       "Longitude": 16.3396
     },
     {
+      "Spieldatum": "2027-05-29T12:45:00",
+      "Heimmannschaft": "Hirschstetten",
+      "Gastmannschaft": "Torin Adler",
+      "Typ": "Männer",
+      "Liga": "Oberliga B Reserve",
+      "Spielort": "WFV-22 Hirschstetten",
+      "Spielort Straße": "Oberfeldgasse 41",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.241394,
+      "Longitude": 16.473635
+    },
+    {
       "Spieldatum": "2027-05-29T13:15:00",
       "Heimmannschaft": "FAC Wien A",
       "Gastmannschaft": "Donau A",
@@ -303627,6 +303640,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.155411,
       "Longitude": 16.277243
+    },
+    {
+      "Spieldatum": "2027-05-29T15:00:00",
+      "Heimmannschaft": "Hirschstetten",
+      "Gastmannschaft": "Torin Adler",
+      "Typ": "Männer",
+      "Liga": "Oberliga B",
+      "Spielort": "WFV-22 Hirschstetten",
+      "Spielort Straße": "Oberfeldgasse 41",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.241394,
+      "Longitude": 16.473635
     },
     {
       "Spieldatum": "2027-05-29T15:15:00",
@@ -304199,19 +304225,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.247288,
       "Longitude": 16.371731
-    },
-    {
-      "Spieldatum": "2027-05-30T21:59:00",
-      "Heimmannschaft": "Hirschstetten",
-      "Gastmannschaft": "Torin Adler",
-      "Typ": "Männer",
-      "Liga": "Oberliga B Reserve",
-      "Spielort": "WFV-22 Hirschstetten",
-      "Spielort Straße": "Oberfeldgasse 41",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.241394,
-      "Longitude": 16.473635
     },
     {
       "Spieldatum": "2027-05-30T21:59:00",
@@ -308713,19 +308726,6 @@
     },
     {
       "Spieldatum": "2027-05-30T23:59:00",
-      "Heimmannschaft": "Hirschstetten",
-      "Gastmannschaft": "Torin Adler",
-      "Typ": "Männer",
-      "Liga": "Oberliga B",
-      "Spielort": "WFV-22 Hirschstetten",
-      "Spielort Straße": "Oberfeldgasse 41",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.241394,
-      "Longitude": 16.473635
-    },
-    {
-      "Spieldatum": "2027-05-30T23:59:00",
       "Heimmannschaft": "KSC / FCB Donaustadt",
       "Gastmannschaft": "SR Donaufeld 1b",
       "Typ": "Männer",
@@ -310038,6 +310038,19 @@
       "Longitude": 16.377702
     },
     {
+      "Spieldatum": "2027-06-05T19:00:00",
+      "Heimmannschaft": "Donau 1b",
+      "Gastmannschaft": "UFK Schwemm",
+      "Typ": "Männer",
+      "Liga": "Oberliga B",
+      "Spielort": "Donau",
+      "Spielort Straße": "Weissauweg 1",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.230013,
+      "Longitude": 16.421625
+    },
+    {
       "Spieldatum": "2027-06-05T20:00:00",
       "Heimmannschaft": "1210 Wien",
       "Gastmannschaft": "DSG SUSA Vienna",
@@ -310312,6 +310325,19 @@
     },
     {
       "Spieldatum": "2027-06-06T14:00:00",
+      "Heimmannschaft": "Wienerberg 1921",
+      "Gastmannschaft": "Essling",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U16",
+      "Spielort": "Wienerberg Arena",
+      "Spielort Straße": "Computerstr. 3",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.157919,
+      "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-06-06T14:00:00",
       "Heimmannschaft": "DSV Fortuna 05",
       "Gastmannschaft": "A XIII Auhof Center",
       "Typ": "Männer",
@@ -310361,19 +310387,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165093,
       "Longitude": 16.365973
-    },
-    {
-      "Spieldatum": "2027-06-06T16:00:00",
-      "Heimmannschaft": "Wienerberg 1921",
-      "Gastmannschaft": "Essling",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U16",
-      "Spielort": "Wienerberg Arena",
-      "Spielort Straße": "Computerstr. 3",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.157919,
-      "Longitude": 16.3396
     },
     {
       "Spieldatum": "2027-06-06T16:00:00",
@@ -314511,19 +314524,6 @@
     },
     {
       "Spieldatum": "2027-06-06T23:59:00",
-      "Heimmannschaft": "Donau 1b",
-      "Gastmannschaft": "UFK Schwemm",
-      "Typ": "Männer",
-      "Liga": "Oberliga B",
-      "Spielort": "Donau",
-      "Spielort Straße": "Weissauweg 1",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.230013,
-      "Longitude": 16.421625
-    },
-    {
-      "Spieldatum": "2027-06-06T23:59:00",
       "Heimmannschaft": "Elite",
       "Gastmannschaft": "KSC / FCB Donaustadt",
       "Typ": "Männer",
@@ -314742,6 +314742,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.155411,
       "Longitude": 16.277243
+    },
+    {
+      "Spieldatum": "2027-06-12T15:00:00",
+      "Heimmannschaft": "Hirschstetten",
+      "Gastmannschaft": "SR Donaufeld 1b",
+      "Typ": "Männer",
+      "Liga": "Oberliga B",
+      "Spielort": "WFV-22 Hirschstetten",
+      "Spielort Straße": "Oberfeldgasse 41",
+      "Spielort PLZ": 1220,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.241394,
+      "Longitude": 16.473635
     },
     {
       "Spieldatum": "2027-06-12T15:30:00",
@@ -315457,19 +315470,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.247288,
       "Longitude": 16.371731
-    },
-    {
-      "Spieldatum": "2027-06-13T23:59:00",
-      "Heimmannschaft": "Hirschstetten",
-      "Gastmannschaft": "SR Donaufeld 1b",
-      "Typ": "Männer",
-      "Liga": "Oberliga B",
-      "Spielort": "WFV-22 Hirschstetten",
-      "Spielort Straße": "Oberfeldgasse 41",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.241394,
-      "Longitude": 16.473635
     },
     {
       "Spieldatum": "2027-06-13T23:59:00",
