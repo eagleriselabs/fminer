@@ -161644,19 +161644,6 @@
     },
     {
       "Spieldatum": "2026-09-05T12:00:00",
-      "Heimmannschaft": "Ankerbrot B",
-      "Gastmannschaft": "Mannswörth B",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U9 C",
-      "Spielort": "Franz Hölbl Anlage / Anker Arena",
-      "Spielort Straße": "Heuberggstättenstr. 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.159325,
-      "Longitude": 16.367574
-    },
-    {
-      "Spieldatum": "2026-09-05T12:00:00",
       "Heimmannschaft": "DSG Pötzleinsdorf 1.SC",
       "Gastmannschaft": "Hirschstetten",
       "Typ": "Männer",
@@ -162616,19 +162603,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.254256,
       "Longitude": 16.360667
-    },
-    {
-      "Spieldatum": "2026-09-05T16:00:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "UFC St. Georgen / Eisenstadt",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2026-09-05T16:00:00",
@@ -168612,19 +168586,6 @@
     },
     {
       "Spieldatum": "2026-09-12T16:00:00",
-      "Heimmannschaft": "UFC St. Georgen / Eisenstadt",
-      "Gastmannschaft": "Ankerbrot",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "Gem.Wien Inzersdorf",
-      "Spielort Straße": "Vorarlberger Allee 22",
-      "Spielort PLZ": 1230,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.135722,
-      "Longitude": 16.344692
-    },
-    {
-      "Spieldatum": "2026-09-12T16:00:00",
       "Heimmannschaft": "Wiener Viktoria",
       "Gastmannschaft": "SC Großfeld",
       "Typ": "Männer",
@@ -173825,19 +173786,6 @@
     },
     {
       "Spieldatum": "2026-09-19T10:00:00",
-      "Heimmannschaft": "1980 Wien B",
-      "Gastmannschaft": "Mannswörth B",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U9 C",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2026-09-19T10:00:00",
       "Heimmannschaft": "Ankerbrot A",
       "Gastmannschaft": "Wiener Viktoria",
       "Typ": "Männer",
@@ -174875,19 +174823,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.139637,
       "Longitude": 16.38679
-    },
-    {
-      "Spieldatum": "2026-09-19T12:30:00",
-      "Heimmannschaft": "1980 Wien B",
-      "Gastmannschaft": "Mannswörth B",
-      "Typ": "Männer",
-      "Liga": "B-Liga U11 B",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2026-09-19T12:30:00",
@@ -178440,19 +178375,6 @@
     },
     {
       "Spieldatum": "2026-09-20T17:00:00",
-      "Heimmannschaft": "Wiener Akademik",
-      "Gastmannschaft": "UFC St. Georgen / Eisenstadt",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "Helfort",
-      "Spielort Straße": "Kendlerstr. 42",
-      "Spielort PLZ": 1160,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.205946,
-      "Longitude": 16.310258
-    },
-    {
-      "Spieldatum": "2026-09-20T17:00:00",
       "Heimmannschaft": "FavAC B",
       "Gastmannschaft": "Cro - Vienna B",
       "Typ": "Männer",
@@ -181271,19 +181193,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.19099,
       "Longitude": 16.408953
-    },
-    {
-      "Spieldatum": "2026-09-26T14:00:00",
-      "Heimmannschaft": "UFC St. Georgen / Eisenstadt",
-      "Gastmannschaft": "ASK Erlaa Torpedo 03",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "Gem.Wien Inzersdorf",
-      "Spielort Straße": "Vorarlberger Allee 22",
-      "Spielort PLZ": 1230,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.135722,
-      "Longitude": 16.344692
     },
     {
       "Spieldatum": "2026-09-26T14:00:00",
@@ -186525,19 +186434,6 @@
       "Longitude": 16.444089
     },
     {
-      "Spieldatum": "2026-10-03T09:30:00",
-      "Heimmannschaft": "Hellas Kagran B",
-      "Gastmannschaft": "Mannswörth B",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U9 C",
-      "Spielort": "Hellas Kagran Sport-Arena",
-      "Spielort Straße": "Natorpgasse 2",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.241765,
-      "Longitude": 16.444089
-    },
-    {
       "Spieldatum": "2026-10-03T10:00:00",
       "Heimmannschaft": "FavAC B",
       "Gastmannschaft": "Post SV B",
@@ -189747,19 +189643,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.28306,
       "Longitude": 16.409595
-    },
-    {
-      "Spieldatum": "2026-10-04T10:00:00",
-      "Heimmannschaft": "SU Schönbrunn B",
-      "Gastmannschaft": "Mannswörth B",
-      "Typ": "Männer",
-      "Liga": "B-Liga U11 B",
-      "Spielort": "Sportunion Schönbrunn",
-      "Spielort Straße": "Hervicusg. 13-15",
-      "Spielort PLZ": 1120,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.166628,
-      "Longitude": 16.304792
     },
     {
       "Spieldatum": "2026-10-04T10:00:00",
@@ -201996,19 +201879,6 @@
     },
     {
       "Spieldatum": "2026-10-17T16:00:00",
-      "Heimmannschaft": "Hellas Kagran B",
-      "Gastmannschaft": "Mannswörth B",
-      "Typ": "Männer",
-      "Liga": "B-Liga U11 B",
-      "Spielort": "Hellas Kagran Sport-Arena",
-      "Spielort Straße": "Natorpgasse 2",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.241765,
-      "Longitude": 16.444089
-    },
-    {
-      "Spieldatum": "2026-10-17T16:00:00",
       "Heimmannschaft": "Hellas Kagran",
       "Gastmannschaft": "Elite",
       "Typ": "Männer",
@@ -202975,19 +202845,6 @@
       "Gastmannschaft": "Mannswörth A",
       "Typ": "Männer",
       "Liga": "B-LIGA U9 B",
-      "Spielort": "ASK Erlaa",
-      "Spielort Straße": "Meischlgasse 26",
-      "Spielort PLZ": 1230,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.141549296954906,
-      "Longitude": 16.3216495513916
-    },
-    {
-      "Spieldatum": "2026-10-18T09:00:00",
-      "Heimmannschaft": "ASK Erlaa Torpedo 03 B",
-      "Gastmannschaft": "Mannswörth B",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U9 C",
       "Spielort": "ASK Erlaa",
       "Spielort Straße": "Meischlgasse 26",
       "Spielort PLZ": 1230,
@@ -204398,19 +204255,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.28306,
       "Longitude": 16.409595
-    },
-    {
-      "Spieldatum": "2026-10-18T14:00:00",
-      "Heimmannschaft": "Elite",
-      "Gastmannschaft": "UFC St. Georgen / Eisenstadt",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2026-10-18T14:00:00",
@@ -217921,19 +217765,6 @@
     },
     {
       "Spieldatum": "2026-11-08T10:45:00",
-      "Heimmannschaft": "Hirschstetten B",
-      "Gastmannschaft": "Mannswörth B",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U9 C",
-      "Spielort": "WFV-22 Hirschstetten",
-      "Spielort Straße": "Oberfeldgasse 41",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.241394,
-      "Longitude": 16.473635
-    },
-    {
-      "Spieldatum": "2026-11-08T10:45:00",
       "Heimmannschaft": "SK Rapid",
       "Gastmannschaft": "Post SV A",
       "Typ": "Männer",
@@ -218958,19 +218789,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240363,
       "Longitude": 16.335761
-    },
-    {
-      "Spieldatum": "2026-11-08T15:00:00",
-      "Heimmannschaft": "Rennweger SV",
-      "Gastmannschaft": "UFC St. Georgen / Eisenstadt",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "Rennweg",
-      "Spielort Straße": "Grasbergerg. 18",
-      "Spielort PLZ": 1030,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.183499,
-      "Longitude": 16.398671
     },
     {
       "Spieldatum": "2026-11-08T15:00:00",
@@ -222546,19 +222364,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.141549296954906,
       "Longitude": 16.3216495513916
-    },
-    {
-      "Spieldatum": "2026-11-14T16:00:00",
-      "Heimmannschaft": "UFC St. Georgen / Eisenstadt",
-      "Gastmannschaft": "Cro - Vienna",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "Gem.Wien Inzersdorf",
-      "Spielort Straße": "Vorarlberger Allee 22",
-      "Spielort PLZ": 1230,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.135722,
-      "Longitude": 16.344692
     },
     {
       "Spieldatum": "2026-11-14T16:00:00",
@@ -228984,19 +228789,6 @@
     },
     {
       "Spieldatum": "2026-11-21T18:30:00",
-      "Heimmannschaft": "Wiener Viktoria",
-      "Gastmannschaft": "UFC St. Georgen / Eisenstadt",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "Wr. Viktoria",
-      "Spielort Straße": "Oswaldg. 34",
-      "Spielort PLZ": 1120,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.167696,
-      "Longitude": 16.324931
-    },
-    {
-      "Spieldatum": "2026-11-21T18:30:00",
       "Heimmannschaft": "WAF pinova Telekom",
       "Gastmannschaft": "Schwechat SV",
       "Typ": "Männer",
@@ -230751,19 +230543,6 @@
       "Longitude": 16.407439
     },
     {
-      "Spieldatum": "2026-11-22T13:00:00",
-      "Heimmannschaft": "Mariahilf B",
-      "Gastmannschaft": "Mannswörth B",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U9 C",
-      "Spielort": "SGP Simmering",
-      "Spielort Straße": "Leberstr. 84",
-      "Spielort PLZ": 1110,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.1728,
-      "Longitude": 16.407439
-    },
-    {
       "Spieldatum": "2026-11-22T13:15:00",
       "Heimmannschaft": "Essling B",
       "Gastmannschaft": "Wienerberg 1921 B",
@@ -232468,19 +232247,6 @@
     },
     {
       "Spieldatum": "2026-11-28T10:30:00",
-      "Heimmannschaft": "DSV Fortuna 05 B",
-      "Gastmannschaft": "Mannswörth B",
-      "Typ": "Männer",
-      "Liga": "B-Liga U11 B",
-      "Spielort": "Fortuna 05",
-      "Spielort Straße": "Krottenbachstr. 53",
-      "Spielort PLZ": 1190,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.240363,
-      "Longitude": 16.335761
-    },
-    {
-      "Spieldatum": "2026-11-28T10:30:00",
       "Heimmannschaft": "FAC Wien A",
       "Gastmannschaft": "TWL Elektra",
       "Typ": "Männer",
@@ -232868,19 +232634,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.230013,
       "Longitude": 16.421625
-    },
-    {
-      "Spieldatum": "2026-11-28T14:00:00",
-      "Heimmannschaft": "UFC St. Georgen / Eisenstadt",
-      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "Gem.Wien Inzersdorf",
-      "Spielort Straße": "Vorarlberger Allee 22",
-      "Spielort PLZ": 1230,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.135722,
-      "Longitude": 16.344692
     },
     {
       "Spieldatum": "2026-11-28T14:00:00",
@@ -233752,19 +233505,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.157919,
       "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2026-11-29T22:22:00",
-      "Heimmannschaft": "UFC St. Georgen / Eisenstadt",
-      "Gastmannschaft": "Teco7 FC",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "Gem.Wien Inzersdorf",
-      "Spielort Straße": "Vorarlberger Allee 22",
-      "Spielort PLZ": 1230,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.135722,
-      "Longitude": 16.344692
     },
     {
       "Spieldatum": "2026-11-30T19:30:00",
@@ -234964,19 +234704,6 @@
     },
     {
       "Spieldatum": "2026-12-05T14:00:00",
-      "Heimmannschaft": "UFC St. Georgen / Eisenstadt",
-      "Gastmannschaft": "Hirschstetten",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "Gem.Wien Inzersdorf",
-      "Spielort Straße": "Vorarlberger Allee 22",
-      "Spielort PLZ": 1230,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.135722,
-      "Longitude": 16.344692
-    },
-    {
-      "Spieldatum": "2026-12-05T14:00:00",
       "Heimmannschaft": "FK Adige",
       "Gastmannschaft": "Inzersdorf",
       "Typ": "Männer",
@@ -235871,19 +235598,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.209699,
       "Longitude": 16.399002
-    },
-    {
-      "Spieldatum": "2026-12-06T22:22:00",
-      "Heimmannschaft": "Essling",
-      "Gastmannschaft": "UFC St. Georgen / Eisenstadt",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "Essling",
-      "Spielort Straße": "Kirschenallee 2-4",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.214036,
-      "Longitude": 16.519334
     },
     {
       "Spieldatum": "2026-12-06T22:22:00",
@@ -238345,7 +238059,7 @@
     {
       "Spieldatum": "2027-02-28T22:22:00",
       "Heimmannschaft": "Mariahilf A",
-      "Gastmannschaft": "Wiener Viktoria",
+      "Gastmannschaft": "SC Großfeld",
       "Typ": "Männer",
       "Liga": "C-LIGA U13 A",
       "Spielort": "SGP Simmering",
@@ -238358,7 +238072,7 @@
     {
       "Spieldatum": "2027-02-28T22:22:00",
       "Heimmannschaft": "Mariahilf A",
-      "Gastmannschaft": "SC Großfeld",
+      "Gastmannschaft": "Wiener Viktoria",
       "Typ": "Männer",
       "Liga": "C-LIGA U13 A",
       "Spielort": "SGP Simmering",
@@ -241214,19 +240928,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.141549296954906,
       "Longitude": 16.3216495513916
-    },
-    {
-      "Spieldatum": "2027-03-07T22:22:00",
-      "Heimmannschaft": "Ankerbrot",
-      "Gastmannschaft": "UFC St. Georgen / Eisenstadt",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "Franz Hölbl Anlage / Anker Arena",
-      "Spielort Straße": "Heuberggstättenstr. 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.159325,
-      "Longitude": 16.367574
     },
     {
       "Spieldatum": "2027-03-07T22:22:00",
@@ -253174,19 +252875,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.144813,
       "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "ASK Erlaa Torpedo 03",
-      "Gastmannschaft": "UFC St. Georgen / Eisenstadt",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "ASK Erlaa",
-      "Spielort Straße": "Meischlgasse 26",
-      "Spielort PLZ": 1230,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.141549296954906,
-      "Longitude": 16.3216495513916
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
@@ -266317,19 +266005,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.159325,
       "Longitude": 16.367574
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "Teco7 FC",
-      "Gastmannschaft": "UFC St. Georgen / Eisenstadt",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "ASKÖ XX",
-      "Spielort Straße": "Hopsagasse 5",
-      "Spielort PLZ": 1200,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.247288,
-      "Longitude": 16.371731
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
@@ -286184,32 +285859,6 @@
     },
     {
       "Spieldatum": "2027-05-02T22:22:00",
-      "Heimmannschaft": "Essling",
-      "Gastmannschaft": "Ankerbrot",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "Essling",
-      "Spielort Straße": "Kirschenallee 2-4",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.214036,
-      "Longitude": 16.519334
-    },
-    {
-      "Spieldatum": "2027-05-02T22:22:00",
-      "Heimmannschaft": "Hirschstetten",
-      "Gastmannschaft": "UFC St. Georgen / Eisenstadt",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "WFV-22 Hirschstetten",
-      "Spielort Straße": "Oberfeldgasse 41",
-      "Spielort PLZ": 1220,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.241394,
-      "Longitude": 16.473635
-    },
-    {
-      "Spieldatum": "2027-05-02T22:22:00",
       "Heimmannschaft": "Rennweger SV",
       "Gastmannschaft": "Elite",
       "Typ": "Männer",
@@ -300195,19 +299844,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.159325,
       "Longitude": 16.367574
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "Cro - Vienna",
-      "Gastmannschaft": "UFC St. Georgen / Eisenstadt",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
-      "Spielort Straße": "Eibesbrunnergasse 13",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.16619991249413,
-      "Longitude": 16.336755752563477
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
