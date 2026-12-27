@@ -156575,7 +156575,7 @@
     {
       "Spieldatum": "2026-06-07T22:22:00",
       "Heimmannschaft": "Inzersdorf",
-      "Gastmannschaft": "FC Mauerwerk Immo",
+      "Gastmannschaft": "ASV 13 B",
       "Typ": "Männer",
       "Liga": "C-LIGA U12 C",
       "Spielort": "Gem.Wien Inzersdorf",
@@ -156588,7 +156588,7 @@
     {
       "Spieldatum": "2026-06-07T22:22:00",
       "Heimmannschaft": "Inzersdorf",
-      "Gastmannschaft": "ASV 13 B",
+      "Gastmannschaft": "FC Mauerwerk Immo",
       "Typ": "Männer",
       "Liga": "C-LIGA U12 C",
       "Spielort": "Gem.Wien Inzersdorf",
@@ -236940,6 +236940,19 @@
     },
     {
       "Spieldatum": "2027-02-26T18:00:00",
+      "Heimmannschaft": "Cro - Vienna",
+      "Gastmannschaft": "SV Essling",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga",
+      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
+      "Spielort Straße": "Eibesbrunnergasse 13",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.16619991249413,
+      "Longitude": 16.336755752563477
+    },
+    {
+      "Spieldatum": "2027-02-26T18:00:00",
       "Heimmannschaft": "1.Simmeringer SC",
       "Gastmannschaft": "SV Dinamo Helfort",
       "Typ": "Männer",
@@ -236976,6 +236989,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.226636,
       "Longitude": 16.311161
+    },
+    {
+      "Spieldatum": "2027-02-26T20:00:00",
+      "Heimmannschaft": "Cro - Vienna",
+      "Gastmannschaft": "Essling",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga U23",
+      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
+      "Spielort Straße": "Eibesbrunnergasse 13",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.16619991249413,
+      "Longitude": 16.336755752563477
     },
     {
       "Spieldatum": "2027-02-26T20:00:00",
@@ -237551,19 +237577,6 @@
     },
     {
       "Spieldatum": "2027-02-28T21:59:00",
-      "Heimmannschaft": "Cro - Vienna",
-      "Gastmannschaft": "Essling",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
-      "Spielort Straße": "Eibesbrunnergasse 13",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.16619991249413,
-      "Longitude": 16.336755752563477
-    },
-    {
-      "Spieldatum": "2027-02-28T21:59:00",
       "Heimmannschaft": "Sportunion Schönbrunn",
       "Gastmannschaft": "Mannswörth",
       "Typ": "Männer",
@@ -238059,7 +238072,7 @@
     {
       "Spieldatum": "2027-02-28T22:22:00",
       "Heimmannschaft": "Mariahilf A",
-      "Gastmannschaft": "SC Großfeld",
+      "Gastmannschaft": "Wiener Viktoria",
       "Typ": "Männer",
       "Liga": "C-LIGA U13 A",
       "Spielort": "SGP Simmering",
@@ -238072,7 +238085,7 @@
     {
       "Spieldatum": "2027-02-28T22:22:00",
       "Heimmannschaft": "Mariahilf A",
-      "Gastmannschaft": "Wiener Viktoria",
+      "Gastmannschaft": "SC Großfeld",
       "Typ": "Männer",
       "Liga": "C-LIGA U13 A",
       "Spielort": "SGP Simmering",
@@ -238848,19 +238861,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.163089,
       "Longitude": 16.276184
-    },
-    {
-      "Spieldatum": "2027-02-28T23:59:00",
-      "Heimmannschaft": "Cro - Vienna",
-      "Gastmannschaft": "SV Essling",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga",
-      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
-      "Spielort Straße": "Eibesbrunnergasse 13",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.16619991249413,
-      "Longitude": 16.336755752563477
     },
     {
       "Spieldatum": "2027-02-28T23:59:00",
@@ -242699,6 +242699,19 @@
     },
     {
       "Spieldatum": "2027-03-12T18:00:00",
+      "Heimmannschaft": "Cro - Vienna",
+      "Gastmannschaft": "Ankerbrot",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga",
+      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
+      "Spielort Straße": "Eibesbrunnergasse 13",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.16619991249413,
+      "Longitude": 16.336755752563477
+    },
+    {
+      "Spieldatum": "2027-03-12T18:00:00",
       "Heimmannschaft": "KSC / FCB Donaustadt",
       "Gastmannschaft": "NAC",
       "Typ": "Männer",
@@ -242748,6 +242761,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165064,
       "Longitude": 16.425843
+    },
+    {
+      "Spieldatum": "2027-03-12T20:00:00",
+      "Heimmannschaft": "Cro - Vienna",
+      "Gastmannschaft": "Ankerbrot",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga U23",
+      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
+      "Spielort Straße": "Eibesbrunnergasse 13",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.16619991249413,
+      "Longitude": 16.336755752563477
     },
     {
       "Spieldatum": "2027-03-12T20:00:00",
@@ -244074,19 +244100,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.163089,
       "Longitude": 16.276184
-    },
-    {
-      "Spieldatum": "2027-03-14T21:59:00",
-      "Heimmannschaft": "Cro - Vienna",
-      "Gastmannschaft": "Ankerbrot",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
-      "Spielort Straße": "Eibesbrunnergasse 13",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.16619991249413,
-      "Longitude": 16.336755752563477
     },
     {
       "Spieldatum": "2027-03-14T21:59:00",
@@ -248429,19 +248442,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.163089,
       "Longitude": 16.276184
-    },
-    {
-      "Spieldatum": "2027-03-14T23:59:00",
-      "Heimmannschaft": "Cro - Vienna",
-      "Gastmannschaft": "Ankerbrot",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga",
-      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
-      "Spielort Straße": "Eibesbrunnergasse 13",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.16619991249413,
-      "Longitude": 16.336755752563477
     },
     {
       "Spieldatum": "2027-03-14T23:59:00",
@@ -255413,6 +255413,19 @@
     },
     {
       "Spieldatum": "2027-04-02T18:00:00",
+      "Heimmannschaft": "Cro - Vienna",
+      "Gastmannschaft": "SC Ostbahn XI",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga",
+      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
+      "Spielort Straße": "Eibesbrunnergasse 13",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.16619991249413,
+      "Longitude": 16.336755752563477
+    },
+    {
+      "Spieldatum": "2027-04-02T18:00:00",
       "Heimmannschaft": "Red Star Penzing",
       "Gastmannschaft": "Marswiese",
       "Typ": "Männer",
@@ -255449,6 +255462,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.226636,
       "Longitude": 16.311161
+    },
+    {
+      "Spieldatum": "2027-04-02T20:00:00",
+      "Heimmannschaft": "Cro - Vienna",
+      "Gastmannschaft": "Ostbahn XI",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga U23",
+      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
+      "Spielort Straße": "Eibesbrunnergasse 13",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.16619991249413,
+      "Longitude": 16.336755752563477
     },
     {
       "Spieldatum": "2027-04-02T20:00:00",
@@ -256463,19 +256489,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.163089,
       "Longitude": 16.276184
-    },
-    {
-      "Spieldatum": "2027-04-04T21:59:00",
-      "Heimmannschaft": "Cro - Vienna",
-      "Gastmannschaft": "Ostbahn XI",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
-      "Spielort Straße": "Eibesbrunnergasse 13",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.16619991249413,
-      "Longitude": 16.336755752563477
     },
     {
       "Spieldatum": "2027-04-04T21:59:00",
@@ -261169,19 +261182,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.163089,
       "Longitude": 16.276184
-    },
-    {
-      "Spieldatum": "2027-04-04T23:59:00",
-      "Heimmannschaft": "Cro - Vienna",
-      "Gastmannschaft": "SC Ostbahn XI",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga",
-      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
-      "Spielort Straße": "Eibesbrunnergasse 13",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.16619991249413,
-      "Longitude": 16.336755752563477
     },
     {
       "Spieldatum": "2027-04-04T23:59:00",
@@ -269115,6 +269115,19 @@
     },
     {
       "Spieldatum": "2027-04-16T18:00:00",
+      "Heimmannschaft": "Cro - Vienna",
+      "Gastmannschaft": "Royal Persia",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga",
+      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
+      "Spielort Straße": "Eibesbrunnergasse 13",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.16619991249413,
+      "Longitude": 16.336755752563477
+    },
+    {
+      "Spieldatum": "2027-04-16T18:00:00",
       "Heimmannschaft": "TWL Elektra",
       "Gastmannschaft": "Red Star Penzing",
       "Typ": "Männer",
@@ -269177,6 +269190,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.226636,
       "Longitude": 16.311161
+    },
+    {
+      "Spieldatum": "2027-04-16T20:00:00",
+      "Heimmannschaft": "Cro - Vienna",
+      "Gastmannschaft": "Royal Persia",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga U23",
+      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
+      "Spielort Straße": "Eibesbrunnergasse 13",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.16619991249413,
+      "Longitude": 16.336755752563477
     },
     {
       "Spieldatum": "2027-04-16T20:15:00",
@@ -270100,19 +270126,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.163089,
       "Longitude": 16.276184
-    },
-    {
-      "Spieldatum": "2027-04-18T21:59:00",
-      "Heimmannschaft": "Cro - Vienna",
-      "Gastmannschaft": "Royal Persia",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
-      "Spielort Straße": "Eibesbrunnergasse 13",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.16619991249413,
-      "Longitude": 16.336755752563477
     },
     {
       "Spieldatum": "2027-04-18T21:59:00",
@@ -274598,19 +274611,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.163089,
       "Longitude": 16.276184
-    },
-    {
-      "Spieldatum": "2027-04-18T23:59:00",
-      "Heimmannschaft": "Cro - Vienna",
-      "Gastmannschaft": "Royal Persia",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga",
-      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
-      "Spielort Straße": "Eibesbrunnergasse 13",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.16619991249413,
-      "Longitude": 16.336755752563477
     },
     {
       "Spieldatum": "2027-04-18T23:59:00",
@@ -282713,6 +282713,19 @@
     },
     {
       "Spieldatum": "2027-04-30T18:00:00",
+      "Heimmannschaft": "Cro - Vienna",
+      "Gastmannschaft": "SC Mannswörth",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga",
+      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
+      "Spielort Straße": "Eibesbrunnergasse 13",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.16619991249413,
+      "Longitude": 16.336755752563477
+    },
+    {
+      "Spieldatum": "2027-04-30T18:00:00",
       "Heimmannschaft": "TWL Elektra",
       "Gastmannschaft": "Post SV",
       "Typ": "Männer",
@@ -282762,6 +282775,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.226636,
       "Longitude": 16.311161
+    },
+    {
+      "Spieldatum": "2027-04-30T20:00:00",
+      "Heimmannschaft": "Cro - Vienna",
+      "Gastmannschaft": "Mannswörth",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga U23",
+      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
+      "Spielort Straße": "Eibesbrunnergasse 13",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.16619991249413,
+      "Longitude": 16.336755752563477
     },
     {
       "Spieldatum": "2027-04-30T20:15:00",
@@ -283193,6 +283219,32 @@
       "Longitude": 16.309532
     },
     {
+      "Spieldatum": "2027-05-02T09:00:00",
+      "Heimmannschaft": "Elite A",
+      "Gastmannschaft": "KSC / FCB Donaustadt A",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U10 B",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
+    },
+    {
+      "Spieldatum": "2027-05-02T09:00:00",
+      "Heimmannschaft": "Elite B",
+      "Gastmannschaft": "KSC / FCB Donaustadt B",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U10 C",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
+    },
+    {
       "Spieldatum": "2027-05-02T10:00:00",
       "Heimmannschaft": "FAC Wien C",
       "Gastmannschaft": "Columbia Floridsdorf B",
@@ -283230,6 +283282,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.28306,
       "Longitude": 16.409595
+    },
+    {
+      "Spieldatum": "2027-05-02T10:30:00",
+      "Heimmannschaft": "Elite",
+      "Gastmannschaft": "SU Schönbrunn",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 H",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
+    },
+    {
+      "Spieldatum": "2027-05-02T10:30:00",
+      "Heimmannschaft": "Elite C",
+      "Gastmannschaft": "Kalksburg - Rodaun",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U10",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-02T10:45:00",
@@ -283324,6 +283402,19 @@
     },
     {
       "Spieldatum": "2027-05-02T12:00:00",
+      "Heimmannschaft": "Elite A",
+      "Gastmannschaft": "Football ProSchool Vienna",
+      "Typ": "Männer",
+      "Liga": "C-Liga U11 A",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
+    },
+    {
+      "Spieldatum": "2027-05-02T12:00:00",
       "Heimmannschaft": "DSG Football School",
       "Gastmannschaft": "Dsg T.Hietzing",
       "Typ": "Männer",
@@ -283386,6 +283477,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.207304,
       "Longitude": 16.428909
+    },
+    {
+      "Spieldatum": "2027-05-02T14:00:00",
+      "Heimmannschaft": "Elite B",
+      "Gastmannschaft": "DSG Football School",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U11 B",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
+    },
+    {
+      "Spieldatum": "2027-05-02T14:00:00",
+      "Heimmannschaft": "Elite",
+      "Gastmannschaft": "Hellas Kagran",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U15",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-02T14:00:00",
@@ -283633,19 +283750,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.159325,
       "Longitude": 16.367574
-    },
-    {
-      "Spieldatum": "2027-05-02T21:59:00",
-      "Heimmannschaft": "Cro - Vienna",
-      "Gastmannschaft": "Mannswörth",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
-      "Spielort Straße": "Eibesbrunnergasse 13",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.16619991249413,
-      "Longitude": 16.336755752563477
     },
     {
       "Spieldatum": "2027-05-02T21:59:00",
@@ -285235,19 +285339,6 @@
     },
     {
       "Spieldatum": "2027-05-02T22:22:00",
-      "Heimmannschaft": "Elite",
-      "Gastmannschaft": "SU Schönbrunn",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 H",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
-    },
-    {
-      "Spieldatum": "2027-05-02T22:22:00",
       "Heimmannschaft": "Kalksburg - Rodaun",
       "Gastmannschaft": "1210 Wien",
       "Typ": "Männer",
@@ -285443,19 +285534,6 @@
     },
     {
       "Spieldatum": "2027-05-02T22:22:00",
-      "Heimmannschaft": "Elite A",
-      "Gastmannschaft": "KSC / FCB Donaustadt A",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U10 B",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
-    },
-    {
-      "Spieldatum": "2027-05-02T22:22:00",
       "Heimmannschaft": "Hirschstetten A",
       "Gastmannschaft": "A XIII Auhof Center A",
       "Typ": "Männer",
@@ -285492,19 +285570,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.1728,
       "Longitude": 16.407439
-    },
-    {
-      "Spieldatum": "2027-05-02T22:22:00",
-      "Heimmannschaft": "Elite B",
-      "Gastmannschaft": "KSC / FCB Donaustadt B",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U10 C",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-02T22:22:00",
@@ -286132,19 +286197,6 @@
     },
     {
       "Spieldatum": "2027-05-02T22:22:00",
-      "Heimmannschaft": "Elite C",
-      "Gastmannschaft": "Kalksburg - Rodaun",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U10",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
-    },
-    {
-      "Spieldatum": "2027-05-02T22:22:00",
       "Heimmannschaft": "FCJ Alt - Ottakring",
       "Gastmannschaft": "Royal Persia",
       "Typ": "Männer",
@@ -286194,19 +286246,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.167696,
       "Longitude": 16.324931
-    },
-    {
-      "Spieldatum": "2027-05-02T22:22:00",
-      "Heimmannschaft": "Elite B",
-      "Gastmannschaft": "DSG Football School",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U11 B",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-02T22:22:00",
@@ -286613,19 +286652,6 @@
     },
     {
       "Spieldatum": "2027-05-02T22:22:00",
-      "Heimmannschaft": "Elite",
-      "Gastmannschaft": "Hellas Kagran",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U15",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
-    },
-    {
-      "Spieldatum": "2027-05-02T22:22:00",
       "Heimmannschaft": "Hirschstetten",
       "Gastmannschaft": "DSG Aurora Athletics",
       "Typ": "Männer",
@@ -286857,19 +286883,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.242739,
       "Longitude": 16.370454
-    },
-    {
-      "Spieldatum": "2027-05-02T22:22:00",
-      "Heimmannschaft": "Elite A",
-      "Gastmannschaft": "Football ProSchool Vienna",
-      "Typ": "Männer",
-      "Liga": "C-Liga U11 A",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-02T22:22:00",
@@ -288160,19 +288173,6 @@
     },
     {
       "Spieldatum": "2027-05-02T23:59:00",
-      "Heimmannschaft": "Cro - Vienna",
-      "Gastmannschaft": "SC Mannswörth",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga",
-      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
-      "Spielort Straße": "Eibesbrunnergasse 13",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.16619991249413,
-      "Longitude": 16.336755752563477
-    },
-    {
-      "Spieldatum": "2027-05-02T23:59:00",
       "Heimmannschaft": "FC Stadlau",
       "Gastmannschaft": "Gersthofer SV",
       "Typ": "Männer",
@@ -288677,6 +288677,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.28306,
       "Longitude": 16.409595
+    },
+    {
+      "Spieldatum": "2027-05-05T20:00:00",
+      "Heimmannschaft": "Elite",
+      "Gastmannschaft": "Mannswörth",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U18",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-06T17:00:00",
@@ -289213,6 +289226,19 @@
     },
     {
       "Spieldatum": "2027-05-08T09:00:00",
+      "Heimmannschaft": "Elite",
+      "Gastmannschaft": "A XIII Auhof Center",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 H",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
+    },
+    {
+      "Spieldatum": "2027-05-08T09:00:00",
       "Heimmannschaft": "WAF pinova Telekom",
       "Gastmannschaft": "Gerasdorf Stammersdorf A",
       "Typ": "Männer",
@@ -289223,6 +289249,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.239916,
       "Longitude": 16.377702
+    },
+    {
+      "Spieldatum": "2027-05-08T09:00:00",
+      "Heimmannschaft": "Elite A",
+      "Gastmannschaft": "Mannswörth A",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U9 B",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-08T09:00:00",
@@ -289355,6 +289394,19 @@
       "Longitude": 16.377702
     },
     {
+      "Spieldatum": "2027-05-08T10:30:00",
+      "Heimmannschaft": "Elite",
+      "Gastmannschaft": "FC Seestadt",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 E",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
+    },
+    {
       "Spieldatum": "2027-05-08T11:00:00",
       "Heimmannschaft": "First Vienna FC 1894 G",
       "Gastmannschaft": "ASK Erlaa Torpedo 03 G",
@@ -289421,6 +289473,19 @@
     },
     {
       "Spieldatum": "2027-05-08T12:00:00",
+      "Heimmannschaft": "Elite G",
+      "Gastmannschaft": "Aspern",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 G",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
+    },
+    {
+      "Spieldatum": "2027-05-08T12:00:00",
       "Heimmannschaft": "1210 Wien",
       "Gastmannschaft": "NAC",
       "Typ": "Männer",
@@ -289444,6 +289509,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.28306,
       "Longitude": 16.409595
+    },
+    {
+      "Spieldatum": "2027-05-08T12:00:00",
+      "Heimmannschaft": "Elite A",
+      "Gastmannschaft": "Wiener Viktoria",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U14 A",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-08T12:00:00",
@@ -289486,6 +289564,19 @@
     },
     {
       "Spieldatum": "2027-05-08T14:00:00",
+      "Heimmannschaft": "Elite",
+      "Gastmannschaft": "Gersthofer SV",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U16",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
+    },
+    {
+      "Spieldatum": "2027-05-08T14:00:00",
       "Heimmannschaft": "WAF pinova Telekom B",
       "Gastmannschaft": "Wiener Akademik B",
       "Typ": "Männer",
@@ -289509,6 +289600,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.163089,
       "Longitude": 16.276184
+    },
+    {
+      "Spieldatum": "2027-05-08T14:00:00",
+      "Heimmannschaft": "Elite B",
+      "Gastmannschaft": "Marswiese B",
+      "Typ": "Männer",
+      "Liga": "WFV Mädchenliga U12",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-08T14:00:00",
@@ -289613,6 +289717,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.239916,
       "Longitude": 16.377702
+    },
+    {
+      "Spieldatum": "2027-05-08T16:00:00",
+      "Heimmannschaft": "Elite B",
+      "Gastmannschaft": "DSV Fortuna 05 B",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U14 B",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-08T16:00:00",
@@ -289759,6 +289876,32 @@
     },
     {
       "Spieldatum": "2027-05-09T09:00:00",
+      "Heimmannschaft": "Elite A",
+      "Gastmannschaft": "Hirschstetten A",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U10 B",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
+    },
+    {
+      "Spieldatum": "2027-05-09T09:00:00",
+      "Heimmannschaft": "Elite B",
+      "Gastmannschaft": "Hirschstetten B",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U10 C",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
+    },
+    {
+      "Spieldatum": "2027-05-09T09:00:00",
       "Heimmannschaft": "1210 Wien",
       "Gastmannschaft": "NAC",
       "Typ": "Männer",
@@ -289823,6 +289966,19 @@
       "Longitude": 16.3925
     },
     {
+      "Spieldatum": "2027-05-09T10:30:00",
+      "Heimmannschaft": "Elite C",
+      "Gastmannschaft": "Liesing ASK",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U10",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
+    },
+    {
       "Spieldatum": "2027-05-09T11:15:00",
       "Heimmannschaft": "WAF pinova Telekom",
       "Gastmannschaft": "Red Star Penzing",
@@ -289863,6 +290019,19 @@
     },
     {
       "Spieldatum": "2027-05-09T12:00:00",
+      "Heimmannschaft": "Elite",
+      "Gastmannschaft": "Wiener Viktoria",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U13 A",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
+    },
+    {
+      "Spieldatum": "2027-05-09T12:00:00",
       "Heimmannschaft": "DSG Football School",
       "Gastmannschaft": "Teco7 FC",
       "Typ": "Männer",
@@ -289873,6 +290042,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.28306,
       "Longitude": 16.409595
+    },
+    {
+      "Spieldatum": "2027-05-09T12:00:00",
+      "Heimmannschaft": "Elite A",
+      "Gastmannschaft": "Mariahilf A",
+      "Typ": "Männer",
+      "Liga": "C-Liga U11 A",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-09T13:30:00",
@@ -289914,6 +290096,19 @@
       "Longitude": 16.3925
     },
     {
+      "Spieldatum": "2027-05-09T13:30:00",
+      "Heimmannschaft": "Elite B",
+      "Gastmannschaft": "Mariahilf B",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U11 B",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
+    },
+    {
       "Spieldatum": "2027-05-09T14:00:00",
       "Heimmannschaft": "DSG Football School",
       "Gastmannschaft": "Liesing ASK",
@@ -289925,6 +290120,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.28306,
       "Longitude": 16.409595
+    },
+    {
+      "Spieldatum": "2027-05-09T14:00:00",
+      "Heimmannschaft": "Elite",
+      "Gastmannschaft": "Hirschstetten",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U15",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-09T14:00:00",
@@ -289953,6 +290161,19 @@
       "Longitude": 16.377702
     },
     {
+      "Spieldatum": "2027-05-09T15:00:00",
+      "Heimmannschaft": "Elite",
+      "Gastmannschaft": "Wiener Viktoria",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U12 A",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
+    },
+    {
       "Spieldatum": "2027-05-09T15:30:00",
       "Heimmannschaft": "FAC Wien A",
       "Gastmannschaft": "Post SV A",
@@ -289977,6 +290198,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.239916,
       "Longitude": 16.377702
+    },
+    {
+      "Spieldatum": "2027-05-09T16:00:00",
+      "Heimmannschaft": "Elite",
+      "Gastmannschaft": "Cro - Vienna",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U17",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-09T16:00:00",
@@ -291293,19 +291527,6 @@
     },
     {
       "Spieldatum": "2027-05-09T22:22:00",
-      "Heimmannschaft": "Elite",
-      "Gastmannschaft": "FC Seestadt",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U7 E",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
-    },
-    {
-      "Spieldatum": "2027-05-09T22:22:00",
       "Heimmannschaft": "Hellas Kagran",
       "Gastmannschaft": "First Vienna FC 1894 G",
       "Typ": "Männer",
@@ -291774,19 +291995,6 @@
     },
     {
       "Spieldatum": "2027-05-09T22:22:00",
-      "Heimmannschaft": "Elite G",
-      "Gastmannschaft": "Aspern",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 G",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
-    },
-    {
-      "Spieldatum": "2027-05-09T22:22:00",
       "Heimmannschaft": "Football ProSchool Vienna",
       "Gastmannschaft": "Vienna 2016",
       "Typ": "Männer",
@@ -291823,19 +292031,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.183499,
       "Longitude": 16.398671
-    },
-    {
-      "Spieldatum": "2027-05-09T22:22:00",
-      "Heimmannschaft": "Elite",
-      "Gastmannschaft": "A XIII Auhof Center",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 H",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-09T22:22:00",
@@ -292073,19 +292268,6 @@
     },
     {
       "Spieldatum": "2027-05-09T22:22:00",
-      "Heimmannschaft": "Elite A",
-      "Gastmannschaft": "Hirschstetten A",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U10 B",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
-    },
-    {
-      "Spieldatum": "2027-05-09T22:22:00",
       "Heimmannschaft": "Hellas Kagran A",
       "Gastmannschaft": "Kapellerfeld A",
       "Typ": "Männer",
@@ -292148,19 +292330,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.141549296954906,
       "Longitude": 16.3216495513916
-    },
-    {
-      "Spieldatum": "2027-05-09T22:22:00",
-      "Heimmannschaft": "Elite B",
-      "Gastmannschaft": "Hirschstetten B",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U10 C",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-09T22:22:00",
@@ -292515,19 +292684,6 @@
     },
     {
       "Spieldatum": "2027-05-09T22:22:00",
-      "Heimmannschaft": "Elite",
-      "Gastmannschaft": "Gersthofer SV",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U16",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
-    },
-    {
-      "Spieldatum": "2027-05-09T22:22:00",
       "Heimmannschaft": "Hellas Kagran",
       "Gastmannschaft": "Cro - Vienna A",
       "Typ": "Männer",
@@ -292580,19 +292736,6 @@
     },
     {
       "Spieldatum": "2027-05-09T22:22:00",
-      "Heimmannschaft": "Elite",
-      "Gastmannschaft": "Cro - Vienna",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
-    },
-    {
-      "Spieldatum": "2027-05-09T22:22:00",
       "Heimmannschaft": "Hirschstetten",
       "Gastmannschaft": "Essling",
       "Typ": "Männer",
@@ -292642,19 +292785,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.141549296954906,
       "Longitude": 16.3216495513916
-    },
-    {
-      "Spieldatum": "2027-05-09T22:22:00",
-      "Heimmannschaft": "Elite",
-      "Gastmannschaft": "Mannswörth",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U18",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-09T22:22:00",
@@ -292798,19 +292928,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.141549296954906,
       "Longitude": 16.3216495513916
-    },
-    {
-      "Spieldatum": "2027-05-09T22:22:00",
-      "Heimmannschaft": "Elite A",
-      "Gastmannschaft": "Mannswörth A",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U9 B",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-09T22:22:00",
@@ -292970,19 +293087,6 @@
     },
     {
       "Spieldatum": "2027-05-09T22:22:00",
-      "Heimmannschaft": "Elite C",
-      "Gastmannschaft": "Liesing ASK",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U10",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
-    },
-    {
-      "Spieldatum": "2027-05-09T22:22:00",
       "Heimmannschaft": "Kalksburg - Rodaun",
       "Gastmannschaft": "FCJ Alt - Ottakring",
       "Typ": "Männer",
@@ -293048,19 +293152,6 @@
     },
     {
       "Spieldatum": "2027-05-09T22:22:00",
-      "Heimmannschaft": "Elite B",
-      "Gastmannschaft": "Mariahilf B",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U11 B",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
-    },
-    {
-      "Spieldatum": "2027-05-09T22:22:00",
       "Heimmannschaft": "Royal Persia",
       "Gastmannschaft": "FC Seestadt",
       "Typ": "Männer",
@@ -293097,19 +293188,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.214871,
       "Longitude": 16.48207
-    },
-    {
-      "Spieldatum": "2027-05-09T22:22:00",
-      "Heimmannschaft": "Elite",
-      "Gastmannschaft": "Wiener Viktoria",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U12 A",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-09T22:22:00",
@@ -293227,19 +293305,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.214871,
       "Longitude": 16.48207
-    },
-    {
-      "Spieldatum": "2027-05-09T22:22:00",
-      "Heimmannschaft": "Elite",
-      "Gastmannschaft": "Wiener Viktoria",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U13 A",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-09T22:22:00",
@@ -293412,19 +293477,6 @@
     },
     {
       "Spieldatum": "2027-05-09T22:22:00",
-      "Heimmannschaft": "Elite A",
-      "Gastmannschaft": "Wiener Viktoria",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U14 A",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
-    },
-    {
-      "Spieldatum": "2027-05-09T22:22:00",
       "Heimmannschaft": "FCJ Alt - Ottakring",
       "Gastmannschaft": "SC Großfeld",
       "Typ": "Männer",
@@ -293474,32 +293526,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.205946,
       "Longitude": 16.310258
-    },
-    {
-      "Spieldatum": "2027-05-09T22:22:00",
-      "Heimmannschaft": "Elite B",
-      "Gastmannschaft": "DSV Fortuna 05 B",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U14 B",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
-    },
-    {
-      "Spieldatum": "2027-05-09T22:22:00",
-      "Heimmannschaft": "Elite",
-      "Gastmannschaft": "Hirschstetten",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U15",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-09T22:22:00",
@@ -293685,19 +293711,6 @@
     },
     {
       "Spieldatum": "2027-05-09T22:22:00",
-      "Heimmannschaft": "Elite A",
-      "Gastmannschaft": "Mariahilf A",
-      "Typ": "Männer",
-      "Liga": "C-Liga U11 A",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
-    },
-    {
-      "Spieldatum": "2027-05-09T22:22:00",
       "Heimmannschaft": "Football ProSchool Vienna",
       "Gastmannschaft": "Rennweger SV A",
       "Typ": "Männer",
@@ -293760,19 +293773,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.141549296954906,
       "Longitude": 16.3216495513916
-    },
-    {
-      "Spieldatum": "2027-05-09T22:22:00",
-      "Heimmannschaft": "Elite B",
-      "Gastmannschaft": "Marswiese B",
-      "Typ": "Männer",
-      "Liga": "WFV Mädchenliga U12",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-09T22:22:00",
@@ -296558,6 +296558,19 @@
     },
     {
       "Spieldatum": "2027-05-21T18:00:00",
+      "Heimmannschaft": "Cro - Vienna",
+      "Gastmannschaft": "Kapellerfeld",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga",
+      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
+      "Spielort Straße": "Eibesbrunnergasse 13",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.16619991249413,
+      "Longitude": 16.336755752563477
+    },
+    {
+      "Spieldatum": "2027-05-21T18:00:00",
       "Heimmannschaft": "Inzersdorf",
       "Gastmannschaft": "FK Adige",
       "Typ": "Männer",
@@ -297260,6 +297273,19 @@
     },
     {
       "Spieldatum": "2027-05-22T20:00:00",
+      "Heimmannschaft": "Cro - Vienna",
+      "Gastmannschaft": "Kapellerfeld",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga U23",
+      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
+      "Spielort Straße": "Eibesbrunnergasse 13",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.16619991249413,
+      "Longitude": 16.336755752563477
+    },
+    {
+      "Spieldatum": "2027-05-22T20:00:00",
       "Heimmannschaft": "DSG Südtirol 07",
       "Gastmannschaft": "DSG Magic Unicorns",
       "Typ": "Männer",
@@ -297790,19 +297816,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.269294,
       "Longitude": 16.38053
-    },
-    {
-      "Spieldatum": "2027-05-23T21:59:00",
-      "Heimmannschaft": "Cro - Vienna",
-      "Gastmannschaft": "Kapellerfeld",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
-      "Spielort Straße": "Eibesbrunnergasse 13",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.16619991249413,
-      "Longitude": 16.336755752563477
     },
     {
       "Spieldatum": "2027-05-23T21:59:00",
@@ -301979,19 +301992,6 @@
     },
     {
       "Spieldatum": "2027-05-23T23:59:00",
-      "Heimmannschaft": "Cro - Vienna",
-      "Gastmannschaft": "Kapellerfeld",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga",
-      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
-      "Spielort Straße": "Eibesbrunnergasse 13",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.16619991249413,
-      "Longitude": 16.336755752563477
-    },
-    {
-      "Spieldatum": "2027-05-23T23:59:00",
       "Heimmannschaft": "FC Stadlau",
       "Gastmannschaft": "ASV 13",
       "Typ": "Männer",
@@ -302550,6 +302550,19 @@
       "Longitude": 16.409595
     },
     {
+      "Spieldatum": "2027-05-26T20:00:00",
+      "Heimmannschaft": "Elite",
+      "Gastmannschaft": "SC Großfeld",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U18",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
+    },
+    {
       "Spieldatum": "2027-05-27T17:00:00",
       "Heimmannschaft": "DSV Fortuna 05",
       "Gastmannschaft": "Ankerbrot",
@@ -303045,6 +303058,19 @@
     },
     {
       "Spieldatum": "2027-05-29T09:00:00",
+      "Heimmannschaft": "Elite A",
+      "Gastmannschaft": "Ankerbrot A",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U9 B",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
+    },
+    {
+      "Spieldatum": "2027-05-29T09:00:00",
       "Heimmannschaft": "FAC Wien A",
       "Gastmannschaft": "Schwechat SV A",
       "Typ": "Männer",
@@ -303135,6 +303161,19 @@
       "Longitude": 16.377702
     },
     {
+      "Spieldatum": "2027-05-29T10:30:00",
+      "Heimmannschaft": "Elite B",
+      "Gastmannschaft": "Ankerbrot B",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U9 C",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
+    },
+    {
       "Spieldatum": "2027-05-29T11:45:00",
       "Heimmannschaft": "FAC Wien A",
       "Gastmannschaft": "Schwechat SV A",
@@ -303175,6 +303214,19 @@
     },
     {
       "Spieldatum": "2027-05-29T12:00:00",
+      "Heimmannschaft": "Elite G",
+      "Gastmannschaft": "Donau C",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 G",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
+    },
+    {
+      "Spieldatum": "2027-05-29T12:00:00",
       "Heimmannschaft": "DSG Football School",
       "Gastmannschaft": "First Vienna FC 1894 G",
       "Typ": "Männer",
@@ -303185,6 +303237,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.28306,
       "Longitude": 16.409595
+    },
+    {
+      "Spieldatum": "2027-05-29T12:00:00",
+      "Heimmannschaft": "Elite A",
+      "Gastmannschaft": "Kapellerfeld",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U14 A",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-29T12:00:00",
@@ -303253,6 +303318,19 @@
     },
     {
       "Spieldatum": "2027-05-29T14:00:00",
+      "Heimmannschaft": "Elite",
+      "Gastmannschaft": "SC Großfeld",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U16",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
+    },
+    {
+      "Spieldatum": "2027-05-29T14:00:00",
       "Heimmannschaft": "Wienerberg 1921 1b",
       "Gastmannschaft": "Rennweger SV",
       "Typ": "Männer",
@@ -303263,6 +303341,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.157919,
       "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-05-29T14:00:00",
+      "Heimmannschaft": "Elite B",
+      "Gastmannschaft": "Altera Porta",
+      "Typ": "Männer",
+      "Liga": "WFV Mädchenliga U12",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-29T14:00:00",
@@ -303447,6 +303538,32 @@
       "Longitude": 16.3925
     },
     {
+      "Spieldatum": "2027-05-30T09:00:00",
+      "Heimmannschaft": "Elite A",
+      "Gastmannschaft": "Inzersdorf A",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U10 B",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
+    },
+    {
+      "Spieldatum": "2027-05-30T09:00:00",
+      "Heimmannschaft": "Elite B",
+      "Gastmannschaft": "Inzersdorf B",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U10 C",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
+    },
+    {
       "Spieldatum": "2027-05-30T10:00:00",
       "Heimmannschaft": "FAC Wien B",
       "Gastmannschaft": "FavAC B",
@@ -303484,6 +303601,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.269916,
       "Longitude": 16.3925
+    },
+    {
+      "Spieldatum": "2027-05-30T10:30:00",
+      "Heimmannschaft": "Elite C",
+      "Gastmannschaft": "Wiener Viktoria",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U10",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-30T11:30:00",
@@ -303536,6 +303666,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.28306,
       "Longitude": 16.409595
+    },
+    {
+      "Spieldatum": "2027-05-30T12:00:00",
+      "Heimmannschaft": "Elite",
+      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U13 A",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
+    },
+    {
+      "Spieldatum": "2027-05-30T12:00:00",
+      "Heimmannschaft": "Elite A",
+      "Gastmannschaft": "Wiener Viktoria",
+      "Typ": "Männer",
+      "Liga": "C-Liga U11 A",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-30T12:00:00",
@@ -303603,6 +303759,32 @@
       "Longitude": 16.382252
     },
     {
+      "Spieldatum": "2027-05-30T14:00:00",
+      "Heimmannschaft": "Elite",
+      "Gastmannschaft": "Kapellerfeld A",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U12 A",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
+    },
+    {
+      "Spieldatum": "2027-05-30T14:00:00",
+      "Heimmannschaft": "Elite",
+      "Gastmannschaft": "Teco7 FC",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U15",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
+    },
+    {
       "Spieldatum": "2027-05-30T15:30:00",
       "Heimmannschaft": "Austria XVII",
       "Gastmannschaft": "WBC - IX",
@@ -303640,6 +303822,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.170987,
       "Longitude": 16.382252
+    },
+    {
+      "Spieldatum": "2027-05-30T16:00:00",
+      "Heimmannschaft": "Elite",
+      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U17",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
+    },
+    {
+      "Spieldatum": "2027-05-30T16:00:00",
+      "Heimmannschaft": "Elite B",
+      "Gastmannschaft": "FC Seestadt",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U11 B",
+      "Spielort": "Leopoldau",
+      "Spielort Straße": "Eipeldauerstr. 6",
+      "Spielort PLZ": 1210,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.262302,
+      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-30T18:00:00",
@@ -305203,19 +305411,6 @@
     },
     {
       "Spieldatum": "2027-05-30T22:22:00",
-      "Heimmannschaft": "Elite G",
-      "Gastmannschaft": "Donau C",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 G",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
-    },
-    {
-      "Spieldatum": "2027-05-30T22:22:00",
       "Heimmannschaft": "Football ProSchool Vienna",
       "Gastmannschaft": "Srbija Wien",
       "Typ": "Männer",
@@ -305437,19 +305632,6 @@
     },
     {
       "Spieldatum": "2027-05-30T22:22:00",
-      "Heimmannschaft": "Elite A",
-      "Gastmannschaft": "Inzersdorf A",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U10 B",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
-    },
-    {
-      "Spieldatum": "2027-05-30T22:22:00",
       "Heimmannschaft": "Hellas Kagran A",
       "Gastmannschaft": "Ostbahn XI A",
       "Typ": "Männer",
@@ -305512,19 +305694,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.141549296954906,
       "Longitude": 16.3216495513916
-    },
-    {
-      "Spieldatum": "2027-05-30T22:22:00",
-      "Heimmannschaft": "Elite B",
-      "Gastmannschaft": "Inzersdorf B",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U10 C",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-30T22:22:00",
@@ -305853,19 +306022,6 @@
     },
     {
       "Spieldatum": "2027-05-30T22:22:00",
-      "Heimmannschaft": "Elite",
-      "Gastmannschaft": "SC Großfeld",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U16",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
-    },
-    {
-      "Spieldatum": "2027-05-30T22:22:00",
       "Heimmannschaft": "Hellas Kagran",
       "Gastmannschaft": "1210 Wien",
       "Typ": "Männer",
@@ -305918,19 +306074,6 @@
     },
     {
       "Spieldatum": "2027-05-30T22:22:00",
-      "Heimmannschaft": "Elite",
-      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
-    },
-    {
-      "Spieldatum": "2027-05-30T22:22:00",
       "Heimmannschaft": "Hirschstetten",
       "Gastmannschaft": "Cro - Vienna",
       "Typ": "Männer",
@@ -305980,19 +306123,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.141549296954906,
       "Longitude": 16.3216495513916
-    },
-    {
-      "Spieldatum": "2027-05-30T22:22:00",
-      "Heimmannschaft": "Elite",
-      "Gastmannschaft": "SC Großfeld",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U18",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-30T22:22:00",
@@ -306126,19 +306256,6 @@
     },
     {
       "Spieldatum": "2027-05-30T22:22:00",
-      "Heimmannschaft": "Elite A",
-      "Gastmannschaft": "Ankerbrot A",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U9 B",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
-    },
-    {
-      "Spieldatum": "2027-05-30T22:22:00",
       "Heimmannschaft": "Hellas Kagran A",
       "Gastmannschaft": "A11 - R.Oberlaa C",
       "Typ": "Männer",
@@ -306188,19 +306305,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.141549296954906,
       "Longitude": 16.3216495513916
-    },
-    {
-      "Spieldatum": "2027-05-30T22:22:00",
-      "Heimmannschaft": "Elite B",
-      "Gastmannschaft": "Ankerbrot B",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U9 C",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-30T22:22:00",
@@ -306269,19 +306373,6 @@
     },
     {
       "Spieldatum": "2027-05-30T22:22:00",
-      "Heimmannschaft": "Elite C",
-      "Gastmannschaft": "Wiener Viktoria",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U10",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
-    },
-    {
-      "Spieldatum": "2027-05-30T22:22:00",
       "Heimmannschaft": "FCJ Alt - Ottakring",
       "Gastmannschaft": "Liesing ASK",
       "Typ": "Männer",
@@ -306347,19 +306438,6 @@
     },
     {
       "Spieldatum": "2027-05-30T22:22:00",
-      "Heimmannschaft": "Elite B",
-      "Gastmannschaft": "FC Seestadt",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U11 B",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
-    },
-    {
-      "Spieldatum": "2027-05-30T22:22:00",
       "Heimmannschaft": "Liesing ASK",
       "Gastmannschaft": "Mariahilf B",
       "Typ": "Männer",
@@ -306396,19 +306474,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.214871,
       "Longitude": 16.48207
-    },
-    {
-      "Spieldatum": "2027-05-30T22:22:00",
-      "Heimmannschaft": "Elite",
-      "Gastmannschaft": "Kapellerfeld A",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U12 A",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-30T22:22:00",
@@ -306513,19 +306578,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.214871,
       "Longitude": 16.48207
-    },
-    {
-      "Spieldatum": "2027-05-30T22:22:00",
-      "Heimmannschaft": "Elite",
-      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U13 A",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-30T22:22:00",
@@ -306698,19 +306750,6 @@
     },
     {
       "Spieldatum": "2027-05-30T22:22:00",
-      "Heimmannschaft": "Elite A",
-      "Gastmannschaft": "Kapellerfeld",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U14 A",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
-    },
-    {
-      "Spieldatum": "2027-05-30T22:22:00",
       "Heimmannschaft": "FCJ Alt - Ottakring",
       "Gastmannschaft": "Ankerbrot",
       "Typ": "Männer",
@@ -306760,19 +306799,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.166628,
       "Longitude": 16.304792
-    },
-    {
-      "Spieldatum": "2027-05-30T22:22:00",
-      "Heimmannschaft": "Elite",
-      "Gastmannschaft": "Teco7 FC",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U15",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-30T22:22:00",
@@ -306932,19 +306958,6 @@
     },
     {
       "Spieldatum": "2027-05-30T22:22:00",
-      "Heimmannschaft": "Elite A",
-      "Gastmannschaft": "Wiener Viktoria",
-      "Typ": "Männer",
-      "Liga": "C-Liga U11 A",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
-    },
-    {
-      "Spieldatum": "2027-05-30T22:22:00",
       "Heimmannschaft": "Football ProSchool Vienna",
       "Gastmannschaft": "SC Großfeld",
       "Typ": "Männer",
@@ -307007,19 +307020,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.141549296954906,
       "Longitude": 16.3216495513916
-    },
-    {
-      "Spieldatum": "2027-05-30T22:22:00",
-      "Heimmannschaft": "Elite B",
-      "Gastmannschaft": "Altera Porta",
-      "Typ": "Männer",
-      "Liga": "WFV Mädchenliga U12",
-      "Spielort": "Leopoldau",
-      "Spielort Straße": "Eipeldauerstr. 6",
-      "Spielort PLZ": 1210,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.262302,
-      "Longitude": 16.435964
     },
     {
       "Spieldatum": "2027-05-30T22:22:00",
@@ -308947,6 +308947,19 @@
     },
     {
       "Spieldatum": "2027-06-04T18:00:00",
+      "Heimmannschaft": "Cro - Vienna",
+      "Gastmannschaft": "FC Stadlau",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga",
+      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
+      "Spielort Straße": "Eibesbrunnergasse 13",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.16619991249413,
+      "Longitude": 16.336755752563477
+    },
+    {
+      "Spieldatum": "2027-06-04T18:00:00",
       "Heimmannschaft": "Inzersdorf",
       "Gastmannschaft": "Wiener Akademik",
       "Typ": "Männer",
@@ -308983,6 +308996,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165093,
       "Longitude": 16.365973
+    },
+    {
+      "Spieldatum": "2027-06-04T20:00:00",
+      "Heimmannschaft": "Cro - Vienna",
+      "Gastmannschaft": "Stadlau",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga U23",
+      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
+      "Spielort Straße": "Eibesbrunnergasse 13",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.16619991249413,
+      "Longitude": 16.336755752563477
     },
     {
       "Spieldatum": "2027-06-04T20:00:00",
@@ -310179,19 +310205,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.269294,
       "Longitude": 16.38053
-    },
-    {
-      "Spieldatum": "2027-06-06T21:59:00",
-      "Heimmannschaft": "Cro - Vienna",
-      "Gastmannschaft": "Stadlau",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
-      "Spielort Straße": "Eibesbrunnergasse 13",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.16619991249413,
-      "Longitude": 16.336755752563477
     },
     {
       "Spieldatum": "2027-06-06T21:59:00",
@@ -313965,19 +313978,6 @@
     },
     {
       "Spieldatum": "2027-06-06T23:59:00",
-      "Heimmannschaft": "Cro - Vienna",
-      "Gastmannschaft": "FC Stadlau",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga",
-      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
-      "Spielort Straße": "Eibesbrunnergasse 13",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.16619991249413,
-      "Longitude": 16.336755752563477
-    },
-    {
-      "Spieldatum": "2027-06-06T23:59:00",
       "Heimmannschaft": "NAC",
       "Gastmannschaft": "Gersthofer SV",
       "Typ": "Männer",
@@ -314315,6 +314315,32 @@
       "Longitude": 16.365973
     },
     {
+      "Spieldatum": "2027-06-11T17:00:00",
+      "Heimmannschaft": "Cro - Vienna",
+      "Gastmannschaft": "Maccabi Wien",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga U23",
+      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
+      "Spielort Straße": "Eibesbrunnergasse 13",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.16619991249413,
+      "Longitude": 16.336755752563477
+    },
+    {
+      "Spieldatum": "2027-06-11T19:00:00",
+      "Heimmannschaft": "Cro - Vienna",
+      "Gastmannschaft": "Maccabi Wien",
+      "Typ": "Männer",
+      "Liga": "2. Landesliga",
+      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
+      "Spielort Straße": "Eibesbrunnergasse 13",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.16619991249413,
+      "Longitude": 16.336755752563477
+    },
+    {
       "Spieldatum": "2027-06-12T11:30:00",
       "Heimmannschaft": "Sportunion Mauer",
       "Gastmannschaft": "WAF pinova Telekom",
@@ -314573,19 +314599,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.163089,
       "Longitude": 16.276184
-    },
-    {
-      "Spieldatum": "2027-06-13T21:59:00",
-      "Heimmannschaft": "Cro - Vienna",
-      "Gastmannschaft": "Maccabi Wien",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
-      "Spielort Straße": "Eibesbrunnergasse 13",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.16619991249413,
-      "Longitude": 16.336755752563477
     },
     {
       "Spieldatum": "2027-06-13T21:59:00",
@@ -314963,19 +314976,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.163089,
       "Longitude": 16.276184
-    },
-    {
-      "Spieldatum": "2027-06-13T23:59:00",
-      "Heimmannschaft": "Cro - Vienna",
-      "Gastmannschaft": "Maccabi Wien",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga",
-      "Spielort": "Gem.Wien 10, Eibesbrunnerg.",
-      "Spielort Straße": "Eibesbrunnergasse 13",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.16619991249413,
-      "Longitude": 16.336755752563477
     },
     {
       "Spieldatum": "2027-06-13T23:59:00",
