@@ -156575,7 +156575,7 @@
     {
       "Spieldatum": "2026-06-07T22:22:00",
       "Heimmannschaft": "Inzersdorf",
-      "Gastmannschaft": "ASV 13 B",
+      "Gastmannschaft": "FC Mauerwerk Immo",
       "Typ": "Männer",
       "Liga": "C-LIGA U12 C",
       "Spielort": "Gem.Wien Inzersdorf",
@@ -156588,7 +156588,7 @@
     {
       "Spieldatum": "2026-06-07T22:22:00",
       "Heimmannschaft": "Inzersdorf",
-      "Gastmannschaft": "FC Mauerwerk Immo",
+      "Gastmannschaft": "ASV 13 B",
       "Typ": "Männer",
       "Liga": "C-LIGA U12 C",
       "Spielort": "Gem.Wien Inzersdorf",
@@ -236653,6 +236653,318 @@
       "Longitude": 16.371716
     },
     {
+      "Spieldatum": "2026-12-28T09:00:00",
+      "Heimmannschaft": "FAC Wien A",
+      "Gastmannschaft": "ASK Erlaa Torpedo 03 A",
+      "Typ": "Männer",
+      "Liga": "Freundschaftsspiel",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-28T09:17:00",
+      "Heimmannschaft": "Post SV A",
+      "Gastmannschaft": "FavAC",
+      "Typ": "Männer",
+      "Liga": "Freundschaftsspiel",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-28T09:34:00",
+      "Heimmannschaft": "FavAC",
+      "Gastmannschaft": "FAC Wien A",
+      "Typ": "Männer",
+      "Liga": "1.WFV U14 Futsal Hallenmasters powered by Football Factory - GRUPPE A",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-28T09:51:00",
+      "Heimmannschaft": "ASK Erlaa Torpedo 03 A",
+      "Gastmannschaft": "Post SV A",
+      "Typ": "Männer",
+      "Liga": "1.WFV U14 Futsal Hallenmasters powered by Football Factory - GRUPPE A",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-28T10:08:00",
+      "Heimmannschaft": "FavAC",
+      "Gastmannschaft": "ASK Erlaa Torpedo 03 A",
+      "Typ": "Männer",
+      "Liga": "Freundschaftsspiel",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-28T10:25:00",
+      "Heimmannschaft": "FAC Wien A",
+      "Gastmannschaft": "Post SV A",
+      "Typ": "Männer",
+      "Liga": "1.WFV U14 Futsal Hallenmasters powered by Football Factory - GRUPPE A",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-28T10:45:00",
+      "Heimmannschaft": "First Vienna FC 1894 A",
+      "Gastmannschaft": "Elite A",
+      "Typ": "Männer",
+      "Liga": "1.WFV U14 Futsal Hallenmasters powered by Football Factory - GRUPPE B",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-28T11:02:00",
+      "Heimmannschaft": "Dinamo Helfort A",
+      "Gastmannschaft": "Stadlau A",
+      "Typ": "Männer",
+      "Liga": "1.WFV U14 Futsal Hallenmasters powered by Football Factory - GRUPPE B",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-28T11:19:00",
+      "Heimmannschaft": "Stadlau A",
+      "Gastmannschaft": "First Vienna FC 1894 A",
+      "Typ": "Männer",
+      "Liga": "1.WFV U14 Futsal Hallenmasters powered by Football Factory - GRUPPE B",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-28T11:36:00",
+      "Heimmannschaft": "Elite A",
+      "Gastmannschaft": "Dinamo Helfort A",
+      "Typ": "Männer",
+      "Liga": "1.WFV U14 Futsal Hallenmasters powered by Football Factory - GRUPPE B",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-28T11:53:00",
+      "Heimmannschaft": "Stadlau A",
+      "Gastmannschaft": "Elite A",
+      "Typ": "Männer",
+      "Liga": "Freundschaftsspiel",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-28T12:10:00",
+      "Heimmannschaft": "First Vienna FC 1894 A",
+      "Gastmannschaft": "Dinamo Helfort A",
+      "Typ": "Männer",
+      "Liga": "Freundschaftsspiel",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-28T12:30:00",
+      "Heimmannschaft": "WAF pinova Telekom A",
+      "Gastmannschaft": "1980 Wien",
+      "Typ": "Männer",
+      "Liga": "1.WFV U14 Futsal Hallenmasters powered by Football Factory - GRUPPE C",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-28T12:47:00",
+      "Heimmannschaft": "LAC - Inter A",
+      "Gastmannschaft": "Columbia Floridsdorf A",
+      "Typ": "Männer",
+      "Liga": "1.WFV U14 Futsal Hallenmasters powered by Football Factory - GRUPPE C",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-28T13:04:00",
+      "Heimmannschaft": "Columbia Floridsdorf A",
+      "Gastmannschaft": "WAF pinova Telekom A",
+      "Typ": "Männer",
+      "Liga": "1.WFV U14 Futsal Hallenmasters powered by Football Factory - GRUPPE C",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-28T13:21:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "LAC - Inter A",
+      "Typ": "Männer",
+      "Liga": "1.WFV U14 Futsal Hallenmasters powered by Football Factory - GRUPPE C",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-28T13:38:00",
+      "Heimmannschaft": "Columbia Floridsdorf A",
+      "Gastmannschaft": "1980 Wien",
+      "Typ": "Männer",
+      "Liga": "1.WFV U14 Futsal Hallenmasters powered by Football Factory - GRUPPE C",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-28T13:55:00",
+      "Heimmannschaft": "WAF pinova Telekom A",
+      "Gastmannschaft": "LAC - Inter A",
+      "Typ": "Männer",
+      "Liga": "Freundschaftsspiel",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-28T14:15:00",
+      "Heimmannschaft": "A11 - R.Oberlaa",
+      "Gastmannschaft": "SR Donaufeld A",
+      "Typ": "Männer",
+      "Liga": "Freundschaftsspiel",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-28T14:32:00",
+      "Heimmannschaft": "Slovan HAC A",
+      "Gastmannschaft": "1.Simmeringer SC A",
+      "Typ": "Männer",
+      "Liga": "Freundschaftsspiel",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-28T14:49:00",
+      "Heimmannschaft": "1.Simmeringer SC A",
+      "Gastmannschaft": "A11 - R.Oberlaa",
+      "Typ": "Männer",
+      "Liga": "Freundschaftsspiel",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-28T15:06:00",
+      "Heimmannschaft": "SR Donaufeld A",
+      "Gastmannschaft": "Slovan HAC A",
+      "Typ": "Männer",
+      "Liga": "Freundschaftsspiel",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-28T15:23:00",
+      "Heimmannschaft": "1.Simmeringer SC A",
+      "Gastmannschaft": "SR Donaufeld A",
+      "Typ": "Männer",
+      "Liga": "1.WFV U14 Futsal Hallenmasters powered by Football Factory - GRUPPE D",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-28T15:40:00",
+      "Heimmannschaft": "A11 - R.Oberlaa",
+      "Gastmannschaft": "Slovan HAC A",
+      "Typ": "Männer",
+      "Liga": "Freundschaftsspiel",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
       "Spieldatum": "2027-01-22T19:30:00",
       "Heimmannschaft": "FK Austria Wien",
       "Gastmannschaft": "Grazer AK 1902",
@@ -243427,6 +243739,32 @@
     },
     {
       "Spieldatum": "2027-03-13T11:00:00",
+      "Heimmannschaft": "1980 Wien A",
+      "Gastmannschaft": "Cro - Vienna A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 C",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-03-13T11:00:00",
+      "Heimmannschaft": "1980 Wien B",
+      "Gastmannschaft": "Cro - Vienna B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 D",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-03-13T11:00:00",
       "Heimmannschaft": "KSC / FCB Donaustadt",
       "Gastmannschaft": "1210 Wien",
       "Typ": "Männer",
@@ -243541,6 +243879,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.241394,
       "Longitude": 16.473635
+    },
+    {
+      "Spieldatum": "2027-03-13T12:45:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Post SV",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga U23",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-03-13T13:00:00",
@@ -243699,6 +244050,19 @@
       "Longitude": 16.3925
     },
     {
+      "Spieldatum": "2027-03-13T15:00:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Post SV",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
       "Spieldatum": "2027-03-13T15:30:00",
       "Heimmannschaft": "SK Rapid II",
       "Gastmannschaft": "Young Violets Austria Wien",
@@ -243840,6 +244204,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.167696,
       "Longitude": 16.324931
+    },
+    {
+      "Spieldatum": "2027-03-13T17:15:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Schwechat SV",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U15",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-03-13T17:15:00",
@@ -244701,19 +245078,6 @@
     },
     {
       "Spieldatum": "2027-03-14T21:59:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Post SV",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga U23",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-03-14T21:59:00",
       "Heimmannschaft": "A XIII Auhof Center",
       "Gastmannschaft": "Dinamo Helfort",
       "Typ": "Männer",
@@ -245377,19 +245741,6 @@
     },
     {
       "Spieldatum": "2027-03-14T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Schwechat SV",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U15",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-03-14T22:22:00",
       "Heimmannschaft": "A XIII Auhof Center",
       "Gastmannschaft": "ASV 13",
       "Typ": "Männer",
@@ -246001,19 +246352,6 @@
     },
     {
       "Spieldatum": "2027-03-14T22:22:00",
-      "Heimmannschaft": "1980 Wien A",
-      "Gastmannschaft": "Cro - Vienna A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 C",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-03-14T22:22:00",
       "Heimmannschaft": "ASV 13 A",
       "Gastmannschaft": "FavAC",
       "Typ": "Männer",
@@ -246050,19 +246388,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.250543,
       "Longitude": 16.418322
-    },
-    {
-      "Spieldatum": "2027-03-14T22:22:00",
-      "Heimmannschaft": "1980 Wien B",
-      "Gastmannschaft": "Cro - Vienna B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 D",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-03-14T22:22:00",
@@ -249199,19 +249524,6 @@
     },
     {
       "Spieldatum": "2027-03-14T23:59:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Post SV",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-03-14T23:59:00",
       "Heimmannschaft": "Austria XIII Auhof Center",
       "Gastmannschaft": "SV Dinamo Helfort",
       "Typ": "Männer",
@@ -250109,6 +250421,32 @@
     },
     {
       "Spieldatum": "2027-03-20T09:00:00",
+      "Heimmannschaft": "1980 Wien A",
+      "Gastmannschaft": "Essling C",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 C",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-03-20T09:00:00",
+      "Heimmannschaft": "1980 Wien B",
+      "Gastmannschaft": "Essling D",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 D",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-03-20T09:00:00",
       "Heimmannschaft": "WAF pinova Telekom",
       "Gastmannschaft": "Hirschstetten A",
       "Typ": "Männer",
@@ -250213,6 +250551,19 @@
     },
     {
       "Spieldatum": "2027-03-20T10:00:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "SU Schönbrunn",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 F",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-03-20T10:00:00",
       "Heimmannschaft": "Red Star Penzing A",
       "Gastmannschaft": "Sportunion Mauer A",
       "Typ": "Männer",
@@ -250236,6 +250587,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-03-20T10:00:00",
+      "Heimmannschaft": "1980 Wien A",
+      "Gastmannschaft": "Mariahilf A",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U9 B",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-03-20T10:00:00",
+      "Heimmannschaft": "1980 Wien B",
+      "Gastmannschaft": "Mariahilf B",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U9 C",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-03-20T10:00:00",
@@ -250394,6 +250771,19 @@
       "Longitude": 16.359464
     },
     {
+      "Spieldatum": "2027-03-20T11:15:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Aspern",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U10 A",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
       "Spieldatum": "2027-03-20T11:30:00",
       "Heimmannschaft": "Sportunion Mauer",
       "Gastmannschaft": "Gerasdorf Stammersdorf",
@@ -250509,6 +250899,45 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.239916,
       "Longitude": 16.377702
+    },
+    {
+      "Spieldatum": "2027-03-20T12:30:00",
+      "Heimmannschaft": "1980 Wien B",
+      "Gastmannschaft": "Gersthofer SV",
+      "Typ": "Männer",
+      "Liga": "B-Liga U11 B",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-03-20T12:30:00",
+      "Heimmannschaft": "1980 Wien C",
+      "Gastmannschaft": "Elite B",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U11 B",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-03-20T14:00:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Gersthofer SV",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U12",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-03-20T14:00:00",
@@ -250667,6 +251096,19 @@
       "Longitude": 16.335761
     },
     {
+      "Spieldatum": "2027-03-20T15:45:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Gersthofer SV",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U14",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
       "Spieldatum": "2027-03-20T16:00:00",
       "Heimmannschaft": "Wienerberg 1921 A",
       "Gastmannschaft": "Marswiese",
@@ -250743,6 +251185,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.28306,
       "Longitude": 16.409595
+    },
+    {
+      "Spieldatum": "2027-03-20T17:30:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Cro - Vienna",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U17",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-03-20T18:00:00",
@@ -251200,6 +251655,19 @@
       "Longitude": 16.377702
     },
     {
+      "Spieldatum": "2027-03-21T16:15:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Gersthofer SV",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U13",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
       "Spieldatum": "2027-03-21T16:30:00",
       "Heimmannschaft": "Wienerberg 1921",
       "Gastmannschaft": "Columbia Floridsdorf A",
@@ -251237,6 +251705,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-03-21T18:00:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Srbija Wien",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U18",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-03-21T18:15:00",
@@ -252345,19 +252826,6 @@
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "SU Schönbrunn",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U7 F",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
       "Heimmannschaft": "A11 - R.Oberlaa",
       "Gastmannschaft": "Inzersdorf",
       "Typ": "Männer",
@@ -252488,19 +252956,6 @@
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "1980 Wien A",
-      "Gastmannschaft": "Essling C",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 C",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
       "Heimmannschaft": "Cro - Vienna A",
       "Gastmannschaft": "SR Donaufeld A",
       "Typ": "Männer",
@@ -252537,19 +252992,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.164581,
       "Longitude": 16.419164
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "1980 Wien B",
-      "Gastmannschaft": "Essling D",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 D",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
@@ -252826,19 +253268,6 @@
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Aspern",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U10 A",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
       "Heimmannschaft": "Essling A",
       "Gastmannschaft": "Mannswörth",
       "Typ": "Männer",
@@ -253060,19 +253489,6 @@
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Gersthofer SV",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U12",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
       "Heimmannschaft": "ASK Erlaa Torpedo 03 A",
       "Gastmannschaft": "Mannswörth",
       "Typ": "Männer",
@@ -253112,19 +253528,6 @@
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Gersthofer SV",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U13",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
       "Heimmannschaft": "ASK Erlaa Torpedo 03 A",
       "Gastmannschaft": "Mannswörth",
       "Typ": "Männer",
@@ -253161,19 +253564,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.164581,
       "Longitude": 16.419164
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Gersthofer SV",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U14",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
@@ -253333,19 +253723,6 @@
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Cro - Vienna",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
       "Heimmannschaft": "Ankerbrot",
       "Gastmannschaft": "Rennweger SV",
       "Typ": "Männer",
@@ -253395,19 +253772,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.205946,
       "Longitude": 16.310258
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Srbija Wien",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U18",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
@@ -253502,19 +253866,6 @@
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "1980 Wien A",
-      "Gastmannschaft": "Mariahilf A",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U9 B",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
       "Heimmannschaft": "A XIII Auhof Center A",
       "Gastmannschaft": "Hirschstetten A",
       "Typ": "Männer",
@@ -253567,19 +253918,6 @@
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "1980 Wien B",
-      "Gastmannschaft": "Mariahilf B",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U9 C",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
       "Heimmannschaft": "A XIII Auhof Center B",
       "Gastmannschaft": "Hirschstetten B",
       "Typ": "Männer",
@@ -253629,19 +253967,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.230244,
       "Longitude": 16.450798
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "1980 Wien B",
-      "Gastmannschaft": "Gersthofer SV",
-      "Typ": "Männer",
-      "Liga": "B-Liga U11 B",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
@@ -253733,19 +254058,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.263364,
       "Longitude": 16.423125
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "1980 Wien C",
-      "Gastmannschaft": "Elite B",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U11 B",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
@@ -256049,6 +256361,19 @@
       "Longitude": 16.309532
     },
     {
+      "Spieldatum": "2027-04-03T11:30:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "ASV 13",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U15",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
       "Spieldatum": "2027-04-03T12:00:00",
       "Heimmannschaft": "Elite A",
       "Gastmannschaft": "FCJ Alt - Ottakring",
@@ -256138,6 +256463,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.28306,
       "Longitude": 16.409595
+    },
+    {
+      "Spieldatum": "2027-04-03T13:45:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Sportunion Mauer",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga U23",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-03T14:00:00",
@@ -256281,6 +256619,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.262302,
       "Longitude": 16.435964
+    },
+    {
+      "Spieldatum": "2027-04-03T16:00:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Sportunion Mauer",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-03T17:00:00",
@@ -257116,19 +257467,6 @@
     },
     {
       "Spieldatum": "2027-04-04T21:59:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Sportunion Mauer",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga U23",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-04-04T21:59:00",
       "Heimmannschaft": "A XIII Auhof Center",
       "Gastmannschaft": "TWL Elektra",
       "Typ": "Männer",
@@ -257841,19 +258179,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.204405,
       "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2027-04-04T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "ASV 13",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U15",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-04T22:22:00",
@@ -261978,19 +262303,6 @@
     },
     {
       "Spieldatum": "2027-04-04T23:59:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Sportunion Mauer",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-04-04T23:59:00",
       "Heimmannschaft": "Austria XIII Auhof Center",
       "Gastmannschaft": "TWL Elektra",
       "Typ": "Männer",
@@ -262953,6 +263265,32 @@
     },
     {
       "Spieldatum": "2027-04-10T09:00:00",
+      "Heimmannschaft": "1980 Wien A",
+      "Gastmannschaft": "Slovan HAC A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 C",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-04-10T09:00:00",
+      "Heimmannschaft": "1980 Wien B",
+      "Gastmannschaft": "Slovan HAC B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 D",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-04-10T09:00:00",
       "Heimmannschaft": "1210 Wien",
       "Gastmannschaft": "Elite",
       "Typ": "Männer",
@@ -263093,6 +263431,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-04-10T10:00:00",
+      "Heimmannschaft": "1980 Wien A",
+      "Gastmannschaft": "Ostbahn XI A",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U9 B",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-04-10T10:00:00",
+      "Heimmannschaft": "1980 Wien B",
+      "Gastmannschaft": "Ostbahn XI B",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U9 C",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-10T10:15:00",
@@ -263238,6 +263602,32 @@
       "Longitude": 16.3396
     },
     {
+      "Spieldatum": "2027-04-10T11:15:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Dinamo Helfort",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 F",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-04-10T11:15:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Cro - Vienna",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U10 A",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
       "Spieldatum": "2027-04-10T11:45:00",
       "Heimmannschaft": "FAC Wien B",
       "Gastmannschaft": "Slovan HAC B",
@@ -263342,6 +263732,32 @@
       "Longitude": 16.3396
     },
     {
+      "Spieldatum": "2027-04-10T12:45:00",
+      "Heimmannschaft": "1980 Wien B",
+      "Gastmannschaft": "Cro - Vienna",
+      "Typ": "Männer",
+      "Liga": "B-Liga U11 B",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-04-10T12:45:00",
+      "Heimmannschaft": "1980 Wien C",
+      "Gastmannschaft": "FC Seestadt",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U11 B",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
       "Spieldatum": "2027-04-10T13:30:00",
       "Heimmannschaft": "Red Star Penzing",
       "Gastmannschaft": "Donau",
@@ -263392,6 +263808,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.155411,
       "Longitude": 16.277243
+    },
+    {
+      "Spieldatum": "2027-04-10T14:15:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Cro - Vienna",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U12",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-10T14:15:00",
@@ -263457,6 +263886,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.28306,
       "Longitude": 16.409595
+    },
+    {
+      "Spieldatum": "2027-04-10T16:00:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Cro - Vienna",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U14",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-10T16:00:00",
@@ -263587,6 +264029,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.28306,
       "Longitude": 16.409595
+    },
+    {
+      "Spieldatum": "2027-04-10T18:00:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U17",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-10T18:30:00",
@@ -263758,6 +264213,19 @@
       "Longitude": 16.377702
     },
     {
+      "Spieldatum": "2027-04-11T09:15:00",
+      "Heimmannschaft": "1980 Wien A",
+      "Gastmannschaft": "Essling C",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U11 A",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
       "Spieldatum": "2027-04-11T10:00:00",
       "Heimmannschaft": "FAC Wien A",
       "Gastmannschaft": "SK Rapid",
@@ -263808,6 +264276,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-04-11T10:45:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Cro - Vienna",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U13",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-11T10:45:00",
@@ -263899,6 +264380,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-04-11T12:30:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Cro - Vienna A",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U16",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-11T12:45:00",
@@ -264003,6 +264497,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.157919,
       "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-04-11T14:30:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Wiener Viktoria",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U18",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-11T14:30:00",
@@ -265306,19 +265813,6 @@
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Dinamo Helfort",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U7 F",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
       "Heimmannschaft": "A11 - R.Oberlaa",
       "Gastmannschaft": "Mannswörth",
       "Typ": "Männer",
@@ -265462,19 +265956,6 @@
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "1980 Wien A",
-      "Gastmannschaft": "Slovan HAC A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 C",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
       "Heimmannschaft": "Cro - Vienna A",
       "Gastmannschaft": "ASV 13 A",
       "Typ": "Männer",
@@ -265524,19 +266005,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.250543,
       "Longitude": 16.418322
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "1980 Wien B",
-      "Gastmannschaft": "Slovan HAC B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 D",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
@@ -265852,19 +266320,6 @@
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Cro - Vienna",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U10 A",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
       "Heimmannschaft": "Essling A",
       "Gastmannschaft": "Rennweger SV",
       "Typ": "Männer",
@@ -266047,19 +266502,6 @@
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "1980 Wien A",
-      "Gastmannschaft": "Essling C",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U11 A",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
       "Heimmannschaft": "ASK Erlaa Torpedo 03 A",
       "Gastmannschaft": "KSC / FCB Donaustadt",
       "Typ": "Männer",
@@ -266125,19 +266567,6 @@
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Cro - Vienna",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U12",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
       "Heimmannschaft": "ASK Erlaa Torpedo 03 A",
       "Gastmannschaft": "KSC / FCB Donaustadt",
       "Typ": "Männer",
@@ -266190,19 +266619,6 @@
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Cro - Vienna",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U13",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
       "Heimmannschaft": "ASK Erlaa Torpedo 03 A",
       "Gastmannschaft": "KSC / FCB Donaustadt",
       "Typ": "Männer",
@@ -266252,19 +266668,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.164581,
       "Longitude": 16.419164
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Cro - Vienna",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U14",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
@@ -266372,19 +266775,6 @@
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Cro - Vienna A",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U16",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
       "Heimmannschaft": "ASK Erlaa Torpedo 03",
       "Gastmannschaft": "Gersthofer SV",
       "Typ": "Männer",
@@ -266437,19 +266827,6 @@
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
       "Heimmannschaft": "ASK Erlaa Torpedo 03",
       "Gastmannschaft": "Rennweger SV",
       "Typ": "Männer",
@@ -266486,19 +266863,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.205946,
       "Longitude": 16.310258
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Wiener Viktoria",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U18",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
@@ -266606,19 +266970,6 @@
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "1980 Wien A",
-      "Gastmannschaft": "Ostbahn XI A",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U9 B",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
       "Heimmannschaft": "A XIII Auhof Center A",
       "Gastmannschaft": "Elite A",
       "Typ": "Männer",
@@ -266671,19 +267022,6 @@
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "1980 Wien B",
-      "Gastmannschaft": "Ostbahn XI B",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U9 C",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
       "Heimmannschaft": "A XIII Auhof Center B",
       "Gastmannschaft": "Elite B",
       "Typ": "Männer",
@@ -266733,19 +267071,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.230244,
       "Longitude": 16.450798
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "1980 Wien B",
-      "Gastmannschaft": "Cro - Vienna",
-      "Typ": "Männer",
-      "Liga": "B-Liga U11 B",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
@@ -266850,19 +267175,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.183499,
       "Longitude": 16.398671
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "1980 Wien C",
-      "Gastmannschaft": "FC Seestadt",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U11 B",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
@@ -269803,6 +270115,19 @@
       "Longitude": 16.335761
     },
     {
+      "Spieldatum": "2027-04-17T11:30:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "WAF pinova Telekom",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U15",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
       "Spieldatum": "2027-04-17T12:00:00",
       "Heimmannschaft": "Penarol Wien",
       "Gastmannschaft": "Srbija Wien",
@@ -269892,6 +270217,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.241394,
       "Longitude": 16.473635
+    },
+    {
+      "Spieldatum": "2027-04-17T13:45:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Gerasdorf Stammersdorf",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga U23",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-17T14:00:00",
@@ -270087,6 +270425,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.170987,
       "Longitude": 16.382252
+    },
+    {
+      "Spieldatum": "2027-04-17T16:00:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "SV Gerasdorf Stammersdorf",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-17T17:00:00",
@@ -270753,19 +271104,6 @@
     },
     {
       "Spieldatum": "2027-04-18T21:59:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Gerasdorf Stammersdorf",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga U23",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-04-18T21:59:00",
       "Heimmannschaft": "Dinamo Helfort",
       "Gastmannschaft": "WAF pinova Telekom",
       "Typ": "Männer",
@@ -271387,19 +271725,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.204405,
       "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2027-04-18T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "WAF pinova Telekom",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U15",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-18T22:22:00",
@@ -275446,19 +275771,6 @@
     },
     {
       "Spieldatum": "2027-04-18T23:59:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "SV Gerasdorf Stammersdorf",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-04-18T23:59:00",
       "Heimmannschaft": "Austria XIII Auhof Center",
       "Gastmannschaft": "FAC Wien Amat.",
       "Typ": "Männer",
@@ -276213,6 +276525,19 @@
     },
     {
       "Spieldatum": "2027-04-23T19:30:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U18",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-04-23T19:30:00",
       "Heimmannschaft": "SV Donau",
       "Gastmannschaft": "Wiener Viktoria",
       "Typ": "Männer",
@@ -276356,6 +276681,32 @@
     },
     {
       "Spieldatum": "2027-04-24T09:00:00",
+      "Heimmannschaft": "1980 Wien A",
+      "Gastmannschaft": "Mannswörth A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 C",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-04-24T09:00:00",
+      "Heimmannschaft": "1980 Wien B",
+      "Gastmannschaft": "Mannswörth B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 D",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-04-24T09:00:00",
       "Heimmannschaft": "WAF pinova Telekom",
       "Gastmannschaft": "Mariahilf A",
       "Typ": "Männer",
@@ -276405,6 +276756,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.157919,
       "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-04-24T09:00:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "NAC",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U10 A",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-24T09:00:00",
@@ -276470,6 +276834,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.28306,
       "Longitude": 16.409595
+    },
+    {
+      "Spieldatum": "2027-04-24T10:15:00",
+      "Heimmannschaft": "1980 Wien A",
+      "Gastmannschaft": "Kapellerfeld A",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U9 B",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-04-24T10:15:00",
+      "Heimmannschaft": "1980 Wien B",
+      "Gastmannschaft": "Kapellerfeld B",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U9 C",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-24T10:15:00",
@@ -276602,6 +276992,32 @@
       "Longitude": 16.3396
     },
     {
+      "Spieldatum": "2027-04-24T11:15:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Cro - Vienna A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 F",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-04-24T11:15:00",
+      "Heimmannschaft": "1980 Wien A",
+      "Gastmannschaft": "NAC",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U11 A",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
       "Spieldatum": "2027-04-24T11:30:00",
       "Heimmannschaft": "Sportunion Mauer",
       "Gastmannschaft": "1.Simmeringer SC",
@@ -276719,6 +277135,19 @@
       "Longitude": 16.3396
     },
     {
+      "Spieldatum": "2027-04-24T12:45:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "A XIII Auhof Center",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga U23",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
       "Spieldatum": "2027-04-24T13:30:00",
       "Heimmannschaft": "Red Star Penzing",
       "Gastmannschaft": "TWL Elektra",
@@ -276808,6 +277237,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.157919,
       "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-04-24T15:00:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Austria XIII Auhof Center",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-24T15:30:00",
@@ -276927,6 +277369,19 @@
       "Longitude": 16.382252
     },
     {
+      "Spieldatum": "2027-04-24T17:00:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "NAC",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U14",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
       "Spieldatum": "2027-04-24T17:15:00",
       "Heimmannschaft": "Wienerberg 1921 A",
       "Gastmannschaft": "FavAC",
@@ -277029,6 +277484,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.170987,
       "Longitude": 16.382252
+    },
+    {
+      "Spieldatum": "2027-04-24T19:00:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "1210 Wien",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U16",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-24T20:00:00",
@@ -277175,6 +277643,32 @@
     },
     {
       "Spieldatum": "2027-04-25T09:00:00",
+      "Heimmannschaft": "1980 Wien B",
+      "Gastmannschaft": "1210 Wien A",
+      "Typ": "Männer",
+      "Liga": "B-Liga U11 B",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-04-25T09:00:00",
+      "Heimmannschaft": "1980 Wien C",
+      "Gastmannschaft": "Vienna 2016",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U11 B",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-04-25T09:00:00",
       "Heimmannschaft": "DSG Football School",
       "Gastmannschaft": "Rennweger SV",
       "Typ": "Männer",
@@ -277237,6 +277731,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.269916,
       "Longitude": 16.3925
+    },
+    {
+      "Spieldatum": "2027-04-25T10:30:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "NAC",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U12",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-25T10:30:00",
@@ -277328,6 +277835,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.28306,
       "Longitude": 16.409595
+    },
+    {
+      "Spieldatum": "2027-04-25T12:00:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "NAC",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U13",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-25T12:00:00",
@@ -277822,19 +278342,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.279498,
       "Longitude": 16.40318
-    },
-    {
-      "Spieldatum": "2027-04-25T21:59:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "A XIII Auhof Center",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga U23",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-25T21:59:00",
@@ -278761,19 +279268,6 @@
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Cro - Vienna A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U7 F",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
       "Heimmannschaft": "A11 - R.Oberlaa",
       "Gastmannschaft": "Wiener Viktoria",
       "Typ": "Männer",
@@ -278930,19 +279424,6 @@
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "1980 Wien A",
-      "Gastmannschaft": "Mannswörth A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 C",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
       "Heimmannschaft": "Cro - Vienna A",
       "Gastmannschaft": "Dinamo Helfort A",
       "Typ": "Männer",
@@ -278992,19 +279473,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.204405,
       "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "1980 Wien B",
-      "Gastmannschaft": "Mannswörth B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 D",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
@@ -279294,19 +279762,6 @@
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "NAC",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U10 A",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
       "Heimmannschaft": "Essling A",
       "Gastmannschaft": "Gersthofer SV",
       "Typ": "Männer",
@@ -279502,19 +279957,6 @@
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "1980 Wien A",
-      "Gastmannschaft": "NAC",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U11 A",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
       "Heimmannschaft": "ASK Erlaa Torpedo 03 A",
       "Gastmannschaft": "Mannswörth A",
       "Typ": "Männer",
@@ -279580,19 +280022,6 @@
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "NAC",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U12",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
       "Heimmannschaft": "ASK Erlaa Torpedo 03 A",
       "Gastmannschaft": "A XIII Auhof Center A",
       "Typ": "Männer",
@@ -279645,19 +280074,6 @@
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "NAC",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U13",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
       "Heimmannschaft": "ASK Erlaa Torpedo 03 A",
       "Gastmannschaft": "A XIII Auhof Center",
       "Typ": "Männer",
@@ -279707,19 +280123,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.164581,
       "Longitude": 16.419164
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "NAC",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U14",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
@@ -279827,19 +280230,6 @@
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "1210 Wien",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U16",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
       "Heimmannschaft": "ASK Erlaa Torpedo 03",
       "Gastmannschaft": "SC Großfeld",
       "Typ": "Männer",
@@ -279944,19 +280334,6 @@
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U18",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
       "Heimmannschaft": "ASK Erlaa Torpedo 03",
       "Gastmannschaft": "Mannswörth",
       "Typ": "Männer",
@@ -280048,19 +280425,6 @@
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "1980 Wien A",
-      "Gastmannschaft": "Kapellerfeld A",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U9 B",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
       "Heimmannschaft": "A XIII Auhof Center A",
       "Gastmannschaft": "Mannswörth A",
       "Typ": "Männer",
@@ -280113,19 +280477,6 @@
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "1980 Wien B",
-      "Gastmannschaft": "Kapellerfeld B",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U9 C",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
       "Heimmannschaft": "A XIII Auhof Center B",
       "Gastmannschaft": "Mannswörth B",
       "Typ": "Männer",
@@ -280175,19 +280526,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.230244,
       "Longitude": 16.450798
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "1980 Wien B",
-      "Gastmannschaft": "1210 Wien A",
-      "Typ": "Männer",
-      "Liga": "B-Liga U11 B",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
@@ -280305,19 +280643,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.183499,
       "Longitude": 16.398671
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "1980 Wien C",
-      "Gastmannschaft": "Vienna 2016",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U11 B",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
@@ -282375,19 +282700,6 @@
     },
     {
       "Spieldatum": "2027-04-25T23:59:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Austria XIII Auhof Center",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-04-25T23:59:00",
       "Heimmannschaft": "First Vienna FC 1894 Amat.",
       "Gastmannschaft": "SV Gerasdorf Stammersdorf",
       "Typ": "Männer",
@@ -283480,6 +283792,19 @@
     },
     {
       "Spieldatum": "2027-05-01T14:00:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "SR Donaufeld",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U15",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-05-01T14:00:00",
       "Heimmannschaft": "DSV Fortuna 05 A",
       "Gastmannschaft": "1210 Wien",
       "Typ": "Männer",
@@ -283568,6 +283893,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.263364,
       "Longitude": 16.423125
+    },
+    {
+      "Spieldatum": "2027-05-01T16:00:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Wiener Akademik",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U17",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-05-01T16:00:00",
@@ -284988,19 +285326,6 @@
     },
     {
       "Spieldatum": "2027-05-02T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "SR Donaufeld",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U15",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-05-02T22:22:00",
       "Heimmannschaft": "ASV 13",
       "Gastmannschaft": "Essling",
       "Typ": "Männer",
@@ -286350,19 +286675,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.265404,
       "Longitude": 16.443979
-    },
-    {
-      "Spieldatum": "2027-05-02T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Wiener Akademik",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-05-02T22:22:00",
@@ -289941,6 +290253,32 @@
     },
     {
       "Spieldatum": "2027-05-08T12:00:00",
+      "Heimmannschaft": "1980 Wien A",
+      "Gastmannschaft": "Gerasdorf Stammersdorf A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 C",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-05-08T12:00:00",
+      "Heimmannschaft": "1980 Wien B",
+      "Gastmannschaft": "Gerasdorf Stammersdorf B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 D",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-05-08T12:00:00",
       "Heimmannschaft": "Elite G",
       "Gastmannschaft": "Aspern",
       "Typ": "Männer",
@@ -290016,6 +290354,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.239916,
       "Longitude": 16.377702
+    },
+    {
+      "Spieldatum": "2027-05-08T13:45:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Slovan HAC",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga U23",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-05-08T14:00:00",
@@ -290224,6 +290575,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-05-08T16:00:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "SK Slovan HAC",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-05-08T17:15:00",
@@ -290939,19 +291303,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.279498,
       "Longitude": 16.40318
-    },
-    {
-      "Spieldatum": "2027-05-09T21:59:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Slovan HAC",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga U23",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-05-09T21:59:00",
@@ -292216,19 +292567,6 @@
     },
     {
       "Spieldatum": "2027-05-09T22:22:00",
-      "Heimmannschaft": "1980 Wien A",
-      "Gastmannschaft": "Gerasdorf Stammersdorf A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 C",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-05-09T22:22:00",
       "Heimmannschaft": "ASV 13 A",
       "Gastmannschaft": "Essling C",
       "Typ": "Männer",
@@ -292291,19 +292629,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.204405,
       "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2027-05-09T22:22:00",
-      "Heimmannschaft": "1980 Wien B",
-      "Gastmannschaft": "Gerasdorf Stammersdorf B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 D",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-05-09T22:22:00",
@@ -295713,19 +296038,6 @@
     },
     {
       "Spieldatum": "2027-05-09T23:59:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "SK Slovan HAC",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-05-09T23:59:00",
       "Heimmannschaft": "First Vienna FC 1894 Amat.",
       "Gastmannschaft": "Austria XIII Auhof Center",
       "Typ": "Männer",
@@ -296649,19 +296961,6 @@
     },
     {
       "Spieldatum": "2027-05-16T21:59:00",
-      "Heimmannschaft": "Ankerbrot",
-      "Gastmannschaft": "Kapellerfeld",
-      "Typ": "Männer",
-      "Liga": "2. Landesliga U23",
-      "Spielort": "Franz Hölbl Anlage / Anker Arena",
-      "Spielort Straße": "Heuberggstättenstr. 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.159325,
-      "Longitude": 16.367574
-    },
-    {
-      "Spieldatum": "2027-05-16T21:59:00",
       "Heimmannschaft": "Columbia Floridsdorf",
       "Gastmannschaft": "Gersthofer SV",
       "Typ": "Männer",
@@ -297311,6 +297610,45 @@
       "Longitude": 16.365973
     },
     {
+      "Spieldatum": "2027-05-22T09:30:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Liesing ASK",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 F",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-05-22T09:30:00",
+      "Heimmannschaft": "1980 Wien A",
+      "Gastmannschaft": "Hellas Kagran A",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U9 B",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-05-22T09:30:00",
+      "Heimmannschaft": "1980 Wien B",
+      "Gastmannschaft": "Hellas Kagran B",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U9 C",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
       "Spieldatum": "2027-05-22T10:00:00",
       "Heimmannschaft": "First Vienna FC 1894 G",
       "Gastmannschaft": "Ostbahn XI",
@@ -297400,6 +297738,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165093,
       "Longitude": 16.365973
+    },
+    {
+      "Spieldatum": "2027-05-22T10:45:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Wiener Akademik",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U10 A",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-05-22T10:45:00",
@@ -297493,6 +297844,32 @@
       "Longitude": 16.335761
     },
     {
+      "Spieldatum": "2027-05-22T12:15:00",
+      "Heimmannschaft": "1980 Wien B",
+      "Gastmannschaft": "SU Schönbrunn B",
+      "Typ": "Männer",
+      "Liga": "B-Liga U11 B",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-05-22T12:15:00",
+      "Heimmannschaft": "1980 Wien C",
+      "Gastmannschaft": "SK Rapid G",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U11 B",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
       "Spieldatum": "2027-05-22T12:30:00",
       "Heimmannschaft": "Wienerberg 1921 B",
       "Gastmannschaft": "Essling B",
@@ -297517,6 +297894,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165093,
       "Longitude": 16.365973
+    },
+    {
+      "Spieldatum": "2027-05-22T13:45:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "1210 Wien",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U12",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-05-22T14:00:00",
@@ -297595,6 +297985,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165093,
       "Longitude": 16.365973
+    },
+    {
+      "Spieldatum": "2027-05-22T15:15:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "1210 Wien",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U14",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-05-22T15:45:00",
@@ -297686,6 +298089,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165093,
       "Longitude": 16.365973
+    },
+    {
+      "Spieldatum": "2027-05-22T17:00:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Kapellerfeld",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U17",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-05-22T18:00:00",
@@ -297858,6 +298274,19 @@
     },
     {
       "Spieldatum": "2027-05-23T10:00:00",
+      "Heimmannschaft": "1980 Wien A",
+      "Gastmannschaft": "SU Schönbrunn A",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U11 A",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-05-23T10:00:00",
       "Heimmannschaft": "1210 Wien A",
       "Gastmannschaft": "ASK Erlaa Torpedo 03 B",
       "Typ": "Männer",
@@ -297933,6 +298362,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.207304,
       "Longitude": 16.428909
+    },
+    {
+      "Spieldatum": "2027-05-23T11:30:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Marswiese",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U15",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-05-23T12:00:00",
@@ -298026,6 +298468,19 @@
       "Longitude": 16.3396
     },
     {
+      "Spieldatum": "2027-05-23T13:30:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "1210 Wien",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U13",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
       "Spieldatum": "2027-05-23T14:00:00",
       "Heimmannschaft": "Maccabi Wien",
       "Gastmannschaft": "Ostbahn XI",
@@ -298115,6 +298570,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.157919,
       "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-05-23T15:30:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Ostbahn XI",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U18",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-05-23T16:00:00",
@@ -298963,19 +299431,6 @@
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Marswiese",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U15",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
       "Heimmannschaft": "ASV 13",
       "Gastmannschaft": "WAF pinova Telekom",
       "Typ": "Männer",
@@ -299324,19 +299779,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.230013,
       "Longitude": 16.421625
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Liesing ASK",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U7 F",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
@@ -299821,19 +300263,6 @@
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Wiener Akademik",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U10 A",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
       "Heimmannschaft": "Cro - Vienna",
       "Gastmannschaft": "Rennweger SV",
       "Typ": "Männer",
@@ -299977,19 +300406,6 @@
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "1980 Wien A",
-      "Gastmannschaft": "SU Schönbrunn A",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U11 A",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
       "Heimmannschaft": "Essling C",
       "Gastmannschaft": "KSC / FCB Donaustadt",
       "Typ": "Männer",
@@ -300026,19 +300442,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.254256,
       "Longitude": 16.360667
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "1210 Wien",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U12",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
@@ -300081,19 +300484,6 @@
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "1210 Wien",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U13",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
       "Heimmannschaft": "A XIII Auhof Center",
       "Gastmannschaft": "Gersthofer SV",
       "Typ": "Männer",
@@ -300130,19 +300520,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.254256,
       "Longitude": 16.360667
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "1210 Wien",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U14",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
@@ -300302,19 +300679,6 @@
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Kapellerfeld",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
       "Heimmannschaft": "Ankerbrot",
       "Gastmannschaft": "ASK Erlaa Torpedo 03",
       "Typ": "Männer",
@@ -300377,19 +300741,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.167696,
       "Longitude": 16.324931
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Ostbahn XI",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U18",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
@@ -300497,19 +300848,6 @@
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "1980 Wien A",
-      "Gastmannschaft": "Hellas Kagran A",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U9 B",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
       "Heimmannschaft": "Ankerbrot A",
       "Gastmannschaft": "ASK Erlaa Torpedo 03 A",
       "Typ": "Männer",
@@ -300549,19 +300887,6 @@
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "1980 Wien B",
-      "Gastmannschaft": "Hellas Kagran B",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U9 C",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
       "Heimmannschaft": "Ankerbrot B",
       "Gastmannschaft": "ASK Erlaa Torpedo 03 B",
       "Typ": "Männer",
@@ -300598,19 +300923,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.164581,
       "Longitude": 16.419164
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "1980 Wien B",
-      "Gastmannschaft": "SU Schönbrunn B",
-      "Typ": "Männer",
-      "Liga": "B-Liga U11 B",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
@@ -300702,19 +301014,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.167696,
       "Longitude": 16.324931
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "1980 Wien C",
-      "Gastmannschaft": "SK Rapid G",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U11 B",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
@@ -303682,6 +303981,32 @@
     },
     {
       "Spieldatum": "2027-05-29T12:00:00",
+      "Heimmannschaft": "1980 Wien A",
+      "Gastmannschaft": "Wienerberg 1921 A",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 C",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-05-29T12:00:00",
+      "Heimmannschaft": "1980 Wien B",
+      "Gastmannschaft": "Wienerberg 1921 B",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U8 D",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-05-29T12:00:00",
       "Heimmannschaft": "Elite G",
       "Gastmannschaft": "Donau C",
       "Typ": "Männer",
@@ -303770,6 +304095,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.269916,
       "Longitude": 16.3925
+    },
+    {
+      "Spieldatum": "2027-05-29T13:45:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "LAC - Inter",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga U23",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-05-29T14:00:00",
@@ -303913,6 +304251,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.250543,
       "Longitude": 16.418322
+    },
+    {
+      "Spieldatum": "2027-05-29T16:00:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "LAC - Inter",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-05-29T17:00:00",
@@ -304563,19 +304914,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.279498,
       "Longitude": 16.40318
-    },
-    {
-      "Spieldatum": "2027-05-30T21:59:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "LAC - Inter",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga U23",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-05-30T21:59:00",
@@ -305645,19 +305983,6 @@
     },
     {
       "Spieldatum": "2027-05-30T22:22:00",
-      "Heimmannschaft": "1980 Wien A",
-      "Gastmannschaft": "Wienerberg 1921 A",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 C",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-05-30T22:22:00",
       "Heimmannschaft": "ASV 13 A",
       "Gastmannschaft": "Dinamo Helfort A",
       "Typ": "Männer",
@@ -305707,19 +306032,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.204405,
       "Longitude": 16.305012
-    },
-    {
-      "Spieldatum": "2027-05-30T22:22:00",
-      "Heimmannschaft": "1980 Wien B",
-      "Gastmannschaft": "Wienerberg 1921 B",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U8 D",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-05-30T22:22:00",
@@ -308882,19 +309194,6 @@
     },
     {
       "Spieldatum": "2027-05-30T23:59:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "LAC - Inter",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-05-30T23:59:00",
       "Heimmannschaft": "First Vienna FC 1894 Amat.",
       "Gastmannschaft": "1.Simmeringer SC",
       "Typ": "Männer",
@@ -309661,6 +309960,32 @@
       "Longitude": 16.309532
     },
     {
+      "Spieldatum": "2027-06-05T09:30:00",
+      "Heimmannschaft": "1980 Wien A",
+      "Gastmannschaft": "ASK Erlaa Torpedo 03 A",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U9 B",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-06-05T09:30:00",
+      "Heimmannschaft": "1980 Wien B",
+      "Gastmannschaft": "ASK Erlaa Torpedo 03 B",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U9 C",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
       "Spieldatum": "2027-06-05T10:30:00",
       "Heimmannschaft": "DSV Fortuna 05 A",
       "Gastmannschaft": "A XIII Auhof Center",
@@ -309753,6 +310078,19 @@
     },
     {
       "Spieldatum": "2027-06-05T10:45:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Football ProSchool Vienna",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U10 A",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-06-05T10:45:00",
       "Heimmannschaft": "TWL Elektra A",
       "Gastmannschaft": "FAC Wien A",
       "Typ": "Männer",
@@ -309830,6 +310168,19 @@
       "Longitude": 16.335761
     },
     {
+      "Spieldatum": "2027-06-05T12:15:00",
+      "Heimmannschaft": "1980 Wien B",
+      "Gastmannschaft": "Hellas Kagran B",
+      "Typ": "Männer",
+      "Liga": "B-Liga U11 B",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
       "Spieldatum": "2027-06-05T12:30:00",
       "Heimmannschaft": "Wienerberg 1921 A",
       "Gastmannschaft": "SR Donaufeld",
@@ -309893,6 +310244,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-06-05T13:45:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "DSG SUSA Vienna",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U12",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-06-05T14:00:00",
@@ -309984,6 +310348,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165093,
       "Longitude": 16.365973
+    },
+    {
+      "Spieldatum": "2027-06-05T15:15:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "DSG SUSA Vienna A",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U14",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-06-05T15:30:00",
@@ -310088,6 +310465,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165093,
       "Longitude": 16.365973
+    },
+    {
+      "Spieldatum": "2027-06-05T17:00:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Hellas Kagran",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U16",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-06-05T17:30:00",
@@ -310220,6 +310610,19 @@
       "Longitude": 16.309532
     },
     {
+      "Spieldatum": "2027-06-06T09:30:00",
+      "Heimmannschaft": "1980 Wien A",
+      "Gastmannschaft": "Hellas Kagran A",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U11 A",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
       "Spieldatum": "2027-06-06T10:00:00",
       "Heimmannschaft": "Wienerberg 1921",
       "Gastmannschaft": "SR Donaufeld A",
@@ -310283,6 +310686,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-06-06T10:45:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "DSG SUSA Vienna A",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U13",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-06-06T10:45:00",
@@ -310429,6 +310845,19 @@
     },
     {
       "Spieldatum": "2027-06-06T12:30:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Sportunion Mauer",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U15",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-06-06T12:30:00",
       "Heimmannschaft": "TWL Elektra",
       "Gastmannschaft": "FAC Wien A",
       "Typ": "Männer",
@@ -310507,6 +310936,19 @@
     },
     {
       "Spieldatum": "2027-06-06T14:30:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Elite",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U17",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-06-06T14:30:00",
       "Heimmannschaft": "TWL Elektra",
       "Gastmannschaft": "First Vienna FC 1894",
       "Typ": "Männer",
@@ -310543,6 +310985,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240363,
       "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2027-06-06T16:30:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "Hellas Kagran",
+      "Typ": "Männer",
+      "Liga": "B-LIGA U18",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-06-06T18:00:00",
@@ -311326,19 +311781,6 @@
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Sportunion Mauer",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U15",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
       "Heimmannschaft": "A11 - R.Oberlaa",
       "Gastmannschaft": "DSG SUSA Vienna",
       "Typ": "Männer",
@@ -311924,19 +312366,6 @@
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Football ProSchool Vienna",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U10 A",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
       "Heimmannschaft": "Cro - Vienna",
       "Gastmannschaft": "Gersthofer SV",
       "Typ": "Männer",
@@ -312080,19 +312509,6 @@
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "1980 Wien A",
-      "Gastmannschaft": "Hellas Kagran A",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U11 A",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
       "Heimmannschaft": "Essling C",
       "Gastmannschaft": "Mannswörth A",
       "Typ": "Männer",
@@ -312145,19 +312561,6 @@
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "DSG SUSA Vienna",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U12",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
       "Heimmannschaft": "Cro - Vienna",
       "Gastmannschaft": "A XIII Auhof Center A",
       "Typ": "Männer",
@@ -312197,19 +312600,6 @@
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "DSG SUSA Vienna A",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U13",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
       "Heimmannschaft": "Cro - Vienna",
       "Gastmannschaft": "A XIII Auhof Center",
       "Typ": "Männer",
@@ -312246,19 +312636,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.164581,
       "Longitude": 16.419164
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "DSG SUSA Vienna A",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U14",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
@@ -312353,19 +312730,6 @@
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Hellas Kagran",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U16",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
       "Heimmannschaft": "ASK Erlaa Torpedo 03",
       "Gastmannschaft": "KSC / FCB Donaustadt",
       "Typ": "Männer",
@@ -312415,19 +312779,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.265404,
       "Longitude": 16.443979
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Elite",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U17",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
@@ -312493,19 +312844,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.167696,
       "Longitude": 16.324931
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "Hellas Kagran",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U18",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
@@ -312613,19 +312951,6 @@
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "1980 Wien A",
-      "Gastmannschaft": "ASK Erlaa Torpedo 03 A",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U9 B",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
       "Heimmannschaft": "A11 - R.Oberlaa C",
       "Gastmannschaft": "A XIII Auhof Center A",
       "Typ": "Männer",
@@ -312678,19 +313003,6 @@
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "1980 Wien B",
-      "Gastmannschaft": "ASK Erlaa Torpedo 03 B",
-      "Typ": "Männer",
-      "Liga": "B-LIGA U9 C",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
       "Heimmannschaft": "Ankerbrot B",
       "Gastmannschaft": "Mariahilf B",
       "Typ": "Männer",
@@ -312740,19 +313052,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.230244,
       "Longitude": 16.450798
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "1980 Wien B",
-      "Gastmannschaft": "Hellas Kagran B",
-      "Typ": "Männer",
-      "Liga": "B-Liga U11 B",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
@@ -314835,6 +315134,19 @@
       "Longitude": 16.309532
     },
     {
+      "Spieldatum": "2027-06-12T13:45:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "TWL Elektra",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga U23",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
+    },
+    {
       "Spieldatum": "2027-06-12T14:00:00",
       "Heimmannschaft": "Penarol Wien",
       "Gastmannschaft": "Penzinger SV",
@@ -314898,6 +315210,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240363,
       "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2027-06-12T16:00:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "TWL Elektra",
+      "Typ": "Männer",
+      "Liga": "Wiener Stadtliga",
+      "Spielort": "Franz Koci Anlage",
+      "Spielort Straße": "Franz Koci-Straße 1",
+      "Spielort PLZ": 1100,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.144813,
+      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-06-12T17:00:00",
@@ -315223,19 +315548,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165064,
       "Longitude": 16.425843
-    },
-    {
-      "Spieldatum": "2027-06-13T21:59:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "TWL Elektra",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga U23",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-06-13T21:59:00",
@@ -315639,19 +315951,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165064,
       "Longitude": 16.425843
-    },
-    {
-      "Spieldatum": "2027-06-13T23:59:00",
-      "Heimmannschaft": "1980 Wien",
-      "Gastmannschaft": "TWL Elektra",
-      "Typ": "Männer",
-      "Liga": "Wiener Stadtliga",
-      "Spielort": "Franz Koci Anlage",
-      "Spielort Straße": "Franz Koci-Straße 1",
-      "Spielort PLZ": 1100,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.144813,
-      "Longitude": 16.395031
     },
     {
       "Spieldatum": "2027-06-13T23:59:00",
