@@ -156575,7 +156575,7 @@
     {
       "Spieldatum": "2026-06-07T22:22:00",
       "Heimmannschaft": "Inzersdorf",
-      "Gastmannschaft": "FC Mauerwerk Immo",
+      "Gastmannschaft": "ASV 13 B",
       "Typ": "Männer",
       "Liga": "C-LIGA U12 C",
       "Spielort": "Gem.Wien Inzersdorf",
@@ -156588,7 +156588,7 @@
     {
       "Spieldatum": "2026-06-07T22:22:00",
       "Heimmannschaft": "Inzersdorf",
-      "Gastmannschaft": "ASV 13 B",
+      "Gastmannschaft": "FC Mauerwerk Immo",
       "Typ": "Männer",
       "Liga": "C-LIGA U12 C",
       "Spielort": "Gem.Wien Inzersdorf",
@@ -236965,6 +236965,318 @@
       "Longitude": 16.371716
     },
     {
+      "Spieldatum": "2026-12-29T09:00:00",
+      "Heimmannschaft": "Columbia Floridsdorf",
+      "Gastmannschaft": "1980 Wien",
+      "Typ": "Männer",
+      "Liga": "1.WFV U15 Futsal Hallenmasters powered by Football Factory - GRUPPE A",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-29T09:17:00",
+      "Heimmannschaft": "FAC Wien",
+      "Gastmannschaft": "Dinamo Helfort",
+      "Typ": "Männer",
+      "Liga": "Freundschaftsspiel",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-29T09:34:00",
+      "Heimmannschaft": "Dinamo Helfort",
+      "Gastmannschaft": "Columbia Floridsdorf",
+      "Typ": "Männer",
+      "Liga": "1.WFV U15 Futsal Hallenmasters powered by Football Factory - GRUPPE A",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-29T09:51:00",
+      "Heimmannschaft": "1980 Wien",
+      "Gastmannschaft": "FAC Wien",
+      "Typ": "Männer",
+      "Liga": "Freundschaftsspiel",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-29T10:08:00",
+      "Heimmannschaft": "Dinamo Helfort",
+      "Gastmannschaft": "1980 Wien",
+      "Typ": "Männer",
+      "Liga": "1.WFV U15 Futsal Hallenmasters powered by Football Factory - GRUPPE A",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-29T10:25:00",
+      "Heimmannschaft": "Columbia Floridsdorf",
+      "Gastmannschaft": "FAC Wien",
+      "Typ": "Männer",
+      "Liga": "1.WFV U15 Futsal Hallenmasters powered by Football Factory - GRUPPE A",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-29T10:45:00",
+      "Heimmannschaft": "WAF pinova Telekom",
+      "Gastmannschaft": "Slovan HAC",
+      "Typ": "Männer",
+      "Liga": "1.WFV U15 Futsal Hallenmasters powered by Football Factory - GRUPPE B",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-29T11:02:00",
+      "Heimmannschaft": "Elite",
+      "Gastmannschaft": "Stadlau",
+      "Typ": "Männer",
+      "Liga": "1.WFV U15 Futsal Hallenmasters powered by Football Factory - GRUPPE B",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-29T11:19:00",
+      "Heimmannschaft": "Stadlau",
+      "Gastmannschaft": "WAF pinova Telekom",
+      "Typ": "Männer",
+      "Liga": "1.WFV U15 Futsal Hallenmasters powered by Football Factory - GRUPPE B",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-29T11:36:00",
+      "Heimmannschaft": "Slovan HAC",
+      "Gastmannschaft": "Elite",
+      "Typ": "Männer",
+      "Liga": "1.WFV U15 Futsal Hallenmasters powered by Football Factory - GRUPPE B",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-29T11:53:00",
+      "Heimmannschaft": "Stadlau",
+      "Gastmannschaft": "Slovan HAC",
+      "Typ": "Männer",
+      "Liga": "1.WFV U15 Futsal Hallenmasters powered by Football Factory - GRUPPE B",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-29T12:10:00",
+      "Heimmannschaft": "WAF pinova Telekom",
+      "Gastmannschaft": "Elite",
+      "Typ": "Männer",
+      "Liga": "1.WFV U15 Futsal Hallenmasters powered by Football Factory - GRUPPE B",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-29T12:30:00",
+      "Heimmannschaft": "Mannswörth",
+      "Gastmannschaft": "1.Simmeringer SC",
+      "Typ": "Männer",
+      "Liga": "Freundschaftsspiel",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-29T12:47:00",
+      "Heimmannschaft": "Essling",
+      "Gastmannschaft": "Post SV A",
+      "Typ": "Männer",
+      "Liga": "1.WFV U15 Futsal Hallenmasters powered by Football Factory - GRUPPE C",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-29T13:04:00",
+      "Heimmannschaft": "Post SV A",
+      "Gastmannschaft": "Mannswörth",
+      "Typ": "Männer",
+      "Liga": "Freundschaftsspiel",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-29T13:21:00",
+      "Heimmannschaft": "1.Simmeringer SC",
+      "Gastmannschaft": "Essling",
+      "Typ": "Männer",
+      "Liga": "Freundschaftsspiel",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-29T13:38:00",
+      "Heimmannschaft": "Post SV A",
+      "Gastmannschaft": "1.Simmeringer SC",
+      "Typ": "Männer",
+      "Liga": "Freundschaftsspiel",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-29T13:55:00",
+      "Heimmannschaft": "Mannswörth",
+      "Gastmannschaft": "Essling",
+      "Typ": "Männer",
+      "Liga": "Freundschaftsspiel",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-29T14:15:00",
+      "Heimmannschaft": "LAC - Inter",
+      "Gastmannschaft": "FavAC",
+      "Typ": "Männer",
+      "Liga": "1.WFV U15 Futsal Hallenmasters powered by Football Factory - GRUPPE D",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-29T14:32:00",
+      "Heimmannschaft": "Mariahilf",
+      "Gastmannschaft": "Donau",
+      "Typ": "Männer",
+      "Liga": "Freundschaftsspiel",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-29T14:49:00",
+      "Heimmannschaft": "Donau",
+      "Gastmannschaft": "LAC - Inter",
+      "Typ": "Männer",
+      "Liga": "Freundschaftsspiel",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-29T15:06:00",
+      "Heimmannschaft": "FavAC",
+      "Gastmannschaft": "Mariahilf",
+      "Typ": "Männer",
+      "Liga": "Freundschaftsspiel",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-29T15:23:00",
+      "Heimmannschaft": "Donau",
+      "Gastmannschaft": "FavAC",
+      "Typ": "Männer",
+      "Liga": "1.WFV U15 Futsal Hallenmasters powered by Football Factory - GRUPPE D",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
+      "Spieldatum": "2026-12-29T15:40:00",
+      "Heimmannschaft": "LAC - Inter",
+      "Gastmannschaft": "Mariahilf",
+      "Typ": "Männer",
+      "Liga": "Freundschaftsspiel",
+      "Spielort": "Sporthalle Hopsagasse",
+      "Spielort Straße": "Hopsagasse 3",
+      "Spielort PLZ": 1200,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.246592,
+      "Longitude": 16.371716
+    },
+    {
       "Spieldatum": "2027-01-22T19:30:00",
       "Heimmannschaft": "FK Austria Wien",
       "Gastmannschaft": "Grazer AK 1902",
@@ -237197,6 +237509,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.204405,
       "Longitude": 16.305012
+    },
+    {
+      "Spieldatum": "2027-02-13T11:15:00",
+      "Heimmannschaft": "Mariahilf A",
+      "Gastmannschaft": "Wiener Viktoria",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U13 A",
+      "Spielort": "SGP Simmering",
+      "Spielort Straße": "Leberstr. 84",
+      "Spielort PLZ": 1110,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.1728,
+      "Longitude": 16.407439
     },
     {
       "Spieldatum": "2027-02-13T13:00:00",
@@ -238826,7 +239151,7 @@
     {
       "Spieldatum": "2027-02-28T22:22:00",
       "Heimmannschaft": "Hirschstetten",
-      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
+      "Gastmannschaft": "SC Großfeld",
       "Typ": "Männer",
       "Liga": "C-LIGA U13 A",
       "Spielort": "WFV-22 Hirschstetten",
@@ -238839,7 +239164,7 @@
     {
       "Spieldatum": "2027-02-28T22:22:00",
       "Heimmannschaft": "Hirschstetten",
-      "Gastmannschaft": "SC Großfeld",
+      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
       "Typ": "Männer",
       "Liga": "C-LIGA U13 A",
       "Spielort": "WFV-22 Hirschstetten",
@@ -238853,19 +239178,6 @@
       "Spieldatum": "2027-02-28T22:22:00",
       "Heimmannschaft": "Mariahilf A",
       "Gastmannschaft": "SC Großfeld",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U13 A",
-      "Spielort": "SGP Simmering",
-      "Spielort Straße": "Leberstr. 84",
-      "Spielort PLZ": 1110,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.1728,
-      "Longitude": 16.407439
-    },
-    {
-      "Spieldatum": "2027-02-28T22:22:00",
-      "Heimmannschaft": "Mariahilf A",
-      "Gastmannschaft": "Wiener Viktoria",
       "Typ": "Männer",
       "Liga": "C-LIGA U13 A",
       "Spielort": "SGP Simmering",
@@ -244441,6 +244753,19 @@
     },
     {
       "Spieldatum": "2027-03-14T10:00:00",
+      "Heimmannschaft": "Altera Porta",
+      "Gastmannschaft": "Wiener Viktoria",
+      "Typ": "Männer",
+      "Liga": "WFV Mädchenliga U10",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
+    },
+    {
+      "Spieldatum": "2027-03-14T10:00:00",
       "Heimmannschaft": "FAC Wien B",
       "Gastmannschaft": "TWL Elektra B",
       "Typ": "Männer",
@@ -249095,19 +249420,6 @@
     },
     {
       "Spieldatum": "2027-03-14T23:00:00",
-      "Heimmannschaft": "Altera Porta",
-      "Gastmannschaft": "Wiener Viktoria",
-      "Typ": "Männer",
-      "Liga": "WFV Mädchenliga U10",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
-    },
-    {
-      "Spieldatum": "2027-03-14T23:00:00",
       "Heimmannschaft": "DSG Pötzleinsdorf 1.SC",
       "Gastmannschaft": "Hirschstetten C",
       "Typ": "Männer",
@@ -250616,6 +250928,19 @@
     },
     {
       "Spieldatum": "2027-03-20T10:00:00",
+      "Heimmannschaft": "Altera Porta 1c",
+      "Gastmannschaft": "FC Hernalser Spartans",
+      "Typ": "Frauen",
+      "Liga": "Frauen 2.Klasse",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
+    },
+    {
+      "Spieldatum": "2027-03-20T10:00:00",
       "Heimmannschaft": "Red Star Penzing",
       "Gastmannschaft": "Sportunion Mauer A",
       "Typ": "Männer",
@@ -250862,6 +251187,19 @@
       "Longitude": 16.409595
     },
     {
+      "Spieldatum": "2027-03-20T12:00:00",
+      "Heimmannschaft": "Altera Porta 1d",
+      "Gastmannschaft": "Dynama*Dynamo Donau FC",
+      "Typ": "Frauen",
+      "Liga": "Frauen \"Newcomer\" Liga",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
+    },
+    {
       "Spieldatum": "2027-03-20T12:30:00",
       "Heimmannschaft": "Wienerberg 1921 A",
       "Gastmannschaft": "Marswiese",
@@ -250951,6 +251289,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240363,
       "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2027-03-20T14:00:00",
+      "Heimmannschaft": "Altera Porta 1b",
+      "Gastmannschaft": "DSG Alxingergasse",
+      "Typ": "Frauen",
+      "Liga": "Frauen 1.Klasse",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-03-20T14:00:00",
@@ -251473,6 +251824,32 @@
       "Longitude": 16.309532
     },
     {
+      "Spieldatum": "2027-03-21T11:00:00",
+      "Heimmannschaft": "Altera Porta",
+      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
+      "Typ": "Männer",
+      "Liga": "WFV Mädchenliga U12",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
+    },
+    {
+      "Spieldatum": "2027-03-21T11:00:00",
+      "Heimmannschaft": "Altera Porta G",
+      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
+      "Typ": "Männer",
+      "Liga": "WFV Mädchenliga U14",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
+    },
+    {
       "Spieldatum": "2027-03-21T11:15:00",
       "Heimmannschaft": "WAF pinova Telekom",
       "Gastmannschaft": "SK Slovan HAC",
@@ -251510,6 +251887,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.20384,
       "Longitude": 16.309532
+    },
+    {
+      "Spieldatum": "2027-03-21T12:25:00",
+      "Heimmannschaft": "Altera Porta G",
+      "Gastmannschaft": "Liesing ASK",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U13 B",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-03-21T12:30:00",
@@ -254282,19 +254672,6 @@
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "Altera Porta G",
-      "Gastmannschaft": "Liesing ASK",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U13 B",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
       "Heimmannschaft": "Ankerbrot",
       "Gastmannschaft": "Teco7 FC",
       "Typ": "Männer",
@@ -254737,19 +255114,6 @@
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "Altera Porta",
-      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
-      "Typ": "Männer",
-      "Liga": "WFV Mädchenliga U12",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
       "Heimmannschaft": "GEPS 21 FC",
       "Gastmannschaft": "Elite B",
       "Typ": "Männer",
@@ -254799,19 +255163,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.167696,
       "Longitude": 16.324931
-    },
-    {
-      "Spieldatum": "2027-03-21T22:22:00",
-      "Heimmannschaft": "Altera Porta G",
-      "Gastmannschaft": "DSG Pötzleinsdorf 1.SC",
-      "Typ": "Männer",
-      "Liga": "WFV Mädchenliga U14",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-03-21T22:22:00",
@@ -255777,19 +256128,6 @@
     },
     {
       "Spieldatum": "2027-03-21T23:59:00",
-      "Heimmannschaft": "Altera Porta 1d",
-      "Gastmannschaft": "Dynama*Dynamo Donau FC",
-      "Typ": "Frauen",
-      "Liga": "Frauen \"Newcomer\" Liga",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
-    },
-    {
-      "Spieldatum": "2027-03-21T23:59:00",
       "Heimmannschaft": "FSC Favoriten",
       "Gastmannschaft": "DSG Royal Rainer",
       "Typ": "Frauen",
@@ -255829,19 +256167,6 @@
     },
     {
       "Spieldatum": "2027-03-21T23:59:00",
-      "Heimmannschaft": "Altera Porta 1b",
-      "Gastmannschaft": "DSG Alxingergasse",
-      "Typ": "Frauen",
-      "Liga": "Frauen 1.Klasse",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
-    },
-    {
-      "Spieldatum": "2027-03-21T23:59:00",
       "Heimmannschaft": "Mariahilf",
       "Gastmannschaft": "Dynama*Dynamo Donau FC",
       "Typ": "Frauen",
@@ -255878,19 +256203,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.141549296954906,
       "Longitude": 16.3216495513916
-    },
-    {
-      "Spieldatum": "2027-03-21T23:59:00",
-      "Heimmannschaft": "Altera Porta 1c",
-      "Gastmannschaft": "FC Hernalser Spartans",
-      "Typ": "Frauen",
-      "Liga": "Frauen 2.Klasse",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-03-21T23:59:00",
@@ -256804,6 +257116,19 @@
     },
     {
       "Spieldatum": "2027-04-04T10:00:00",
+      "Heimmannschaft": "Altera Porta G",
+      "Gastmannschaft": "Football ProSchool Vienna",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 E",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
+    },
+    {
+      "Spieldatum": "2027-04-04T10:00:00",
       "Heimmannschaft": "DSG Football School",
       "Gastmannschaft": "SK Rapid G",
       "Typ": "Männer",
@@ -256814,6 +257139,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.28306,
       "Longitude": 16.409595
+    },
+    {
+      "Spieldatum": "2027-04-04T10:00:00",
+      "Heimmannschaft": "Altera Porta",
+      "Gastmannschaft": "USC Landhaus G",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U12 B",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
+    },
+    {
+      "Spieldatum": "2027-04-04T10:00:00",
+      "Heimmannschaft": "Altera Porta",
+      "Gastmannschaft": "ASK Erlaa Torpedo 03",
+      "Typ": "Männer",
+      "Liga": "WFV Mädchenliga U10",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-04-04T10:00:00",
@@ -258585,19 +258936,6 @@
     },
     {
       "Spieldatum": "2027-04-04T22:22:00",
-      "Heimmannschaft": "Altera Porta G",
-      "Gastmannschaft": "Football ProSchool Vienna",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U7 E",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
-    },
-    {
-      "Spieldatum": "2027-04-04T22:22:00",
       "Heimmannschaft": "Aspern",
       "Gastmannschaft": "Ostbahn XI",
       "Typ": "Männer",
@@ -260288,19 +260626,6 @@
     },
     {
       "Spieldatum": "2027-04-04T22:22:00",
-      "Heimmannschaft": "Altera Porta",
-      "Gastmannschaft": "USC Landhaus G",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U12 B",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
-    },
-    {
-      "Spieldatum": "2027-04-04T22:22:00",
       "Heimmannschaft": "Teco7 FC",
       "Gastmannschaft": "FC Seestadt",
       "Typ": "Männer",
@@ -261845,19 +262170,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.230244,
       "Longitude": 16.450798
-    },
-    {
-      "Spieldatum": "2027-04-04T23:00:00",
-      "Heimmannschaft": "Altera Porta",
-      "Gastmannschaft": "ASK Erlaa Torpedo 03",
-      "Typ": "Männer",
-      "Liga": "WFV Mädchenliga U10",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-04-04T23:00:00",
@@ -263459,6 +263771,19 @@
       "Longitude": 16.395031
     },
     {
+      "Spieldatum": "2027-04-10T10:00:00",
+      "Heimmannschaft": "Altera Porta 1c",
+      "Gastmannschaft": "ASK Erlaa Torpedo 03 1b",
+      "Typ": "Frauen",
+      "Liga": "Frauen 2.Klasse",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
+    },
+    {
       "Spieldatum": "2027-04-10T10:15:00",
       "Heimmannschaft": "FAC Wien A",
       "Gastmannschaft": "SK Rapid",
@@ -263668,6 +263993,19 @@
     },
     {
       "Spieldatum": "2027-04-10T12:00:00",
+      "Heimmannschaft": "Altera Porta 1d",
+      "Gastmannschaft": "Mariahilf 1c",
+      "Typ": "Frauen",
+      "Liga": "Frauen \"Newcomer\" Liga",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
+    },
+    {
+      "Spieldatum": "2027-04-10T12:00:00",
       "Heimmannschaft": "Red Star Penzing",
       "Gastmannschaft": "Donau",
       "Typ": "Männer",
@@ -263782,6 +264120,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.239916,
       "Longitude": 16.377702
+    },
+    {
+      "Spieldatum": "2027-04-10T14:00:00",
+      "Heimmannschaft": "Altera Porta 1b",
+      "Gastmannschaft": "ASK Erlaa Torpedo 03",
+      "Typ": "Frauen",
+      "Liga": "Frauen 1.Klasse",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-04-10T14:00:00",
@@ -264317,6 +264668,19 @@
       "Longitude": 16.365973
     },
     {
+      "Spieldatum": "2027-04-11T11:00:00",
+      "Heimmannschaft": "Altera Porta",
+      "Gastmannschaft": "USC Landhaus",
+      "Typ": "Männer",
+      "Liga": "WFV Mädchenliga U10",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
+    },
+    {
       "Spieldatum": "2027-04-11T11:15:00",
       "Heimmannschaft": "WAF pinova Telekom",
       "Gastmannschaft": "LAC - Inter",
@@ -264367,6 +264731,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.262302,
       "Longitude": 16.435964
+    },
+    {
+      "Spieldatum": "2027-04-11T12:00:00",
+      "Heimmannschaft": "Altera Porta G",
+      "Gastmannschaft": "Hellas Kagran G",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U13 B",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-04-11T12:00:00",
@@ -267386,19 +267763,6 @@
     },
     {
       "Spieldatum": "2027-04-11T22:22:00",
-      "Heimmannschaft": "Altera Porta G",
-      "Gastmannschaft": "Hellas Kagran G",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U13 B",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
-    },
-    {
-      "Spieldatum": "2027-04-11T22:22:00",
       "Heimmannschaft": "Ankerbrot",
       "Gastmannschaft": "ASK Erlaa Torpedo 03 G",
       "Typ": "Männer",
@@ -268582,19 +268946,6 @@
     },
     {
       "Spieldatum": "2027-04-11T23:00:00",
-      "Heimmannschaft": "Altera Porta",
-      "Gastmannschaft": "USC Landhaus",
-      "Typ": "Männer",
-      "Liga": "WFV Mädchenliga U10",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
-    },
-    {
-      "Spieldatum": "2027-04-11T23:00:00",
       "Heimmannschaft": "First Vienna FC 1894",
       "Gastmannschaft": "ASK Erlaa Torpedo 03",
       "Typ": "Männer",
@@ -268855,19 +269206,6 @@
     },
     {
       "Spieldatum": "2027-04-11T23:59:00",
-      "Heimmannschaft": "Altera Porta 1d",
-      "Gastmannschaft": "Mariahilf 1c",
-      "Typ": "Frauen",
-      "Liga": "Frauen \"Newcomer\" Liga",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
-    },
-    {
-      "Spieldatum": "2027-04-11T23:59:00",
       "Heimmannschaft": "FSC Favoriten",
       "Gastmannschaft": "LAC - Inter",
       "Typ": "Frauen",
@@ -268878,19 +269216,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.157919,
       "Longitude": 16.3396
-    },
-    {
-      "Spieldatum": "2027-04-11T23:59:00",
-      "Heimmannschaft": "Altera Porta 1b",
-      "Gastmannschaft": "ASK Erlaa Torpedo 03",
-      "Typ": "Frauen",
-      "Liga": "Frauen 1.Klasse",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-04-11T23:59:00",
@@ -268917,19 +269242,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.230244,
       "Longitude": 16.450798
-    },
-    {
-      "Spieldatum": "2027-04-11T23:59:00",
-      "Heimmannschaft": "Altera Porta 1c",
-      "Gastmannschaft": "ASK Erlaa Torpedo 03 1b",
-      "Typ": "Frauen",
-      "Liga": "Frauen 2.Klasse",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-04-11T23:59:00",
@@ -270570,6 +270882,32 @@
       "Longitude": 16.435964
     },
     {
+      "Spieldatum": "2027-04-18T11:00:00",
+      "Heimmannschaft": "Altera Porta G",
+      "Gastmannschaft": "Ostbahn XI",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 E",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
+    },
+    {
+      "Spieldatum": "2027-04-18T11:00:00",
+      "Heimmannschaft": "Altera Porta",
+      "Gastmannschaft": "Wiener Viktoria",
+      "Typ": "Männer",
+      "Liga": "WFV Mädchenliga U12",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
+    },
+    {
       "Spieldatum": "2027-04-18T11:30:00",
       "Heimmannschaft": "Maccabi Wien",
       "Gastmannschaft": "Ankerbrot",
@@ -270633,6 +270971,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.269916,
       "Longitude": 16.3925
+    },
+    {
+      "Spieldatum": "2027-04-18T12:30:00",
+      "Heimmannschaft": "Altera Porta",
+      "Gastmannschaft": "SU Schönbrunn B",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U12 B",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
+    },
+    {
+      "Spieldatum": "2027-04-18T12:30:00",
+      "Heimmannschaft": "Altera Porta G",
+      "Gastmannschaft": "Wiener Viktoria",
+      "Typ": "Männer",
+      "Liga": "WFV Mädchenliga U14",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-04-18T13:00:00",
@@ -272076,19 +272440,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.241394,
       "Longitude": 16.473635
-    },
-    {
-      "Spieldatum": "2027-04-18T22:22:00",
-      "Heimmannschaft": "Altera Porta G",
-      "Gastmannschaft": "Ostbahn XI",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U7 E",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-04-18T22:22:00",
@@ -273652,19 +274003,6 @@
     },
     {
       "Spieldatum": "2027-04-18T22:22:00",
-      "Heimmannschaft": "Altera Porta",
-      "Gastmannschaft": "SU Schönbrunn B",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U12 B",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
-    },
-    {
-      "Spieldatum": "2027-04-18T22:22:00",
       "Heimmannschaft": "Mariahilf B",
       "Gastmannschaft": "FC Seestadt",
       "Typ": "Männer",
@@ -274185,19 +274523,6 @@
     },
     {
       "Spieldatum": "2027-04-18T22:22:00",
-      "Heimmannschaft": "Altera Porta",
-      "Gastmannschaft": "Wiener Viktoria",
-      "Typ": "Männer",
-      "Liga": "WFV Mädchenliga U12",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
-    },
-    {
-      "Spieldatum": "2027-04-18T22:22:00",
       "Heimmannschaft": "DSG Pötzleinsdorf 1.SC",
       "Gastmannschaft": "GEPS 21 FC",
       "Typ": "Männer",
@@ -274247,19 +274572,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.163089,
       "Longitude": 16.276184
-    },
-    {
-      "Spieldatum": "2027-04-18T22:22:00",
-      "Heimmannschaft": "Altera Porta G",
-      "Gastmannschaft": "Wiener Viktoria",
-      "Typ": "Männer",
-      "Liga": "WFV Mädchenliga U14",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-04-18T22:22:00",
@@ -277877,6 +278189,19 @@
     },
     {
       "Spieldatum": "2027-04-25T12:00:00",
+      "Heimmannschaft": "Altera Porta G",
+      "Gastmannschaft": "Mariahilf B",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U13 B",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
+    },
+    {
+      "Spieldatum": "2027-04-25T12:00:00",
       "Heimmannschaft": "Red Star Penzing B",
       "Gastmannschaft": "Donau B",
       "Typ": "Männer",
@@ -280867,19 +281192,6 @@
     },
     {
       "Spieldatum": "2027-04-25T22:22:00",
-      "Heimmannschaft": "Altera Porta G",
-      "Gastmannschaft": "Mariahilf B",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U13 B",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
-    },
-    {
-      "Spieldatum": "2027-04-25T22:22:00",
       "Heimmannschaft": "Ankerbrot",
       "Gastmannschaft": "DSG Aurora Athletics",
       "Typ": "Männer",
@@ -283713,6 +284025,19 @@
       "Longitude": 16.365973
     },
     {
+      "Spieldatum": "2027-05-01T11:00:00",
+      "Heimmannschaft": "Altera Porta 1c",
+      "Gastmannschaft": "Junitas",
+      "Typ": "Frauen",
+      "Liga": "Frauen 2.Klasse",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
+    },
+    {
       "Spieldatum": "2027-05-01T12:15:00",
       "Heimmannschaft": "DSV Fortuna 05 A",
       "Gastmannschaft": "Hellas Kagran A",
@@ -283828,6 +284153,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.157919,
       "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-05-01T15:00:00",
+      "Heimmannschaft": "Altera Porta 1b",
+      "Gastmannschaft": "Stadlau",
+      "Typ": "Frauen",
+      "Liga": "Frauen 1.Klasse",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-05-01T15:00:00",
@@ -284065,6 +284403,19 @@
     },
     {
       "Spieldatum": "2027-05-02T10:00:00",
+      "Heimmannschaft": "Altera Porta G",
+      "Gastmannschaft": "Elite",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 E",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
+    },
+    {
+      "Spieldatum": "2027-05-02T10:00:00",
       "Heimmannschaft": "DSV Fortuna 05 A",
       "Gastmannschaft": "1210 Wien",
       "Typ": "Männer",
@@ -284088,6 +284439,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.28306,
       "Longitude": 16.409595
+    },
+    {
+      "Spieldatum": "2027-05-02T10:00:00",
+      "Heimmannschaft": "Altera Porta",
+      "Gastmannschaft": "First Vienna FC 1894",
+      "Typ": "Männer",
+      "Liga": "WFV Mädchenliga U10",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
+    },
+    {
+      "Spieldatum": "2027-05-02T10:00:00",
+      "Heimmannschaft": "Altera Porta",
+      "Gastmannschaft": "Mannswörth B",
+      "Typ": "Männer",
+      "Liga": "WFV Mädchenliga U12",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-05-02T10:30:00",
@@ -284166,6 +284543,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.207304,
       "Longitude": 16.428909
+    },
+    {
+      "Spieldatum": "2027-05-02T11:30:00",
+      "Heimmannschaft": "Altera Porta",
+      "Gastmannschaft": "Hellas Kagran B",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U12 B",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
+    },
+    {
+      "Spieldatum": "2027-05-02T11:30:00",
+      "Heimmannschaft": "Altera Porta G",
+      "Gastmannschaft": "Mannswörth B",
+      "Typ": "Männer",
+      "Liga": "WFV Mädchenliga U14",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-05-02T11:45:00",
@@ -285651,19 +286054,6 @@
     },
     {
       "Spieldatum": "2027-05-02T22:22:00",
-      "Heimmannschaft": "Altera Porta G",
-      "Gastmannschaft": "Elite",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U7 E",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
-    },
-    {
-      "Spieldatum": "2027-05-02T22:22:00",
       "Heimmannschaft": "FC Seestadt",
       "Gastmannschaft": "KSC / FCB Donaustadt",
       "Typ": "Männer",
@@ -287146,19 +287536,6 @@
     },
     {
       "Spieldatum": "2027-05-02T22:22:00",
-      "Heimmannschaft": "Altera Porta",
-      "Gastmannschaft": "Hellas Kagran B",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U12 B",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
-    },
-    {
-      "Spieldatum": "2027-05-02T22:22:00",
       "Heimmannschaft": "DSG Pötzleinsdorf 1.SC",
       "Gastmannschaft": "SU Schönbrunn",
       "Typ": "Männer",
@@ -287718,19 +288095,6 @@
     },
     {
       "Spieldatum": "2027-05-02T22:22:00",
-      "Heimmannschaft": "Altera Porta",
-      "Gastmannschaft": "Mannswörth B",
-      "Typ": "Männer",
-      "Liga": "WFV Mädchenliga U12",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
-    },
-    {
-      "Spieldatum": "2027-05-02T22:22:00",
       "Heimmannschaft": "DSG Pötzleinsdorf 1.SC",
       "Gastmannschaft": "Hirschstetten C",
       "Typ": "Männer",
@@ -287780,19 +288144,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.279498,
       "Longitude": 16.40318
-    },
-    {
-      "Spieldatum": "2027-05-02T22:22:00",
-      "Heimmannschaft": "Altera Porta G",
-      "Gastmannschaft": "Mannswörth B",
-      "Typ": "Männer",
-      "Liga": "WFV Mädchenliga U14",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-05-02T22:22:00",
@@ -288771,19 +289122,6 @@
     },
     {
       "Spieldatum": "2027-05-02T23:00:00",
-      "Heimmannschaft": "Altera Porta",
-      "Gastmannschaft": "First Vienna FC 1894",
-      "Typ": "Männer",
-      "Liga": "WFV Mädchenliga U10",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
-    },
-    {
-      "Spieldatum": "2027-05-02T23:00:00",
       "Heimmannschaft": "DSG Pötzleinsdorf 1.SC",
       "Gastmannschaft": "Wiener Viktoria",
       "Typ": "Männer",
@@ -289057,19 +289395,6 @@
     },
     {
       "Spieldatum": "2027-05-02T23:59:00",
-      "Heimmannschaft": "Altera Porta 1b",
-      "Gastmannschaft": "Stadlau",
-      "Typ": "Frauen",
-      "Liga": "Frauen 1.Klasse",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
-    },
-    {
-      "Spieldatum": "2027-05-02T23:59:00",
       "Heimmannschaft": "DSG Alxingergasse",
       "Gastmannschaft": "Paulaner Wieden",
       "Typ": "Frauen",
@@ -289106,19 +289431,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.141549296954906,
       "Longitude": 16.3216495513916
-    },
-    {
-      "Spieldatum": "2027-05-02T23:59:00",
-      "Heimmannschaft": "Altera Porta 1c",
-      "Gastmannschaft": "Junitas",
-      "Typ": "Frauen",
-      "Liga": "Frauen 2.Klasse",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-05-02T23:59:00",
@@ -290861,6 +291173,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.262302,
       "Longitude": 16.435964
+    },
+    {
+      "Spieldatum": "2027-05-09T12:00:00",
+      "Heimmannschaft": "Altera Porta G",
+      "Gastmannschaft": "Kapellerfeld B",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U13 B",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-05-09T12:00:00",
@@ -294150,19 +294475,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.205946,
       "Longitude": 16.310258
-    },
-    {
-      "Spieldatum": "2027-05-09T22:22:00",
-      "Heimmannschaft": "Altera Porta G",
-      "Gastmannschaft": "Kapellerfeld B",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U13 B",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-05-09T22:22:00",
@@ -297662,6 +297974,19 @@
       "Longitude": 16.359464
     },
     {
+      "Spieldatum": "2027-05-22T10:00:00",
+      "Heimmannschaft": "Altera Porta 1c",
+      "Gastmannschaft": "Mannswörth",
+      "Typ": "Frauen",
+      "Liga": "Frauen 2.Klasse",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
+    },
+    {
       "Spieldatum": "2027-05-22T10:30:00",
       "Heimmannschaft": "DSV Fortuna 05 A",
       "Gastmannschaft": "Hellas Kagran A",
@@ -297959,6 +298284,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.240363,
       "Longitude": 16.335761
+    },
+    {
+      "Spieldatum": "2027-05-22T14:00:00",
+      "Heimmannschaft": "Altera Porta 1b",
+      "Gastmannschaft": "Kapellerfeld",
+      "Typ": "Frauen",
+      "Liga": "Frauen 1.Klasse",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-05-22T14:00:00",
@@ -298274,6 +298612,19 @@
     },
     {
       "Spieldatum": "2027-05-23T10:00:00",
+      "Heimmannschaft": "Altera Porta G",
+      "Gastmannschaft": "Hellas Kagran",
+      "Typ": "Männer",
+      "Liga": "A-LIGA U7 E",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
+    },
+    {
+      "Spieldatum": "2027-05-23T10:00:00",
       "Heimmannschaft": "1980 Wien A",
       "Gastmannschaft": "SU Schönbrunn A",
       "Typ": "Männer",
@@ -298297,6 +298648,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.28306,
       "Longitude": 16.409595
+    },
+    {
+      "Spieldatum": "2027-05-23T10:00:00",
+      "Heimmannschaft": "Altera Porta",
+      "Gastmannschaft": "Hirschstetten C",
+      "Typ": "Männer",
+      "Liga": "WFV Mädchenliga U10",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
+    },
+    {
+      "Spieldatum": "2027-05-23T10:00:00",
+      "Heimmannschaft": "Altera Porta",
+      "Gastmannschaft": "ASK Erlaa Torpedo 03",
+      "Typ": "Männer",
+      "Liga": "WFV Mädchenliga U12",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-05-23T10:30:00",
@@ -298375,6 +298752,32 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.144813,
       "Longitude": 16.395031
+    },
+    {
+      "Spieldatum": "2027-05-23T11:30:00",
+      "Heimmannschaft": "Altera Porta",
+      "Gastmannschaft": "Teco7 FC",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U12 B",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
+    },
+    {
+      "Spieldatum": "2027-05-23T11:30:00",
+      "Heimmannschaft": "Altera Porta G",
+      "Gastmannschaft": "ASK Erlaa Torpedo 03",
+      "Typ": "Männer",
+      "Liga": "WFV Mädchenliga U14",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-05-23T12:00:00",
@@ -298466,6 +298869,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.157919,
       "Longitude": 16.3396
+    },
+    {
+      "Spieldatum": "2027-05-23T13:15:00",
+      "Heimmannschaft": "Altera Porta 1d",
+      "Gastmannschaft": "Mannswörth 1b",
+      "Typ": "Frauen",
+      "Liga": "Frauen \"Newcomer\" Liga",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-05-23T13:30:00",
@@ -299740,19 +300156,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.170987,
       "Longitude": 16.382252
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "Altera Porta G",
-      "Gastmannschaft": "Hellas Kagran",
-      "Typ": "Männer",
-      "Liga": "A-LIGA U7 E",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
@@ -301134,19 +301537,6 @@
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "Altera Porta",
-      "Gastmannschaft": "Teco7 FC",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U12 B",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
       "Heimmannschaft": "Ankerbrot B",
       "Gastmannschaft": "FC Seestadt",
       "Typ": "Männer",
@@ -301706,19 +302096,6 @@
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "Altera Porta",
-      "Gastmannschaft": "ASK Erlaa Torpedo 03",
-      "Typ": "Männer",
-      "Liga": "WFV Mädchenliga U12",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
       "Heimmannschaft": "DSG Pötzleinsdorf 1.SC",
       "Gastmannschaft": "Elite B",
       "Typ": "Männer",
@@ -301781,19 +302158,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.167696,
       "Longitude": 16.324931
-    },
-    {
-      "Spieldatum": "2027-05-23T22:22:00",
-      "Heimmannschaft": "Altera Porta G",
-      "Gastmannschaft": "ASK Erlaa Torpedo 03",
-      "Typ": "Männer",
-      "Liga": "WFV Mädchenliga U14",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-05-23T22:22:00",
@@ -302590,19 +302954,6 @@
     },
     {
       "Spieldatum": "2027-05-23T23:00:00",
-      "Heimmannschaft": "Altera Porta",
-      "Gastmannschaft": "Hirschstetten C",
-      "Typ": "Männer",
-      "Liga": "WFV Mädchenliga U10",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
-    },
-    {
-      "Spieldatum": "2027-05-23T23:00:00",
       "Heimmannschaft": "DSG Pötzleinsdorf 1.SC",
       "Gastmannschaft": "ASK Erlaa Torpedo 03",
       "Typ": "Männer",
@@ -302798,19 +303149,6 @@
     },
     {
       "Spieldatum": "2027-05-23T23:59:00",
-      "Heimmannschaft": "Altera Porta 1d",
-      "Gastmannschaft": "Mannswörth 1b",
-      "Typ": "Frauen",
-      "Liga": "Frauen \"Newcomer\" Liga",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
-    },
-    {
-      "Spieldatum": "2027-05-23T23:59:00",
       "Heimmannschaft": "FSC Favoriten",
       "Gastmannschaft": "ASK Erlaa Torpedo 03",
       "Typ": "Frauen",
@@ -302863,19 +303201,6 @@
     },
     {
       "Spieldatum": "2027-05-23T23:59:00",
-      "Heimmannschaft": "Altera Porta 1b",
-      "Gastmannschaft": "Kapellerfeld",
-      "Typ": "Frauen",
-      "Liga": "Frauen 1.Klasse",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
-    },
-    {
-      "Spieldatum": "2027-05-23T23:59:00",
       "Heimmannschaft": "Dynama*Dynamo Donau FC",
       "Gastmannschaft": "Stadlau",
       "Typ": "Frauen",
@@ -302912,19 +303237,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.141549296954906,
       "Longitude": 16.3216495513916
-    },
-    {
-      "Spieldatum": "2027-05-23T23:59:00",
-      "Heimmannschaft": "Altera Porta 1c",
-      "Gastmannschaft": "Mannswörth",
-      "Typ": "Frauen",
-      "Liga": "Frauen 2.Klasse",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-05-23T23:59:00",
@@ -304498,6 +304810,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.262302,
       "Longitude": 16.435964
+    },
+    {
+      "Spieldatum": "2027-05-30T12:00:00",
+      "Heimmannschaft": "Altera Porta G",
+      "Gastmannschaft": "Ankerbrot",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U13 B",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-05-30T12:00:00",
@@ -307410,19 +307735,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.166628,
       "Longitude": 16.304792
-    },
-    {
-      "Spieldatum": "2027-05-30T22:22:00",
-      "Heimmannschaft": "Altera Porta G",
-      "Gastmannschaft": "Ankerbrot",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U13 B",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-05-30T22:22:00",
@@ -310662,6 +310974,19 @@
       "Longitude": 16.335761
     },
     {
+      "Spieldatum": "2027-06-06T10:00:00",
+      "Heimmannschaft": "Altera Porta",
+      "Gastmannschaft": "Schwechat SV B",
+      "Typ": "Männer",
+      "Liga": "WFV Mädchenliga U12",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
+    },
+    {
       "Spieldatum": "2027-06-06T10:30:00",
       "Heimmannschaft": "Red Star Penzing A",
       "Gastmannschaft": "First Vienna FC 1894 A",
@@ -310779,6 +311104,32 @@
       "Longitude": 16.3396
     },
     {
+      "Spieldatum": "2027-06-06T11:30:00",
+      "Heimmannschaft": "Altera Porta",
+      "Gastmannschaft": "Mariahilf B",
+      "Typ": "Männer",
+      "Liga": "C-LIGA U12 B",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
+    },
+    {
+      "Spieldatum": "2027-06-06T11:30:00",
+      "Heimmannschaft": "Altera Porta G",
+      "Gastmannschaft": "Schwechat SV C",
+      "Typ": "Männer",
+      "Liga": "WFV Mädchenliga U14",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
+    },
+    {
       "Spieldatum": "2027-06-06T11:45:00",
       "Heimmannschaft": "DSV Fortuna 05 A",
       "Gastmannschaft": "Gersthofer SV",
@@ -310868,6 +311219,19 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.165093,
       "Longitude": 16.365973
+    },
+    {
+      "Spieldatum": "2027-06-06T13:00:00",
+      "Heimmannschaft": "Altera Porta 1c",
+      "Gastmannschaft": "Latinas Monte Laa",
+      "Typ": "Frauen",
+      "Liga": "Frauen 2.Klasse",
+      "Spielort": "Staw-Platz / KSV-Platz",
+      "Spielort Straße": "Rustenschacher Allee 3-5",
+      "Spielort PLZ": 1020,
+      "Spielort Ort": "Wien",
+      "Latitude": 48.209699,
+      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-06-06T14:00:00",
@@ -313276,19 +313640,6 @@
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "Altera Porta",
-      "Gastmannschaft": "Mariahilf B",
-      "Typ": "Männer",
-      "Liga": "C-LIGA U12 B",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
       "Heimmannschaft": "USC Landhaus G",
       "Gastmannschaft": "Hellas Kagran B",
       "Typ": "Männer",
@@ -313757,19 +314108,6 @@
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "Altera Porta",
-      "Gastmannschaft": "Schwechat SV B",
-      "Typ": "Männer",
-      "Liga": "WFV Mädchenliga U12",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
       "Heimmannschaft": "DSG Pötzleinsdorf 1.SC",
       "Gastmannschaft": "Marswiese B",
       "Typ": "Männer",
@@ -313832,19 +314170,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.167696,
       "Longitude": 16.324931
-    },
-    {
-      "Spieldatum": "2027-06-06T22:22:00",
-      "Heimmannschaft": "Altera Porta G",
-      "Gastmannschaft": "Schwechat SV C",
-      "Typ": "Männer",
-      "Liga": "WFV Mädchenliga U14",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-06-06T22:22:00",
@@ -314794,19 +315119,6 @@
       "Spielort Ort": "Wien",
       "Latitude": 48.141549296954906,
       "Longitude": 16.3216495513916
-    },
-    {
-      "Spieldatum": "2027-06-06T23:59:00",
-      "Heimmannschaft": "Altera Porta 1c",
-      "Gastmannschaft": "Latinas Monte Laa",
-      "Typ": "Frauen",
-      "Liga": "Frauen 2.Klasse",
-      "Spielort": "Staw-Platz / KSV-Platz",
-      "Spielort Straße": "Rustenschacher Allee 3-5",
-      "Spielort PLZ": 1020,
-      "Spielort Ort": "Wien",
-      "Latitude": 48.209699,
-      "Longitude": 16.399002
     },
     {
       "Spieldatum": "2027-06-06T23:59:00",
